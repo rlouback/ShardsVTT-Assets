@@ -7,16 +7,14 @@ import sharp from 'sharp';
 
 const CATALOG_VERSION = 1;
 const THUMB_SIZE = 256;
-const TYPES = { tokens: 'token', tiles: 'tile', backgrounds: 'background' };
-const FILE_PATTERN = /^(tokens|tiles|backgrounds)\/([a-z0-9-]+)\/([a-z0-9-]+)\.(webp|png|jpg)$/;
+const TYPES = { tokens: 'token', tiles: 'tile', maps: 'map' };
+// Letras (com acento), números, espaços e hífens: o nome do arquivo é o nome exibido.
+const FILE_PATTERN = /^(tokens|tiles|maps)\/([\p{L}\p{N} -]+)\/([\p{L}\p{N} -]+)\.(webp|png|jpg)$/u;
+// Mapas terminam com o tamanho em células: "Taverna do porto 30x20.webp".
+const MAP_NAME_PATTERN = /^(.+) (\d+)x(\d+)$/;
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const assetsDir = path.join(root, 'assets');
-
-const toLabel = (slug) => {
-    const text = slug.replaceAll('-', ' ');
-    return text[0].toUpperCase() + text.slice(1);
-};
 
 const entries = await fs.readdir(assetsDir, { recursive: true, withFileTypes: true });
 const files = entries
@@ -24,9 +22,12 @@ const files = entries
     .map(entry => path.relative(assetsDir, path.join(entry.parentPath, entry.name)).replaceAll('\\', '/'))
     .sort();
 
-const invalid = files.filter(file => !FILE_PATTERN.test(file));
+const invalid = files.filter(file => {
+    const match = file.match(FILE_PATTERN);
+    return !match || (match[1] === 'maps' && !MAP_NAME_PATTERN.test(match[3]));
+});
 if (invalid.length) {
-    console.error(`Caminhos fora do padrão <tipo>/<categoria>/<nome>.webp:\n  ${invalid.join('\n  ')}`);
+    console.error(`Caminhos fora do padrão <tipo>/<categoria>/<nome>.webp (mapas: <nome> 30x20.webp):\n  ${invalid.join('\n  ')}`);
     process.exit(1);
 }
 
@@ -42,6 +43,7 @@ await fs.rm(path.join(root, 'thumbs'), { recursive: true, force: true });
 const assets = [];
 for (const [index, file] of files.entries()) {
     const [, folder, category, name] = file.match(FILE_PATTERN);
+    const map = folder === 'maps' ? name.match(MAP_NAME_PATTERN) : null;
     const buffer = await fs.readFile(path.join(assetsDir, file));
     const { width, height } = await sharp(buffer).metadata();
     const thumb = `thumbs/${ids[index]}.webp`;
@@ -54,7 +56,8 @@ for (const [index, file] of files.entries()) {
         id: ids[index],
         type: TYPES[folder],
         category,
-        name: toLabel(name),
+        name: map ? map[1] : name,
+        ...(map ? { cells: { width: Number(map[2]), height: Number(map[3]) } } : {}),
         file: `assets/${file}`,
         thumb,
         width,

@@ -1,6 +1,6 @@
 # ShardsVTT Assets
 
-Tokens, tiles e fundos para mestres do ShardsVTT. As artes deste repositório são geradas com IA.
+Tokens, tiles e mapas para mestres do ShardsVTT. As artes deste repositório são geradas com IA.
 
 ## Estrutura
 
@@ -8,15 +8,16 @@ Tokens, tiles e fundos para mestres do ShardsVTT. As artes deste repositório s�
 assets/
   tokens/<categoria>/<nome>.webp
   tiles/<categoria>/<nome>.webp
-  backgrounds/<categoria>/<nome>.webp
+  maps/<categoria>/<nome> <largura>x<altura>.webp
 thumbs/         miniaturas, geradas pelo script
 catalog.json    índice lido pelo ShardsVTT, gerado pelo script
 ```
 
 ## Adicionar um asset
 
-1. Coloque a imagem em `assets/<tipo>/<categoria>/`, por exemplo `assets/tokens/mortos-vivos/esqueleto-arqueiro.webp`.
-   - Use minúsculas, números e hífens, sem acentos. O nome exibido vem do nome do arquivo.
+1. Coloque a imagem em `assets/<tipo>/<categoria>/`, por exemplo `assets/tokens/Anões/Anã guerreira.webp`.
+   - O nome do arquivo e o da pasta aparecem no ShardsVTT como estão. Use letras, números, espaços e hífens.
+   - Mapas terminam com o tamanho em células, que alinha o grid da cena: `assets/maps/Tavernas/Taverna do porto 30x20.webp`.
    - Prefira WebP. PNG e JPG também são aceitos. O GitHub recusa arquivos acima de 100 MB.
 2. Rode `npm install` (só na primeira vez) e `npm run build`.
 3. Faça commit da imagem junto com `thumbs/` e `catalog.json`.
