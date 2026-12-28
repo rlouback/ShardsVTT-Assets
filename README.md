@@ -28,3 +28,7 @@ Não renomeie, mova nem apague arquivos já publicados: o caminho é o `id` do a
 Endereço: `https://raw.githubusercontent.com/rlouback/ShardsVTT-Assets/main/catalog.json`
 
 `file` e `thumb` são relativos à raiz do repositório. `version` só muda se o formato do catálogo mudar.
+
+## Licença
+
+[CC0 1.0](LICENSE): use, modifique e redistribua livremente, inclusive em projetos comerciais, sem precisar dar crédito.
