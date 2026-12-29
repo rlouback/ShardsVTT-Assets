@@ -626,6 +626,166 @@
       "sha256": "370f94b466b6bf918de9d561f7d1376566384215aaa2d1c4c40af2d560b35675"
     },
     {
+      "id": "maps/Floresta_e_Estradas/Caravana_Beira_do_Lago_Noite_32x18",
+      "type": "map",
+      "category": "Floresta e Estradas",
+      "name": "Caravana Beira do Lago Noite",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Floresta_e_Estradas/Caravana_Beira_do_Lago_Noite_32x18.webp",
+      "thumb": "thumbs/maps/Floresta_e_Estradas/Caravana_Beira_do_Lago_Noite_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 420334,
+      "sha256": "29aba383c40c2e943bede0ae4da1875e387aa5a0ca312d8d98a06636fcc98997"
+    },
+    {
+      "id": "maps/Floresta_e_Estradas/Caravana_Cemitério_Névoa_32x18",
+      "type": "map",
+      "category": "Floresta e Estradas",
+      "name": "Caravana Cemitério Névoa",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Floresta_e_Estradas/Caravana_Cemitério_Névoa_32x18.webp",
+      "thumb": "thumbs/maps/Floresta_e_Estradas/Caravana_Cemitério_Névoa_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 653878,
+      "sha256": "43f1d8dfa8d7e9404c64d14059819de60281bbff63e9e0a8f8cc74a1352b7569"
+    },
+    {
+      "id": "maps/Floresta_e_Estradas/Caravana_Clareira_na_Floresta_32x18",
+      "type": "map",
+      "category": "Floresta e Estradas",
+      "name": "Caravana Clareira na Floresta",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Floresta_e_Estradas/Caravana_Clareira_na_Floresta_32x18.webp",
+      "thumb": "thumbs/maps/Floresta_e_Estradas/Caravana_Clareira_na_Floresta_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 496428,
+      "sha256": "09e71357b2a54ee79cac7716025c95bdf5ca988f41bb8a9ead1a486b1f4b5559"
+    },
+    {
+      "id": "maps/Floresta_e_Estradas/Caravana_Cânion_Deserto_32x18",
+      "type": "map",
+      "category": "Floresta e Estradas",
+      "name": "Caravana Cânion Deserto",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Floresta_e_Estradas/Caravana_Cânion_Deserto_32x18.webp",
+      "thumb": "thumbs/maps/Floresta_e_Estradas/Caravana_Cânion_Deserto_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 679496,
+      "sha256": "87ea5b91113e6076cbbb5d981a97f3fc89d0029c81604a06ed0bd2581c94b325"
+    },
+    {
+      "id": "maps/Floresta_e_Estradas/Caravana_Desfiladeiro_Neve_32x18",
+      "type": "map",
+      "category": "Floresta e Estradas",
+      "name": "Caravana Desfiladeiro Neve",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Floresta_e_Estradas/Caravana_Desfiladeiro_Neve_32x18.webp",
+      "thumb": "thumbs/maps/Floresta_e_Estradas/Caravana_Desfiladeiro_Neve_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 677048,
+      "sha256": "e73e315341f2cc5cc595d31e94a02bfc3f03b5d0a589f4db9a22be27fb1f0363"
+    },
+    {
+      "id": "maps/Floresta_e_Estradas/Caravana_Encruzilhada_com_Ruína_32x18",
+      "type": "map",
+      "category": "Floresta e Estradas",
+      "name": "Caravana Encruzilhada com Ruína",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Floresta_e_Estradas/Caravana_Encruzilhada_com_Ruína_32x18.webp",
+      "thumb": "thumbs/maps/Floresta_e_Estradas/Caravana_Encruzilhada_com_Ruína_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 709870,
+      "sha256": "ab6d46c1667b750a2e302446ec11beb8cbde40a11716a60fa8c20dfd84a3db52"
+    },
+    {
+      "id": "maps/Floresta_e_Estradas/Caravana_Penhasco_à_Beira-Mar_32x18",
+      "type": "map",
+      "category": "Floresta e Estradas",
+      "name": "Caravana Penhasco à Beira-Mar",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Floresta_e_Estradas/Caravana_Penhasco_à_Beira-Mar_32x18.webp",
+      "thumb": "thumbs/maps/Floresta_e_Estradas/Caravana_Penhasco_à_Beira-Mar_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 618650,
+      "sha256": "209a56e6bab6005d91556f35ad180d7ccf85a79bde820f47bb7604aa8ec687ea"
+    },
+    {
+      "id": "maps/Floresta_e_Estradas/Caravana_Pomar_Outono_32x18",
+      "type": "map",
+      "category": "Floresta e Estradas",
+      "name": "Caravana Pomar Outono",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Floresta_e_Estradas/Caravana_Pomar_Outono_32x18.webp",
+      "thumb": "thumbs/maps/Floresta_e_Estradas/Caravana_Pomar_Outono_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 839484,
+      "sha256": "4469e63815edcc69546fc557456c7ad93d657ef864c8e9f78ad372d1b5e4672a"
+    },
+    {
+      "id": "maps/Floresta_e_Estradas/Caravana_Ponte_de_Pedra_Noite_32x18",
+      "type": "map",
+      "category": "Floresta e Estradas",
+      "name": "Caravana Ponte de Pedra Noite",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Floresta_e_Estradas/Caravana_Ponte_de_Pedra_Noite_32x18.webp",
+      "thumb": "thumbs/maps/Floresta_e_Estradas/Caravana_Ponte_de_Pedra_Noite_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 467362,
+      "sha256": "ec4d3023e1e3aad247ab2938d531368fea7e4b3073a98e5f899502f59d4bb9e7"
+    },
+    {
+      "id": "maps/Floresta_e_Estradas/Caravana_Pântano_com_Passarelas_32x18",
+      "type": "map",
+      "category": "Floresta e Estradas",
+      "name": "Caravana Pântano com Passarelas",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Floresta_e_Estradas/Caravana_Pântano_com_Passarelas_32x18.webp",
+      "thumb": "thumbs/maps/Floresta_e_Estradas/Caravana_Pântano_com_Passarelas_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 617382,
+      "sha256": "e6f021095cc0016b652df58fb24b4e634a67088cd1915dfea6453c8d7f10e6d1"
+    },
+    {
       "id": "maps/Floresta_e_Estradas/Corredeira_Pinheiros_32x18",
       "type": "map",
       "category": "Floresta e Estradas",
@@ -1266,6 +1426,22 @@
       "sha256": "0d867095e5a87ff0fb54aecb9221bdd9ac7ae6e4b9cc3c401a0c8880700ee8f5"
     },
     {
+      "id": "maps/Laboratórios_e_Oficinas/Biblioteca_Arcana_32x18",
+      "type": "map",
+      "category": "Laboratórios e Oficinas",
+      "name": "Biblioteca Arcana",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Laboratórios_e_Oficinas/Biblioteca_Arcana_32x18.webp",
+      "thumb": "thumbs/maps/Laboratórios_e_Oficinas/Biblioteca_Arcana_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 663868,
+      "sha256": "4b716fecb9c13daa51855f8adc27577448e892021e4a66c33350f104c43d043e"
+    },
+    {
       "id": "maps/Laboratórios_e_Oficinas/Escritório_Arcano_32x18",
       "type": "map",
       "category": "Laboratórios e Oficinas",
@@ -1282,6 +1458,22 @@
       "sha256": "6dc104da935533bcbaccdc733c3f99f16c6570267566928c00973d097db8e474"
     },
     {
+      "id": "maps/Laboratórios_e_Oficinas/Estufa_de_Fungos_em_Ruínas_32x18",
+      "type": "map",
+      "category": "Laboratórios e Oficinas",
+      "name": "Estufa de Fungos em Ruínas",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Laboratórios_e_Oficinas/Estufa_de_Fungos_em_Ruínas_32x18.webp",
+      "thumb": "thumbs/maps/Laboratórios_e_Oficinas/Estufa_de_Fungos_em_Ruínas_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 783650,
+      "sha256": "54f1201bcdf98f7e2df1d60cb78b0a22bc25d2bd2e48184023cf6e0c6b711a1a"
+    },
+    {
       "id": "maps/Laboratórios_e_Oficinas/Forja_Mágica_32x18",
       "type": "map",
       "category": "Laboratórios e Oficinas",
@@ -1296,6 +1488,22 @@
       "height": 1512,
       "bytes": 551912,
       "sha256": "90aafd28f435cbc9adeaba3866be65e666f723e3027ce9262d7411dc3a8e97d1"
+    },
+    {
+      "id": "maps/Laboratórios_e_Oficinas/Forja_Rúnica_Vulcânica_32x18",
+      "type": "map",
+      "category": "Laboratórios e Oficinas",
+      "name": "Forja Rúnica Vulcânica",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Laboratórios_e_Oficinas/Forja_Rúnica_Vulcânica_32x18.webp",
+      "thumb": "thumbs/maps/Laboratórios_e_Oficinas/Forja_Rúnica_Vulcânica_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 516138,
+      "sha256": "d89df6c524f665f8da009c8edbc85ce923de055ad1ccae833db463758f68382d"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Herbário_32x18",
@@ -1330,6 +1538,22 @@
       "sha256": "bb70e69c85cc073ee0cca8a9d1494edaa51f5c72569eb038c02d26565fb47537"
     },
     {
+      "id": "maps/Laboratórios_e_Oficinas/Laboratório_de_Alquimia_no_Esgoto_32x18",
+      "type": "map",
+      "category": "Laboratórios e Oficinas",
+      "name": "Laboratório de Alquimia no Esgoto",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Laboratórios_e_Oficinas/Laboratório_de_Alquimia_no_Esgoto_32x18.webp",
+      "thumb": "thumbs/maps/Laboratórios_e_Oficinas/Laboratório_de_Alquimia_no_Esgoto_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 582408,
+      "sha256": "f0d91b1e2bad8db455fa61f3994f065d295f1238ba8d14501d20762896384840"
+    },
+    {
       "id": "maps/Laboratórios_e_Oficinas/Laboratório_de_Fungos_Caverna_32x18",
       "type": "map",
       "category": "Laboratórios e Oficinas",
@@ -1360,6 +1584,54 @@
       "height": 1512,
       "bytes": 660324,
       "sha256": "62ffbd6d855622a41ff8d1ec226df4b7a52b5f3020e0d47d5cbe6e67bb4c5ec8"
+    },
+    {
+      "id": "maps/Laboratórios_e_Oficinas/Laboratório_de_Gelo_Cristais_32x18",
+      "type": "map",
+      "category": "Laboratórios e Oficinas",
+      "name": "Laboratório de Gelo Cristais",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Laboratórios_e_Oficinas/Laboratório_de_Gelo_Cristais_32x18.webp",
+      "thumb": "thumbs/maps/Laboratórios_e_Oficinas/Laboratório_de_Gelo_Cristais_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 754086,
+      "sha256": "a44f5856da47b8964d3e56ef8f3946f9e4ad56fe088a60120f46dd08cafa1d7e"
+    },
+    {
+      "id": "maps/Laboratórios_e_Oficinas/Laboratório_de_Necromancia_01_32x18",
+      "type": "map",
+      "category": "Laboratórios e Oficinas",
+      "name": "Laboratório de Necromancia 01",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Laboratórios_e_Oficinas/Laboratório_de_Necromancia_01_32x18.webp",
+      "thumb": "thumbs/maps/Laboratórios_e_Oficinas/Laboratório_de_Necromancia_01_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 575672,
+      "sha256": "9de9eac00c6c81a1439903e80df2c0e5f9cd764f2e49a32cdb93b3b8216e1651"
+    },
+    {
+      "id": "maps/Laboratórios_e_Oficinas/Laboratório_de_Necromancia_02_32x18",
+      "type": "map",
+      "category": "Laboratórios e Oficinas",
+      "name": "Laboratório de Necromancia 02",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Laboratórios_e_Oficinas/Laboratório_de_Necromancia_02_32x18.webp",
+      "thumb": "thumbs/maps/Laboratórios_e_Oficinas/Laboratório_de_Necromancia_02_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 670910,
+      "sha256": "bef868f9c80bcc40f06a91281bf4dfe0d0fb825b06942dd63b71929036373a13"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Loja_de_Poções_32x18",
@@ -1394,6 +1666,22 @@
       "sha256": "2a7e6b5783d882b01fde7037d88e5d98b4b048802bef2c0ba17571187b6d88b8"
     },
     {
+      "id": "maps/Laboratórios_e_Oficinas/Observatório_na_Torre_Noite_32x18",
+      "type": "map",
+      "category": "Laboratórios e Oficinas",
+      "name": "Observatório na Torre Noite",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Laboratórios_e_Oficinas/Observatório_na_Torre_Noite_32x18.webp",
+      "thumb": "thumbs/maps/Laboratórios_e_Oficinas/Observatório_na_Torre_Noite_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 450700,
+      "sha256": "805c967da4b80ee05587329ebc40932d943dc31682c77ba7b7b68f355ae8b254"
+    },
+    {
       "id": "maps/Laboratórios_e_Oficinas/Oficina_a_Vapor_32x18",
       "type": "map",
       "category": "Laboratórios e Oficinas",
@@ -1410,6 +1698,22 @@
       "sha256": "1974193c709eefab556ea8862c2b976ac8f072e9cf6f9aaeb18256ebbff90908"
     },
     {
+      "id": "maps/Laboratórios_e_Oficinas/Oficina_de_Bobinas_e_Engrenagens_32x18",
+      "type": "map",
+      "category": "Laboratórios e Oficinas",
+      "name": "Oficina de Bobinas e Engrenagens",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Laboratórios_e_Oficinas/Oficina_de_Bobinas_e_Engrenagens_32x18.webp",
+      "thumb": "thumbs/maps/Laboratórios_e_Oficinas/Oficina_de_Bobinas_e_Engrenagens_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 834018,
+      "sha256": "57c38b1acfcf49b9ba637d784c7bdad415f1563fbfc30431566b5c358a3efb9f"
+    },
+    {
       "id": "maps/Laboratórios_e_Oficinas/Sala_de_Dissecação_32x18",
       "type": "map",
       "category": "Laboratórios e Oficinas",
@@ -1424,6 +1728,38 @@
       "height": 1512,
       "bytes": 528478,
       "sha256": "7dacad4ba25b60524b6bb2c2b3f8722fccff8c756b633552ed2f333495b42151"
+    },
+    {
+      "id": "maps/Laboratórios_e_Oficinas/Sala_de_Dissecação_Mesas_com_Correntes_32x18",
+      "type": "map",
+      "category": "Laboratórios e Oficinas",
+      "name": "Sala de Dissecação Mesas com Correntes",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Laboratórios_e_Oficinas/Sala_de_Dissecação_Mesas_com_Correntes_32x18.webp",
+      "thumb": "thumbs/maps/Laboratórios_e_Oficinas/Sala_de_Dissecação_Mesas_com_Correntes_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 569588,
+      "sha256": "19661fe64c3bbcab6ebd953f0a54ccb5838b42fd7202d17fa62fdbb553974b49"
+    },
+    {
+      "id": "maps/Laboratórios_e_Oficinas/Sala_de_Dissecação_com_Cortinas_32x18",
+      "type": "map",
+      "category": "Laboratórios e Oficinas",
+      "name": "Sala de Dissecação com Cortinas",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Laboratórios_e_Oficinas/Sala_de_Dissecação_com_Cortinas_32x18.webp",
+      "thumb": "thumbs/maps/Laboratórios_e_Oficinas/Sala_de_Dissecação_com_Cortinas_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 691932,
+      "sha256": "cf5a30b9683dc82241a1150eeff520c87b616d1340d8b192473495e6a389f951"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Sala_de_Ritual_32x18",
@@ -1888,6 +2224,22 @@
       "height": 1512,
       "bytes": 705428,
       "sha256": "953da9e59f67db802eba515d16464c39ea38c06cf098d66b4977d0183891d8ba"
+    },
+    {
+      "id": "maps/Pântano_e_Lago/Cabana_da_Bruxa_no_Pântano_32x18",
+      "type": "map",
+      "category": "Pântano e Lago",
+      "name": "Cabana da Bruxa no Pântano",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Pântano_e_Lago/Cabana_da_Bruxa_no_Pântano_32x18.webp",
+      "thumb": "thumbs/maps/Pântano_e_Lago/Cabana_da_Bruxa_no_Pântano_32x18.webp",
+      "width": 2688,
+      "height": 1512,
+      "bytes": 580724,
+      "sha256": "d7f0ae03cd4120ca8999848eb045ba54be82e5b9aac667721ef1b5bb2b27b47d"
     },
     {
       "id": "maps/Pântano_e_Lago/Cabana_no_Pântano_32x18",
