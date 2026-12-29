@@ -578,6 +578,134 @@
       "sha256": "f50ed95b7b2b78fb25df50c964011e230dd62b490a4596563cac62152e875b92"
     },
     {
+      "id": "maps/Cyberpunk/Arena_de_Luta_Clandestina_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Arena de Luta Clandestina",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Arena_de_Luta_Clandestina_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Arena_de_Luta_Clandestina_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 620600,
+      "sha256": "44668111f420fa5372b5170768ba0b263fa421d438c5912ffb02803382368d5a"
+    },
+    {
+      "id": "maps/Cyberpunk/Becos_dos_Fundos_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Becos dos Fundos",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Becos_dos_Fundos_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Becos_dos_Fundos_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 677970,
+      "sha256": "338d49fede0b8af8d2d8e8a678918addbcd4d8de6d68b671377603bb9431a05e"
+    },
+    {
+      "id": "maps/Cyberpunk/Boate_Neon_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Boate Neon",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Boate_Neon_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Boate_Neon_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 428268,
+      "sha256": "3b554a0d79c9c7e35107bc7653688cd3f84c7e7f3fbc40f4d8721bbea815e77f"
+    },
+    {
+      "id": "maps/Cyberpunk/Central_de_Segurança_com_Cofre_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Central de Segurança com Cofre",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Central_de_Segurança_com_Cofre_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Central_de_Segurança_com_Cofre_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 572954,
+      "sha256": "86cd841cdfddeefcd3157b4a76e92aa0712d5e4e4b8855fb3ffac83f06ab9360"
+    },
+    {
+      "id": "maps/Cyberpunk/Clínica_Clandestina_de_Implantes_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Clínica Clandestina de Implantes",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Clínica_Clandestina_de_Implantes_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Clínica_Clandestina_de_Implantes_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 485934,
+      "sha256": "5b7f5b5713bcf10139fd929cfdc3448da413f52d85abcc0d020e4e06f6c0e269"
+    },
+    {
+      "id": "maps/Cyberpunk/Cobertura_de_Luxo_com_Piscina_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Cobertura de Luxo com Piscina",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Cobertura_de_Luxo_com_Piscina_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Cobertura_de_Luxo_com_Piscina_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 546400,
+      "sha256": "b96fb48b7b65af0296aa2b57e5498895dfb813915b988f83ef8c23f7838e372d"
+    },
+    {
+      "id": "maps/Cyberpunk/Cortiço_Vertical_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Cortiço Vertical",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Cortiço_Vertical_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Cortiço_Vertical_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 773950,
+      "sha256": "53c16c1799500f474f0bf5d80919606a052d3feb3e102562422a039732e8092a"
+    },
+    {
+      "id": "maps/Cyberpunk/Cruzamento_Chuva_Noite_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Cruzamento Chuva Noite",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Cruzamento_Chuva_Noite_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Cruzamento_Chuva_Noite_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 536760,
+      "sha256": "73d6dd7a3980b3c9387dac21acf560a98a7a29d55551b4e744e44e4d08ef88f0"
+    },
+    {
       "id": "maps/Cyberpunk/Cruzamento_Neon_32x18",
       "type": "map",
       "category": "Cyberpunk",
@@ -594,6 +722,150 @@
       "sha256": "59584ec3faad02367de4e77290ce0f050dd3313658c9335c5226b2343933d22a"
     },
     {
+      "id": "maps/Cyberpunk/Esconderijo_Hacker_no_Metrô_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Esconderijo Hacker no Metrô",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Esconderijo_Hacker_no_Metrô_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Esconderijo_Hacker_no_Metrô_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 626204,
+      "sha256": "243e02e2468106d3f7b2a6b862a09bdd6f07750e2104cbf5e7210b7d985d5a04"
+    },
+    {
+      "id": "maps/Cyberpunk/Escritório_Corporativo_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Escritório Corporativo",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Escritório_Corporativo_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Escritório_Corporativo_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 628576,
+      "sha256": "c3fa50e77cb699151f1bce69deb5fe36cdd8ed619a19558587ebe28337a7de7f"
+    },
+    {
+      "id": "maps/Cyberpunk/Estacionamento_Abandonado_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Estacionamento Abandonado",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Estacionamento_Abandonado_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Estacionamento_Abandonado_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 512560,
+      "sha256": "5180423455fc7296b35452850cb8b0e9ced9644319f344167d413b5ee5ba5d8c"
+    },
+    {
+      "id": "maps/Cyberpunk/Estande_de_Tiro_e_Arsenal_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Estande de Tiro e Arsenal",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Estande_de_Tiro_e_Arsenal_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Estande_de_Tiro_e_Arsenal_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 508484,
+      "sha256": "7c6f02459d08d7dcfbb21db7a3194b276d2364339eac0210d2a127fc8ac51988"
+    },
+    {
+      "id": "maps/Cyberpunk/Estação_de_Tratamento_Tóxica_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Estação de Tratamento Tóxica",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Estação_de_Tratamento_Tóxica_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Estação_de_Tratamento_Tóxica_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 630854,
+      "sha256": "05224a5aa75e68377815c5acc40c0ebc25b30417c5a847d4e1b7e04c7eb9017d"
+    },
+    {
+      "id": "maps/Cyberpunk/Ferro-Velho_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Ferro-Velho",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Ferro-Velho_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Ferro-Velho_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 861434,
+      "sha256": "561f94f98072db3d0bf1963ce8fc9cf02d5830028903aeae5e770675a8e00d5e"
+    },
+    {
+      "id": "maps/Cyberpunk/Galeria_de_Esgoto_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Galeria de Esgoto",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Galeria_de_Esgoto_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Galeria_de_Esgoto_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 573476,
+      "sha256": "b252faadf68882dff039f5e51ef599efd951bd50b67d675683dac4bdcd9411e2"
+    },
+    {
+      "id": "maps/Cyberpunk/Galpão_de_Carga_com_Caminhão_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Galpão de Carga com Caminhão",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Galpão_de_Carga_com_Caminhão_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Galpão_de_Carga_com_Caminhão_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 613556,
+      "sha256": "2c636ada4bb6a7684486e15c98c9f67296fc9c4a528215f87fb3a2ffebefc7b3"
+    },
+    {
+      "id": "maps/Cyberpunk/Hangar_com_Aeronave_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Hangar com Aeronave",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Hangar_com_Aeronave_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Hangar_com_Aeronave_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 552234,
+      "sha256": "a39bfe0803632c6daec3449cbf606fa736cbd191229e4336ff1036d4c96fe2b1"
+    },
+    {
       "id": "maps/Cyberpunk/Heliponto_Cobertura_32x18",
       "type": "map",
       "category": "Cyberpunk",
@@ -608,6 +880,214 @@
       "height": 756,
       "bytes": 175906,
       "sha256": "017524eca5b07dff9ecb4129eec7c2a6dd3770fc2dac81f45ab69f71b6d4ffa3"
+    },
+    {
+      "id": "maps/Cyberpunk/Heliponto_com_Antenas_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Heliponto com Antenas",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Heliponto_com_Antenas_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Heliponto_com_Antenas_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 530618,
+      "sha256": "a530ecbaaee3e3248e62989302ce34eef7c982b09243c3db784c1464ce9b9f4b"
+    },
+    {
+      "id": "maps/Cyberpunk/Laboratório_de_Biotecnologia_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Laboratório de Biotecnologia",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Laboratório_de_Biotecnologia_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Laboratório_de_Biotecnologia_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 691576,
+      "sha256": "4a75de02a198c8d07285c8db488f3e0002e54a89083baf0315de80ff86b94756"
+    },
+    {
+      "id": "maps/Cyberpunk/Mercado_Sob_o_Viaduto_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Mercado Sob o Viaduto",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Mercado_Sob_o_Viaduto_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Mercado_Sob_o_Viaduto_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 623008,
+      "sha256": "fb8fd1f9f5594979c948ea02cd40f2d37e8f404672e9731df72f853edb67b8e6"
+    },
+    {
+      "id": "maps/Cyberpunk/Oficina_Mecânica_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Oficina Mecânica",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Oficina_Mecânica_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Oficina_Mecânica_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 711084,
+      "sha256": "c66435a69a4d80ed819a57d98f87e3f88300e599a35b72a73bfc9e835b1e9ecb"
+    },
+    {
+      "id": "maps/Cyberpunk/Passarela_Neon_Chuva_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Passarela Neon Chuva",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Passarela_Neon_Chuva_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Passarela_Neon_Chuva_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 468100,
+      "sha256": "6e995d98735deaaf15f31832feb5655d39a84501cd8c6a6c3c301079661c85cc"
+    },
+    {
+      "id": "maps/Cyberpunk/Porto_de_Contêineres_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Porto de Contêineres",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Porto_de_Contêineres_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Porto_de_Contêineres_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 529380,
+      "sha256": "71cfd365bd7aa7ca9973c53d3f283260ae9ff72d9507a1c713e24ec8ebde76ab"
+    },
+    {
+      "id": "maps/Cyberpunk/Praça_Corporativa_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Praça Corporativa",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Praça_Corporativa_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Praça_Corporativa_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 505154,
+      "sha256": "83cfc12d163e0c1e9470acbfc9183413889142d59257d79d5b83612e52669463"
+    },
+    {
+      "id": "maps/Cyberpunk/Saguão_Corporativo_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Saguão Corporativo",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Saguão_Corporativo_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Saguão_Corporativo_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 546020,
+      "sha256": "250ed6f69c2843b1b0c3d04d507e80f61be4a1fc9384a9a889e999a8c8e1a502"
+    },
+    {
+      "id": "maps/Cyberpunk/Sala_de_Reunião_Executiva_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Sala de Reunião Executiva",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Sala_de_Reunião_Executiva_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Sala_de_Reunião_Executiva_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 478788,
+      "sha256": "4f29885db15288bd7fb96ed431451b8263e8445069b9e611b292e161c68bf7b8"
+    },
+    {
+      "id": "maps/Cyberpunk/Sala_de_Servidores_Refrigerada_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Sala de Servidores Refrigerada",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Sala_de_Servidores_Refrigerada_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Sala_de_Servidores_Refrigerada_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 619762,
+      "sha256": "40caf3eb8797d43107819f6cf1bfbfdfb92f2c964d5047ee448186d730498cd3"
+    },
+    {
+      "id": "maps/Cyberpunk/Subestação_Elétrica_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Subestação Elétrica",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Subestação_Elétrica_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Subestação_Elétrica_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 742436,
+      "sha256": "ff83d17b7784375a8152213bc7423402a33ef8b733780caa45be39e4c4061a14"
+    },
+    {
+      "id": "maps/Cyberpunk/Trem_Elevado_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Trem Elevado",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Trem_Elevado_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Trem_Elevado_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 530406,
+      "sha256": "0cadf0d7839d5a552d595e02aa40acbdb49f481b130d74df25d546978d1a1bf0"
+    },
+    {
+      "id": "maps/Cyberpunk/Usina_de_Reciclagem_com_Incinerador_32x18",
+      "type": "map",
+      "category": "Cyberpunk",
+      "name": "Usina de Reciclagem com Incinerador",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Cyberpunk/Usina_de_Reciclagem_com_Incinerador_32x18.webp",
+      "thumb": "thumbs/maps/Cyberpunk/Usina_de_Reciclagem_com_Incinerador_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 693122,
+      "sha256": "0dede7e38eb485c25257dce056536e6d57eecb410e4e82df190e08f2cb4bc78c"
     },
     {
       "id": "maps/Floresta_e_Estradas/Acampamento_Abandonado_32x18",
