@@ -1,4 +1,4 @@
-// Lê assets/<tipo>/<categoria>/<arquivo>, gera thumbs/ e catalog.json.
+// Lê assets/<tipo>/<categoria>/<arquivo> (tokens: assets/tokens/<sistema>/<categoria>/<arquivo>), gera thumbs/ e catalog.json.
 import { createHash } from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -8,10 +8,13 @@ import sharp from 'sharp';
 const CATALOG_VERSION = 1;
 const THUMB_SIZE = 256;
 const TYPES = { tokens: 'token', tiles: 'tile', maps: 'map' };
-// Letras (com acento), números, espaços e hífens: o nome do arquivo é o nome exibido.
-const FILE_PATTERN = /^(tokens|tiles|maps)\/([\p{L}\p{N} -]+)\/([\p{L}\p{N} -]+)\.(webp|png|jpg)$/u;
-// Mapas terminam com o tamanho em células: "Taverna do porto 30x20.webp".
-const MAP_NAME_PATTERN = /^(.+) (\d+)x(\d+)$/;
+// Pastas de assets/tokens e o nome exibido de cada sistema.
+const SYSTEMS = { cthulhu: 'Cthulhu', cyberpunk: 'Cyberpunk', dnd: 'D&D' };
+// Letras (com acento), números, espaços, hífens e "_", que é exibido como espaço.
+const FILE_PATTERN = new RegExp(`^(?:(tokens)/(${Object.keys(SYSTEMS).join('|')})|(tiles|maps))/([\\p{L}\\p{N} _-]+)/([\\p{L}\\p{N} _-]+)\\.webp$`, 'u');
+// Mapas terminam com o tamanho em células: "Taverna_do_porto_30x20.webp".
+const MAP_NAME_PATTERN = /^(.+)[ _](\d+)x(\d+)$/;
+const toLabel = text => text.replaceAll('_', ' ');
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const assetsDir = path.join(root, 'assets');
@@ -24,25 +27,21 @@ const files = entries
 
 const invalid = files.filter(file => {
     const match = file.match(FILE_PATTERN);
-    return !match || (match[1] === 'maps' && !MAP_NAME_PATTERN.test(match[3]));
+    return !match || (match[3] === 'maps' && !MAP_NAME_PATTERN.test(match[5]));
 });
 if (invalid.length) {
-    console.error(`Caminhos fora do padrão <tipo>/<categoria>/<nome>.webp (mapas: <nome> 30x20.webp):\n  ${invalid.join('\n  ')}`);
+    console.error(`Caminhos fora do padrão tokens/<sistema>/<categoria>/<nome>.webp, tiles/<categoria>/<nome>.webp ou maps/<categoria>/<nome>_30x20.webp:\n  ${invalid.join('\n  ')}`);
     process.exit(1);
 }
 
 const ids = files.map(file => file.replace(/\.[a-z]+$/, ''));
-const duplicated = ids.filter((id, index) => ids.indexOf(id) !== index);
-if (duplicated.length) {
-    console.error(`Mesmo nome com extensões diferentes:\n  ${duplicated.join('\n  ')}`);
-    process.exit(1);
-}
 
 await fs.rm(path.join(root, 'thumbs'), { recursive: true, force: true });
 
 const assets = [];
 for (const [index, file] of files.entries()) {
-    const [, folder, category, name] = file.match(FILE_PATTERN);
+    const [, tokensFolder, system, otherFolder, category, name] = file.match(FILE_PATTERN);
+    const folder = tokensFolder ?? otherFolder;
     const map = folder === 'maps' ? name.match(MAP_NAME_PATTERN) : null;
     const buffer = await fs.readFile(path.join(assetsDir, file));
     const { width, height } = await sharp(buffer).metadata();
@@ -55,8 +54,9 @@ for (const [index, file] of files.entries()) {
     assets.push({
         id: ids[index],
         type: TYPES[folder],
-        category,
-        name: map ? map[1] : name,
+        ...(system ? { system: SYSTEMS[system] } : {}),
+        category: toLabel(category),
+        name: toLabel(map ? map[1] : name),
         ...(map ? { cells: { width: Number(map[2]), height: Number(map[3]) } } : {}),
         file: `assets/${file}`,
         thumb,
