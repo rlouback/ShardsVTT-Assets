@@ -14,6 +14,8 @@ const SYSTEMS = { cthulhu: 'Cthulhu', cyberpunk: 'Cyberpunk', dnd: 'D&D' };
 const FILE_PATTERN = new RegExp(`^(?:(tokens)/(${Object.keys(SYSTEMS).join('|')})|(tiles|maps))/([\\p{L}\\p{N} _-]+)/([\\p{L}\\p{N} _-]+)\\.webp$`, 'u');
 // Mapas terminam com o tamanho em células: "Taverna_do_porto_30x20.webp".
 const MAP_NAME_PATTERN = /^(.+)[ _](\d+)x(\d+)$/;
+// Entrada de assets ainda não classificados, fora do git e do catálogo.
+const INBOX = 'organizar/';
 const toLabel = text => text.replaceAll('_', ' ');
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -23,6 +25,7 @@ const entries = await fs.readdir(assetsDir, { recursive: true, withFileTypes: tr
 const files = entries
     .filter(entry => entry.isFile() && entry.name !== '.gitkeep')
     .map(entry => path.relative(assetsDir, path.join(entry.parentPath, entry.name)).replaceAll('\\', '/'))
+    .filter(file => !file.startsWith(INBOX))
     .sort();
 
 const invalid = files.filter(file => {
