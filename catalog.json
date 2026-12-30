@@ -1226,6 +1226,204 @@
       "wallsSha256": "a25c4af23b1c440e530b785e72c0e957eec398f8af3582448ab71390a47baf79"
     },
     {
+      "id": "maps/Deserto/Oásis_Acampamento_32x18",
+      "type": "map",
+      "category": "Deserto",
+      "name": "Oásis Acampamento",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Deserto/Oásis_Acampamento_32x18.webp",
+      "thumb": "thumbs/maps/Deserto/Oásis_Acampamento_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 578016,
+      "sha256": "d71ea5750a2e22624bb7975270ef0352e5599fa5743506cd61e0e5003a277515",
+      "walls": "vtt/Deserto/Oásis_Acampamento_32x18.json",
+      "wallsSha256": "052e27f0dea739a9b421d8906568996396a9549c347aac09023eed14113d0d27"
+    },
+    {
+      "id": "maps/Deserto/Oásis_Cânion_32x18",
+      "type": "map",
+      "category": "Deserto",
+      "name": "Oásis Cânion",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Deserto/Oásis_Cânion_32x18.webp",
+      "thumb": "thumbs/maps/Deserto/Oásis_Cânion_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 819404,
+      "sha256": "5d5da370686d7157972bcdbd5f8c897b5e912aa78dfc263940eff5b88248bfc6",
+      "walls": "vtt/Deserto/Oásis_Cânion_32x18.json",
+      "wallsSha256": "755ea90a9fc94651076af1eedb9e9f4d21a08670fa6d7485227ec5cd0787de97"
+    },
+    {
+      "id": "maps/Deserto/Oásis_Noite_32x18",
+      "type": "map",
+      "category": "Deserto",
+      "name": "Oásis Noite",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Deserto/Oásis_Noite_32x18.webp",
+      "thumb": "thumbs/maps/Deserto/Oásis_Noite_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 462938,
+      "sha256": "b1e81c3976a55294e337cade1e7c1d8f75eb8f31de83298387ae43288a66a509",
+      "walls": "vtt/Deserto/Oásis_Noite_32x18.json",
+      "wallsSha256": "6e7bbfcb9de66f41cba7179fdaa48c78c35b7e39bc7a1c48e64485f4a787001b"
+    },
+    {
+      "id": "maps/Deserto/Oásis_com_Aquedutos_32x18",
+      "type": "map",
+      "category": "Deserto",
+      "name": "Oásis com Aquedutos",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Deserto/Oásis_com_Aquedutos_32x18.webp",
+      "thumb": "thumbs/maps/Deserto/Oásis_com_Aquedutos_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 767108,
+      "sha256": "27686cd8821d2d01a61054a48390d63972256df0db97b12f99a64116741261a6",
+      "walls": "vtt/Deserto/Oásis_com_Aquedutos_32x18.json",
+      "wallsSha256": "3a6d6eadd17982404792be743e2131327fd3fc6c5c34711c2b9c0d479eac2fa3"
+    },
+    {
+      "id": "maps/Deserto/Pirâmide_Armadilhas_32x18",
+      "type": "map",
+      "category": "Deserto",
+      "name": "Pirâmide Armadilhas",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Deserto/Pirâmide_Armadilhas_32x18.webp",
+      "thumb": "thumbs/maps/Deserto/Pirâmide_Armadilhas_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 590824,
+      "sha256": "bec5563da57045e7d8a8dcd7d3cdde939a82dde5044009e131d338fdc137762f",
+      "walls": "vtt/Deserto/Pirâmide_Armadilhas_32x18.json",
+      "wallsSha256": "09fd6852f9842539360f1d1cd5e2fc0f15cc9014b732216d72c9a665bbcc049e"
+    },
+    {
+      "id": "maps/Deserto/Pirâmide_Câmara_do_Sarcófago_32x18",
+      "type": "map",
+      "category": "Deserto",
+      "name": "Pirâmide Câmara do Sarcófago",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Deserto/Pirâmide_Câmara_do_Sarcófago_32x18.webp",
+      "thumb": "thumbs/maps/Deserto/Pirâmide_Câmara_do_Sarcófago_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 704456,
+      "sha256": "be21d5c20bf0df5cf13d5cf27b138a25d5defa28f3d8eac09aee5983cf85d487",
+      "walls": "vtt/Deserto/Pirâmide_Câmara_do_Sarcófago_32x18.json",
+      "wallsSha256": "c041fabc0ddade5f1caa4edec71b9a2db25947fd5cce268b83e119621a7a424e"
+    },
+    {
+      "id": "maps/Deserto/Pirâmide_Labirinto_32x18",
+      "type": "map",
+      "category": "Deserto",
+      "name": "Pirâmide Labirinto",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Deserto/Pirâmide_Labirinto_32x18.webp",
+      "thumb": "thumbs/maps/Deserto/Pirâmide_Labirinto_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 656390,
+      "sha256": "f5516d3dc776cb5082e6694d1b5adca2a5d1e1ea71f1abbd0ce1f5679a2006f5",
+      "walls": "vtt/Deserto/Pirâmide_Labirinto_32x18.json",
+      "wallsSha256": "ff13f6fd1896d7b748dd64dc498ac8c68a2f47beb2c59b045e016d42afd7a67d"
+    },
+    {
+      "id": "maps/Deserto/Templo_Soterrado_Arcos_32x18",
+      "type": "map",
+      "category": "Deserto",
+      "name": "Templo Soterrado Arcos",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Deserto/Templo_Soterrado_Arcos_32x18.webp",
+      "thumb": "thumbs/maps/Deserto/Templo_Soterrado_Arcos_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 586490,
+      "sha256": "655efe209e122f5c50764569e0f814c5d22283da3478db75d47c028310d74be7",
+      "walls": "vtt/Deserto/Templo_Soterrado_Arcos_32x18.json",
+      "wallsSha256": "f7686aa2976b0a394e46220535a2523cb49feebb23108585efdc20cf619fea00"
+    },
+    {
+      "id": "maps/Deserto/Templo_Soterrado_Cânion_32x18",
+      "type": "map",
+      "category": "Deserto",
+      "name": "Templo Soterrado Cânion",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Deserto/Templo_Soterrado_Cânion_32x18.webp",
+      "thumb": "thumbs/maps/Deserto/Templo_Soterrado_Cânion_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 709622,
+      "sha256": "5cf2bbae579ec4d724cc27a9cc605d69635126464621222b4f6045449ed42871",
+      "walls": "vtt/Deserto/Templo_Soterrado_Cânion_32x18.json",
+      "wallsSha256": "2d21ffb3fb036a3310aabf8f3ccd9edef48613d503d3ab07478bc4a6b6acfd3a"
+    },
+    {
+      "id": "maps/Deserto/Templo_Soterrado_Dunas_32x18",
+      "type": "map",
+      "category": "Deserto",
+      "name": "Templo Soterrado Dunas",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Deserto/Templo_Soterrado_Dunas_32x18.webp",
+      "thumb": "thumbs/maps/Deserto/Templo_Soterrado_Dunas_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 646284,
+      "sha256": "6fb265b6f770da25666cc02f998c2155003e167fc141100ddcbe73c0304461c0",
+      "walls": "vtt/Deserto/Templo_Soterrado_Dunas_32x18.json",
+      "wallsSha256": "e6f081e1efc9fdb05aa93398ec4aaac223ead7e5e079be4b9ae2455a73e02618"
+    },
+    {
+      "id": "maps/Deserto/Templo_Soterrado_Escavação_32x18",
+      "type": "map",
+      "category": "Deserto",
+      "name": "Templo Soterrado Escavação",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Deserto/Templo_Soterrado_Escavação_32x18.webp",
+      "thumb": "thumbs/maps/Deserto/Templo_Soterrado_Escavação_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 677302,
+      "sha256": "98d1b7f91b71c109c658c04562e18c91621e50e19eee1581cd1086a31242c612",
+      "walls": "vtt/Deserto/Templo_Soterrado_Escavação_32x18.json",
+      "wallsSha256": "9f1c2a38ad5bc59133da7dae1ba517d29660b09cf3bfee1a8113721ca676e574"
+    },
+    {
       "id": "maps/Floresta_e_Estradas/Acampamento_Abandonado_32x18",
       "type": "map",
       "category": "Floresta e Estradas",
@@ -1746,6 +1944,690 @@
       "sha256": "4c538f0260e2090921a987247f23253d696bef2eaa15f8df2ba067ddbf536227",
       "walls": "vtt/Horror_Anos_1920/Sanatório_Porão_32x18.json",
       "wallsSha256": "74bd16776578817fd691fc5f218ddfc5ae2cf687c73e3491b77538816e88324f"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Biblioteca_Botânica_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Biblioteca Botânica",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Biblioteca_Botânica_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Biblioteca_Botânica_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 840746,
+      "sha256": "460407759d0715197ebb9189a5769397396fe0edef92c0b2ad71d680cf626c28",
+      "walls": "vtt/Horror_Anos_1930/Biblioteca_Botânica_32x18.json",
+      "wallsSha256": "78a0bbf9fb90f0b2356ad25524b81d32c84940deb4f977f4ad889ea868389a14"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Biblioteca_Cartográfica_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Biblioteca Cartográfica",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Biblioteca_Cartográfica_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Biblioteca_Cartográfica_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 741550,
+      "sha256": "f489e741c7c34dd021488d29adbeafd9619dc534a1d49eeae72b2ddb56803121",
+      "walls": "vtt/Horror_Anos_1930/Biblioteca_Cartográfica_32x18.json",
+      "wallsSha256": "61886022ef65d3a8e25412179a1f1fffe84acdab0a6537f6069716ca1295ec4d"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Biblioteca_Rotunda_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Biblioteca Rotunda",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Biblioteca_Rotunda_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Biblioteca_Rotunda_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 713636,
+      "sha256": "3e153543b3536705120d6fe215d1bf947ee7ed043c33aee90db750adf54fa0c6",
+      "walls": "vtt/Horror_Anos_1930/Biblioteca_Rotunda_32x18.json",
+      "wallsSha256": "fcbccebfbabf4eae30ed5482f9d0234da394e46e84c4b11a2306afdf0b6c13e6"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Biblioteca_Rural_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Biblioteca Rural",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Biblioteca_Rural_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Biblioteca_Rural_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 689224,
+      "sha256": "fa281689557a107d9b36c6ad21351112babc04d3aa7aaca2588c12b316befaa6",
+      "walls": "vtt/Horror_Anos_1930/Biblioteca_Rural_32x18.json",
+      "wallsSha256": "3e367c8a4df3d8b12dd19b2748c8788cfda71db8c61faa6bb1ffaa55552e0599"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Biblioteca_Subsolo_Inundado_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Biblioteca Subsolo Inundado",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Biblioteca_Subsolo_Inundado_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Biblioteca_Subsolo_Inundado_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 587202,
+      "sha256": "3ea0d48aa1a1dbdcec349d4b823d2a65ec010b5e32a6c34c05e6363a99a01761",
+      "walls": "vtt/Horror_Anos_1930/Biblioteca_Subsolo_Inundado_32x18.json",
+      "wallsSha256": "f32e5539a75df40b3f93730b729bcf2383f9139d964880954042069d50e073aa"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Biblioteca_Subterrânea_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Biblioteca Subterrânea",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Biblioteca_Subterrânea_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Biblioteca_Subterrânea_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 651772,
+      "sha256": "ed91a0a8f5386b36ba4847611283ef2962c8737e9e39154505caf564490ec12e",
+      "walls": "vtt/Horror_Anos_1930/Biblioteca_Subterrânea_32x18.json",
+      "wallsSha256": "a507edf8c2f81e6dd5e34c6cc5612d20b45c1c4d093a96ee15813a4aae808c4b"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Biblioteca_Universitária_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Biblioteca Universitária",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Biblioteca_Universitária_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Biblioteca_Universitária_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 712358,
+      "sha256": "6672cec76e81a250601e9e799a12c996f15eb0b6a8eda5bb864f186a7e5b09e3",
+      "walls": "vtt/Horror_Anos_1930/Biblioteca_Universitária_32x18.json",
+      "wallsSha256": "edc9233ed2e71bbc0849cbffbbddcaf2d248d3d19e3aaafb60c1187cb2cd1461"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Biblioteca_com_Claustro_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Biblioteca com Claustro",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Biblioteca_com_Claustro_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Biblioteca_com_Claustro_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 870032,
+      "sha256": "7e85ea41971ad8bcc68539be5bd855076752c73f183c04d046aa0d0db8276b1f",
+      "walls": "vtt/Horror_Anos_1930/Biblioteca_com_Claustro_32x18.json",
+      "wallsSha256": "17bb67fdd53f35300b5e19d8b7e0ee9bf21f78a3feaa8b066022cd88553f71d9"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Biblioteca_com_Observatório_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Biblioteca com Observatório",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Biblioteca_com_Observatório_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Biblioteca_com_Observatório_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 829310,
+      "sha256": "ceea3be37569b4aee9bba0876f5ea3dd88e99a41b8863dfc5cf60d51662a2b45",
+      "walls": "vtt/Horror_Anos_1930/Biblioteca_com_Observatório_32x18.json",
+      "wallsSha256": "81180c34e2255e43b1cd716778171bea8b00b72fdab5d865a4c14c17d2114132"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Clube_de_Jazz_Art_Déco_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Clube de Jazz Art Déco",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Clube_de_Jazz_Art_Déco_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Clube_de_Jazz_Art_Déco_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 669112,
+      "sha256": "05ceb5a11687896676e3b1b6d7da8b928b464f506f7d7bf8356eed881e7bb9e5",
+      "walls": "vtt/Horror_Anos_1930/Clube_de_Jazz_Art_Déco_32x18.json",
+      "wallsSha256": "536a004847ab05832da982877f8f2abde646fc91a873a6b41347e59e6a2db819"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Clube_de_Jazz_Neve_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Clube de Jazz Neve",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Clube_de_Jazz_Neve_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Clube_de_Jazz_Neve_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 709250,
+      "sha256": "9f07cdbbf5d631b487ed9770882ba91816976039db33dbd961fa02ffdf86e1a2",
+      "walls": "vtt/Horror_Anos_1930/Clube_de_Jazz_Neve_32x18.json",
+      "wallsSha256": "d0e1bfa5568d3f52ee81ff477c012a3b7ee7b82f9344eee3034893254ba9233b"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Clube_de_Jazz_Teatro_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Clube de Jazz Teatro",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Clube_de_Jazz_Teatro_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Clube_de_Jazz_Teatro_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 703244,
+      "sha256": "9501524ef901caf8ef6dec09adb6f7f1a4615c81fb18c106b9d6746c7de8954f",
+      "walls": "vtt/Horror_Anos_1930/Clube_de_Jazz_Teatro_32x18.json",
+      "wallsSha256": "a2e4594e649acbb8bebf62c0fc830f78458a75ef912347cc201139ae59f609b2"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Clube_de_Jazz_no_Cais_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Clube de Jazz no Cais",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Clube_de_Jazz_no_Cais_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Clube_de_Jazz_no_Cais_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 580732,
+      "sha256": "aa176bad137f6fb532c84a1c773b6690ca537d4bf92894cbd3a5dbf7a1e8ce9e",
+      "walls": "vtt/Horror_Anos_1930/Clube_de_Jazz_no_Cais_32x18.json",
+      "wallsSha256": "25abde255c47b3e5d8fa68998426c52e2399cd601ca0ca4b80d44b2e7f315c46"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Clube_de_Jazz_no_Jardim_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Clube de Jazz no Jardim",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Clube_de_Jazz_no_Jardim_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Clube_de_Jazz_no_Jardim_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 916850,
+      "sha256": "9815c031ea5197d02e0afa6fbbfc6351b11ec8a8d97dbc9eb98abaccb54a7dd4",
+      "walls": "vtt/Horror_Anos_1930/Clube_de_Jazz_no_Jardim_32x18.json",
+      "wallsSha256": "f3ecb36af6d1a92634f6a6972f653c19d12d11e414982257bcb6e0c7b68f8082"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Enfermaria_Costeira_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Enfermaria Costeira",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Enfermaria_Costeira_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Enfermaria_Costeira_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 761348,
+      "sha256": "da2d830385c7e4b38f7995d7b9e7583707a11bb27b663915dfe612866fe52604",
+      "walls": "vtt/Horror_Anos_1930/Enfermaria_Costeira_32x18.json",
+      "wallsSha256": "7a6c39526899cddbcbc88d1f67823617cb9097b82435e1f3f3556967c62f25e5"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Enfermaria_Neve_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Enfermaria Neve",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Enfermaria_Neve_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Enfermaria_Neve_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 713254,
+      "sha256": "b65f363a77a71cbb4f0e7c3c3a37f3783f4d25e85180150bb14e750928d00b1d",
+      "walls": "vtt/Horror_Anos_1930/Enfermaria_Neve_32x18.json",
+      "wallsSha256": "2a140eebbcd232c5c646c49e59cd513492c26d6e4020ee321f71387ddf54ba62"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Enfermaria_Urbana_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Enfermaria Urbana",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Enfermaria_Urbana_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Enfermaria_Urbana_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 779532,
+      "sha256": "6cefb7d2e89d4ca4a74a60019369d6bd4fb12264afe54c4cf89990c97afb3dc5",
+      "walls": "vtt/Horror_Anos_1930/Enfermaria_Urbana_32x18.json",
+      "wallsSha256": "05ed5245af77818ba33ee4086c8e4c7a7e212ddb08258e53caf959d49dfc5f74"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Hospital_Rural_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Hospital Rural",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Hospital_Rural_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Hospital_Rural_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 882970,
+      "sha256": "68b79b3c5d6faeb448686587042f0a581a22c955d0393601836de0c5f8b202d7",
+      "walls": "vtt/Horror_Anos_1930/Hospital_Rural_32x18.json",
+      "wallsSha256": "feb0df799094a256f53e7677144efc2a0593b755d479a77f2452ebbcaf49267d"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Hospital_Sala_de_Cirurgia_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Hospital Sala de Cirurgia",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Hospital_Sala_de_Cirurgia_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Hospital_Sala_de_Cirurgia_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 647976,
+      "sha256": "309f5f38a7c4d1af8df8eb50f23aedad5f9c300581fb5f1256bf2f06c6cded4b",
+      "walls": "vtt/Horror_Anos_1930/Hospital_Sala_de_Cirurgia_32x18.json",
+      "wallsSha256": "5e1f0213db8801cf2944e11e393b9ad6e1fb7313b6140c0e1aadc523751c6b03"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Necrotério_Anfiteatro_de_Anatomia_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Necrotério Anfiteatro de Anatomia",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Necrotério_Anfiteatro_de_Anatomia_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Necrotério_Anfiteatro_de_Anatomia_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 712338,
+      "sha256": "e18133a1b59315fc514f9bb4de2814f077dc4011345dab12e0c78bdff9b8c4d2",
+      "walls": "vtt/Horror_Anos_1930/Necrotério_Anfiteatro_de_Anatomia_32x18.json",
+      "wallsSha256": "d9998ef5672aa9f4b4e2b40dba2d86d27e42757b3873bc23c98b35a04082b633"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Necrotério_Subterrâneo_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Necrotério Subterrâneo",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Necrotério_Subterrâneo_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Necrotério_Subterrâneo_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 675156,
+      "sha256": "52d619b2f0166528a8e3fbdc7fb66c3b1f4de3f507cc5f71693d6f6684baf3e7",
+      "walls": "vtt/Horror_Anos_1930/Necrotério_Subterrâneo_32x18.json",
+      "wallsSha256": "ae81c0400a59751744bf1433cfa2cf351d138b727135cde0b02199ce51f97934"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Capela_Abandonada_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Capela Abandonada",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Capela_Abandonada_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Capela_Abandonada_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 752956,
+      "sha256": "78015f4f948f2af3ca418123e5cc930c3a06fbe83e3cee079f882c4e1fbc3646",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Capela_Abandonada_32x18.json",
+      "wallsSha256": "0b25bdf100db1b4ccec1cb17b0d21171345198ed9cb018e006ff8dab86872928"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Casa_com_Estufa_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Casa com Estufa",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Casa_com_Estufa_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Casa_com_Estufa_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 720496,
+      "sha256": "8c4bdb4bfef221b6b0b486cdf1561b9513441e58dfcf5e10d62985d3614aca27",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Casa_com_Estufa_32x18.json",
+      "wallsSha256": "1df83582531aa2d9640ed80868f1c26523bed1e0049e5312f2dbba27d913c316"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Casa_de_Campo_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Casa de Campo",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Casa_de_Campo_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Casa_de_Campo_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 712544,
+      "sha256": "48c84ddb0941eccfbba27e8427295f8a92a2e3e84053916fd690c27e46f5b253",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Casa_de_Campo_32x18.json",
+      "wallsSha256": "81cec5e8b02fcf62899c8f928aa0c9accd2294ba242861d6ebb0ad999288bf8a"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Casa_no_Penhasco_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Casa no Penhasco",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Casa_no_Penhasco_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Casa_no_Penhasco_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 639234,
+      "sha256": "fca8391c84eb3f2d7d940a8a3fd7bbe664e0c1c41c7388f16b02f3a40190f0e8",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Casa_no_Penhasco_32x18.json",
+      "wallsSha256": "828823d7d424d4a336d2a2ca43f63d5250e90b75820b9f4574b1bb47011dfa9c"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Casarão_Outono_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Casarão Outono",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Casarão_Outono_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Casarão_Outono_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 683268,
+      "sha256": "e673b30a6a9697d885c9e03ae3b270250aaf862d97ab09bf67574a400b665855",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Casarão_Outono_32x18.json",
+      "wallsSha256": "2c8d18b09f687c45b2910f6341668fa547f7a41c4012ad5f853619abd3af4f3b"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Catacumbas_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Catacumbas",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Catacumbas_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Catacumbas_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 564008,
+      "sha256": "e835c9c0b8775cfde126deb8aae54e48cba5dc3d4afbdd70c342cfb191ef50ce",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Catacumbas_32x18.json",
+      "wallsSha256": "43bd85d3cb712628fd916eb4607ed8aa0413ab56ab087f647095763529606884"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Chalé_à_Beira-mar_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Chalé à Beira-mar",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Chalé_à_Beira-mar_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Chalé_à_Beira-mar_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 697850,
+      "sha256": "25e77593238f4267128cf09262bf97038e972bb6c9f2b95181b39979d5c3e9eb",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Chalé_à_Beira-mar_32x18.json",
+      "wallsSha256": "987610ab7d56968bd8327523ed114621833bd40fd0225a22f31e36dea520928b"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Fundos_do_Bar_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Fundos do Bar",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Fundos_do_Bar_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Fundos_do_Bar_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 555448,
+      "sha256": "df29940f035b189d428c737b45b1a267202c7fda549ebae3968d08922802afd5",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Fundos_do_Bar_32x18.json",
+      "wallsSha256": "998f60cd4188abd2fc1d0d14701aea9abe885cc434865ee6c18a498fab4973f3"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Gabinete_de_Estudos_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Gabinete de Estudos",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Gabinete_de_Estudos_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Gabinete_de_Estudos_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 647996,
+      "sha256": "be2276c78b29abfbd78e0a65235357fd910164eec47c4fb03dba6daf708407af",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Gabinete_de_Estudos_32x18.json",
+      "wallsSha256": "8e334b29fa0cf949990b19df4ad75ff9d318df39f01bad4dfb2cae7b0bc02365"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Igreja_com_Cemitério_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Igreja com Cemitério",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Igreja_com_Cemitério_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Igreja_com_Cemitério_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 815142,
+      "sha256": "cab9e98c179008ad60ee0f9a0663c88509bbab4c81d126f4ba4d969ac9489da3",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Igreja_com_Cemitério_32x18.json",
+      "wallsSha256": "fe0b1dcda79524b41935aae3c14564cbcce9b5b44a117fb26c23c34a06ff4d0f"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Jardim_de_Inverno_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Jardim de Inverno",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Jardim_de_Inverno_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Jardim_de_Inverno_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 901258,
+      "sha256": "5723242a9f02cc37398dc3e16f075dfeea3fb36f43569e24defa24faff3cd8cb",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Jardim_de_Inverno_32x18.json",
+      "wallsSha256": "348b3a6764abf5315a21d9d52b2f846a9db6bac63fa405811347a2bff0aa46ef"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Mansão_Urbana_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Mansão Urbana",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Mansão_Urbana_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Mansão_Urbana_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 676688,
+      "sha256": "9f80ae43c546099e0df6ca27ccae43fb61ec3cc0cea9359441f3a0f8ce560344",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Mansão_Urbana_32x18.json",
+      "wallsSha256": "ef460abb49bebcd18b3c8ba8d49fbaa55302a86087124c6c76853183a9aacd2f"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Mansão_com_Pavilhão_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Mansão com Pavilhão",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Mansão_com_Pavilhão_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Mansão_com_Pavilhão_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 815594,
+      "sha256": "aae131ebd3f277d24d30e7b875093694d2b240502217195b7a844c19daf07031",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Mansão_com_Pavilhão_32x18.json",
+      "wallsSha256": "f7497d224036cf5a02ceefa1fd710eaf4d7e79768c28006eaecce3f16c1412ba"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Pavilhão_de_Vidro_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Pavilhão de Vidro",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Pavilhão_de_Vidro_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Pavilhão_de_Vidro_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 821228,
+      "sha256": "7b28c7c2939ca52e6446794bd989ebb2f3268e63ae09b8394cdaeca619792ece",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Pavilhão_de_Vidro_32x18.json",
+      "wallsSha256": "c36693823f05110e8c74ef0b8028ee7684c1ee0badccb56be6203c9f619825f6"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Porão_de_Pedra_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Porão de Pedra",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Porão_de_Pedra_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Porão_de_Pedra_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 550840,
+      "sha256": "15241f729d6063f993cf9611f5597a5edb1bed19d6dade7f90afe10ba868a5fe",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Porão_de_Pedra_32x18.json",
+      "wallsSha256": "a4a32a620bc2da1055ca8e6f7ebf6d7da2eb4b6937657f7edd92b212013a5124"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Quarto_Secreto_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Quarto Secreto",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Quarto_Secreto_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Quarto_Secreto_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 401946,
+      "sha256": "9d4faa23d37c03fc8c4cbd2bfa3aa95582660b842a56aaa41c98e785ac8f58ad",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Quarto_Secreto_32x18.json",
+      "wallsSha256": "05dacdc9405a991bd1af8a35c43c259df415ae242d10ab5eca4a85da3d04f9ce"
+    },
+    {
+      "id": "maps/Horror_Anos_1930/Sessão_Espírita_Sala_Vitoriana_32x18",
+      "type": "map",
+      "category": "Horror Anos 1930",
+      "name": "Sessão Espírita Sala Vitoriana",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Horror_Anos_1930/Sessão_Espírita_Sala_Vitoriana_32x18.webp",
+      "thumb": "thumbs/maps/Horror_Anos_1930/Sessão_Espírita_Sala_Vitoriana_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 600962,
+      "sha256": "c2e1bbe2d0db17cc8f67c3a3b6df6b3f12e4e23890dfe1cad1ef116cf3ee4733",
+      "walls": "vtt/Horror_Anos_1930/Sessão_Espírita_Sala_Vitoriana_32x18.json",
+      "wallsSha256": "d512ecace6b399dd1fd7f1602fd117f5bd19bfeaed405b8332e439755f19d871"
     },
     {
       "id": "maps/Igrejas_e_Templos/Basílica_Noite_32x18",
@@ -2792,6 +3674,186 @@
       "wallsSha256": "e33908817a40d255df26f9184596d3450e90b1993d2a73e829b79401aa7833fa"
     },
     {
+      "id": "maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Anã_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Sala do Trono em Ruínas Anã",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Anã_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Anã_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 786460,
+      "sha256": "8c3fa22aa8be0621c9722fafe1285b991b309c2f3071fbf0347fb378339119c1",
+      "walls": "vtt/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Anã_32x18.json",
+      "wallsSha256": "0ce7bbd05014a45d31cca297b13ad9a8811cb08725acc2dc343d2e9a0a21ad42"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Caverna_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Sala do Trono em Ruínas Caverna",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Caverna_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Caverna_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 579858,
+      "sha256": "4e499fdefce4819f8c730b5a4de73960331a8f895693b888bdb9cfacaff4c093",
+      "walls": "vtt/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Caverna_32x18.json",
+      "wallsSha256": "2a38fdf036c11202ec15ff5170a3fb35ca3f353bd38c9db8a92edd8d45c53938"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Colunas_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Sala do Trono em Ruínas Colunas",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Colunas_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Colunas_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 755476,
+      "sha256": "3b9d843f575918139f69b1c8b5f2fdf7a9bcd603aa4006946dd2c1b2fa297379",
+      "walls": "vtt/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Colunas_32x18.json",
+      "wallsSha256": "dbbd814063a2829c3fe8611842692e0993b34c9c7d435ad22ba0556180d63afd"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Deserto_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Sala do Trono em Ruínas Deserto",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Deserto_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Deserto_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 613426,
+      "sha256": "362a671ee862e00a6d97894e150cfec5c42afc1d7d80f6d1e80c6525f14ff075",
+      "walls": "vtt/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Deserto_32x18.json",
+      "wallsSha256": "557f121651c2e5de6a91bdf12878154c93efc2c8857030a6b1d81596f7061c92"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Floresta_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Sala do Trono em Ruínas Floresta",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Floresta_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Floresta_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 791688,
+      "sha256": "a3eebf0c0aadddb80eeb4cccf4e094d09b0c4a5e04390393bd4235f2d322fb89",
+      "walls": "vtt/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Floresta_32x18.json",
+      "wallsSha256": "8c9f6eb40325f80c58029e908699724691245c7624813f0a8b29a5c48806e6ef"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Inundada_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Sala do Trono em Ruínas Inundada",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Inundada_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Inundada_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 660650,
+      "sha256": "8a0b13bfb34cabfd94a61fa9dea03c09f346d4dca7e6498ca93c8f7e94fa072e",
+      "walls": "vtt/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Inundada_32x18.json",
+      "wallsSha256": "7c4765f81e8c70da147cb4a62a5c0c0819d7fe84920a93c15b89d6bc773f0d27"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Mausoléu_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Sala do Trono em Ruínas Mausoléu",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Mausoléu_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Mausoléu_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 724204,
+      "sha256": "cb2a87cdeba5815da3831420987304b69bdfa67e11aff2dae3b216edb28d9771",
+      "walls": "vtt/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Mausoléu_32x18.json",
+      "wallsSha256": "be5220294e8c79f8c6ba8ac5c4bb5584380f91ee55d138e41e4da48dd6e07c51"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Neve_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Sala do Trono em Ruínas Neve",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Neve_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Neve_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 767240,
+      "sha256": "dc7c74be43c740d64338b02785bb7d99d9068f184996d292554ec12464d5252b",
+      "walls": "vtt/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Neve_32x18.json",
+      "wallsSha256": "2abf5f86846779525eb1288730b68f36c5d06f66e36d8c9ab186aec53b7cca60"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Vitrais_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Sala do Trono em Ruínas Vitrais",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Vitrais_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Vitrais_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 620668,
+      "sha256": "cc17c95483b78e748316d4dac92bd75dafdcba0e1ccd489e07880f35e0956f9b",
+      "walls": "vtt/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Vitrais_32x18.json",
+      "wallsSha256": "5db4a96f58b3e72a20a8f681991866b00d2c8a3fc831cd9369b9f8caf24a23af"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Vulcânica_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Sala do Trono em Ruínas Vulcânica",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Vulcânica_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Vulcânica_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 500978,
+      "sha256": "ab17a57a6c1ad1e64c92b401dc65b132442f9674c5fa8de2c24b14941fcdf27b",
+      "walls": "vtt/Masmorras_e_Cavernas/Sala_do_Trono_em_Ruínas_Vulcânica_32x18.json",
+      "wallsSha256": "d5b73ababfd002d4887b029887dad3c757cb69ad0071577579e2755a66e69072"
+    },
+    {
       "id": "maps/Masmorras_e_Cavernas/Templo_do_Dragão_32x18",
       "type": "map",
       "category": "Masmorras e Cavernas",
@@ -2808,6 +3870,168 @@
       "sha256": "77ab72da9ec04d5a401dbb9978fd5580a55f7d38495c7209321ea282bd0ff3cc",
       "walls": "vtt/Masmorras_e_Cavernas/Templo_do_Dragão_32x18.json",
       "wallsSha256": "8bb264c87a0092850958de8934d1c1e42a2416d17ea7d2d30d1fc87394e6b11b"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Anão_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Templo em Ruínas Anão",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Anão_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Anão_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 738398,
+      "sha256": "f7dd6fe20c3a699a93e5d39594cc2a527e1d648237eda3e2f6e980d5e492da3d",
+      "walls": "vtt/Masmorras_e_Cavernas/Templo_em_Ruínas_Anão_32x18.json",
+      "wallsSha256": "8612555f78b8d7e7aab2ed79fba714d74a724edb4e13d12be5207b2be6ac17d5"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Catedral_Profana_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Templo em Ruínas Catedral Profana",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Catedral_Profana_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Catedral_Profana_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 552024,
+      "sha256": "d30ff9bf4c469e87c0458455d444ad15d3e7f59755c1f2386ee46f13d3ce85a5",
+      "walls": "vtt/Masmorras_e_Cavernas/Templo_em_Ruínas_Catedral_Profana_32x18.json",
+      "wallsSha256": "cceee0a6813ef6b54fcf9e98c8f3a4f56f1f211d988fbbf7c96c09a6e05c0d85"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Caverna_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Templo em Ruínas Caverna",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Caverna_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Caverna_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 566876,
+      "sha256": "431453b9a990be6f52b80bde143b5ba446cab8b2fa618fb13d9f5c5d3de60fd3",
+      "walls": "vtt/Masmorras_e_Cavernas/Templo_em_Ruínas_Caverna_32x18.json",
+      "wallsSha256": "677b473f953ccaf0baf2173431f0b34d1b703d132ec0007733e424d7aff2df5c"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Celas_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Templo em Ruínas Celas",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Celas_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Celas_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 663588,
+      "sha256": "9b33017d9bd99977fc5c8cb12d76f7befab08d47ca3f05687c810b7a7f4fe596",
+      "walls": "vtt/Masmorras_e_Cavernas/Templo_em_Ruínas_Celas_32x18.json",
+      "wallsSha256": "c0503b073e41bbf7dacbec1ddf31eadf5230e53bdd3ce4bc524ae95b4bc08762"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Cripta_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Templo em Ruínas Cripta",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Cripta_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Cripta_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 661798,
+      "sha256": "c7c6ad719d2950252dbc60811e12b6802b89df92d5e32604efb12de76ab82220",
+      "walls": "vtt/Masmorras_e_Cavernas/Templo_em_Ruínas_Cripta_32x18.json",
+      "wallsSha256": "0b54f2a09a208923286a6afec38cd68156b442d49ed41a5c41b58fcb67d6d091"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Inundado_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Templo em Ruínas Inundado",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Inundado_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Inundado_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 576050,
+      "sha256": "57294e5b2f4866445d85e4219e776cf154e4bf31b99c7d1fb6193093d7b42b1d",
+      "walls": "vtt/Masmorras_e_Cavernas/Templo_em_Ruínas_Inundado_32x18.json",
+      "wallsSha256": "0124d8fb34e00fd0c6b8ed19363d4970cbd9ee62aa45be64f1c76f988c882216"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Neve_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Templo em Ruínas Neve",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Neve_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Neve_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 693256,
+      "sha256": "d7abac43247ad65b0777abdfd04e522611924ab9d7749cc383809a64e3d4c745",
+      "walls": "vtt/Masmorras_e_Cavernas/Templo_em_Ruínas_Neve_32x18.json",
+      "wallsSha256": "4b615cfbff8853372ae2a83f090fc0029025f42fe0cdd0854811fb9e302f8653"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Pântano_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Templo em Ruínas Pântano",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Pântano_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Pântano_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 757876,
+      "sha256": "4d859e0c674c8740c6498849fbe48ed30c5a128de52b13d073aea7b2a7295c2e",
+      "walls": "vtt/Masmorras_e_Cavernas/Templo_em_Ruínas_Pântano_32x18.json",
+      "wallsSha256": "e9afe1e163668d967aec0c2ff1a0b4bdeecaf06f9e5bbb7e10b83ab5e7381ccd"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Vulcânico_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Templo em Ruínas Vulcânico",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Vulcânico_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Templo_em_Ruínas_Vulcânico_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 580960,
+      "sha256": "fb0686179b3d3188836a5b855f44a75a50c21647fe125fd32289cd5b3827e665",
+      "walls": "vtt/Masmorras_e_Cavernas/Templo_em_Ruínas_Vulcânico_32x18.json",
+      "wallsSha256": "2cbe9726010714e2e6ed0090f4e167ce99d9f4bd60240f4b4b6ee7c8385e4e0e"
     },
     {
       "id": "maps/Navio_e_Costa/Contrabandistas_Basalto_Entardecer_32x18",
@@ -11647,6 +12871,344 @@
       "height": 623,
       "bytes": 52952,
       "sha256": "f63b0876145ac74775fb102421710b54b62641c08df9447fdabcd353138d7b04"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_F01_Patrulheira",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter F01 Patrulheira",
+      "file": "assets/tokens/dnd/Shifters/Shifter_F01_Patrulheira.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_F01_Patrulheira.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 415600,
+      "sha256": "6a1dfaf7bd3b45ad320954c74735d6f0bf60b9d2936d517c3d68b2563ab80157"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_F02_Ladina",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter F02 Ladina",
+      "file": "assets/tokens/dnd/Shifters/Shifter_F02_Ladina.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_F02_Ladina.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 319420,
+      "sha256": "a2310ef52ad9960b1f75804b90c8e89bcb1021e7fb9505818b31c147f505db27"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_F03_Druida",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter F03 Druida",
+      "file": "assets/tokens/dnd/Shifters/Shifter_F03_Druida.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_F03_Druida.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 621170,
+      "sha256": "4a78766c70c80b1a3676d69f3c6e3eb7d38aec088cac6c41ffb51809b667c767"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_F04_Druida",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter F04 Druida",
+      "file": "assets/tokens/dnd/Shifters/Shifter_F04_Druida.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_F04_Druida.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 438834,
+      "sha256": "c22d5db5ba8f2b884c2d08a7a36ff84ad48f64baefd0bd7b8f3a9152d0f598eb"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_F05_Monja",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter F05 Monja",
+      "file": "assets/tokens/dnd/Shifters/Shifter_F05_Monja.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_F05_Monja.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 328872,
+      "sha256": "d3b4ad509ee425abccbab53387699961ac1667afcc89cc06b5158716ff3223fd"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_F06_Ladina",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter F06 Ladina",
+      "file": "assets/tokens/dnd/Shifters/Shifter_F06_Ladina.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_F06_Ladina.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 197040,
+      "sha256": "f426f69988c0f0031d67f53e572253aa77923acaf648e3a841cf76f0bd58833f"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_F07_Barda",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter F07 Barda",
+      "file": "assets/tokens/dnd/Shifters/Shifter_F07_Barda.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_F07_Barda.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 325630,
+      "sha256": "d12de1176fa75bb934cfe8b87fa8d0fa0f0afc2818616bfeb12aabaf651a8e0d"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_F08_Feiticeira",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter F08 Feiticeira",
+      "file": "assets/tokens/dnd/Shifters/Shifter_F08_Feiticeira.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_F08_Feiticeira.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 343634,
+      "sha256": "e79d2feb5fbfda21bb496b25aad396eb02eeffeddcc9233a4db9ec88ef9641a0"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_F09_Maga",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter F09 Maga",
+      "file": "assets/tokens/dnd/Shifters/Shifter_F09_Maga.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_F09_Maga.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 375960,
+      "sha256": "8822769caae6aaac2d54dfc508c86fa6c0f38c6de7b1d4e928c48768bd225042"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_F10_Bárbara",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter F10 Bárbara",
+      "file": "assets/tokens/dnd/Shifters/Shifter_F10_Bárbara.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_F10_Bárbara.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 295694,
+      "sha256": "ebe02617d23452029649a8fe19905696d5da2910274ceed6683222d5243cffd0"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_F11_Clériga",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter F11 Clériga",
+      "file": "assets/tokens/dnd/Shifters/Shifter_F11_Clériga.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_F11_Clériga.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 370522,
+      "sha256": "d4c0caf7f7df51fbd4247df56df1ba8c74c2a6e7bed1637c0228faa1c6e4011d"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_F12_Paladina",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter F12 Paladina",
+      "file": "assets/tokens/dnd/Shifters/Shifter_F12_Paladina.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_F12_Paladina.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 391026,
+      "sha256": "51c25c745c1405378f289b2e6885edee61f7ab7234b1ff4383a204dc4f22ecb7"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_F13_Pirata",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter F13 Pirata",
+      "file": "assets/tokens/dnd/Shifters/Shifter_F13_Pirata.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_F13_Pirata.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 371566,
+      "sha256": "e978a8b9915c50f8e38527ef4003547d8575a26c5ffc557547d501a1f5ae36fc"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_M01_Bárbaro",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M01 Bárbaro",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M01_Bárbaro.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M01_Bárbaro.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 361280,
+      "sha256": "5e934e410d1133c5bff59654ab003cbf0dbb1b7ff3ef24c10ed90f5509371e0f"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_M02_Druida",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M02 Druida",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M02_Druida.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M02_Druida.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 483506,
+      "sha256": "4a8128e9d65fce6a4b98969ee380afc059a71011d46e685ed164d4c419439eca"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_M03_Monge",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M03 Monge",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M03_Monge.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M03_Monge.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 319772,
+      "sha256": "5fe91bdcb4f0c52c80830b8bd60852215b5e6fa10d86b9bc26e29d118c4650dd"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_M04_Patrulheiro",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M04 Patrulheiro",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M04_Patrulheiro.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M04_Patrulheiro.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 280436,
+      "sha256": "9bf303a2d5b2e3d154392b4368310c86453ebc6dda0967f6d16fc342be6c6cb9"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_M05_Bárbaro",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M05 Bárbaro",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M05_Bárbaro.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M05_Bárbaro.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 277304,
+      "sha256": "745d60c3f28c2daa4f50dea98334d79654c5d2fd626e272d0b0103ff4d890978"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_M06_Bruxo",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M06 Bruxo",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M06_Bruxo.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M06_Bruxo.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 260926,
+      "sha256": "210dcc7c8c6667fa5826634416a11b6790b7fa7dcf69f2ee45c29307819b9bb4"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_M07_Paladino",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M07 Paladino",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M07_Paladino.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M07_Paladino.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 359108,
+      "sha256": "37168fa86fbaa379dc365f7c1e70ff7edafb0dc4c5280e5295ae194d675d5cf7"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_M08_Guerreiro",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M08 Guerreiro",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M08_Guerreiro.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M08_Guerreiro.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 311030,
+      "sha256": "56a2f7131d5c83a6d410bed6daa0b9bbe2c754267ac8fab8d5f5ef4ef449caca"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_M09_Clérigo",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M09 Clérigo",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M09_Clérigo.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M09_Clérigo.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 364388,
+      "sha256": "4d1df4854932f9772737d22c14597900be6854885475993e3707786c20e3e2be"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_M10_Caçador",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M10 Caçador",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M10_Caçador.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M10_Caçador.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 270612,
+      "sha256": "e319b7848865be051b482629fdb55c045e6db5dc916487cd29f8c676add384fe"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_M11_Artífice",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M11 Artífice",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M11_Artífice.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M11_Artífice.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 350456,
+      "sha256": "fedf3118b4e6ece6689c77389cb368b30147ac35c55d50b0467fdcda0cd0ed0e"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_M12_Patrulheiro",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M12 Patrulheiro",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M12_Patrulheiro.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M12_Patrulheiro.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 272930,
+      "sha256": "122a935d778ff10b212e53b3b1a2884ed01789a19edb627603b6d4cb5d31c02e"
+    },
+    {
+      "id": "tokens/dnd/Shifters/Shifter_M13_Druida",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M13 Druida",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M13_Druida.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M13_Druida.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 406248,
+      "sha256": "67f9ec3e26002bf2fd869bcc58ee1f3171ee35ef39ad6036bca96ea4b98b8abd"
     },
     {
       "id": "tokens/dnd/Tieflings/Tiefling_F01_Caçadora",
