@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build-catalog.js"
+    "build": "node scripts/build-catalog.js",
+    "build:dd2vtt": "node scripts/build-dd2vtt.js"
   },
   "devDependencies": {
     "sharp": "^0.35.6"

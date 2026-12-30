@@ -1,0 +1,35 @@
+{
+  "walls": [
+    [[3.7,5.7],[0.05,4.1],[0.05,17.95],[31.95,17.95],[31.95,4.1],[28.3,5.7]]
+  ],
+  "barriers": [
+    [[3.7,5.7],[3.7,3.4],[28.3,3.4],[28.3,5.7]]
+  ],
+  "doors": [
+    [0.05,7,0.05,11],
+    [31.95,7,31.95,11]
+  ],
+  "windows": [],
+  "lights": [
+    {"x":16,"y":9,"range":6,"color":"#ffb850","intensity":0.6},
+    {"x":2.2,"y":5.8,"range":4,"color":"#ffb850","intensity":0.6},
+    {"x":29.9,"y":5.8,"range":4,"color":"#ffb850","intensity":0.6},
+    {"x":2.3,"y":12.1,"range":4,"color":"#ffb850","intensity":0.6},
+    {"x":29.7,"y":12.1,"range":4,"color":"#ffb850","intensity":0.6},
+    {"x":9.6,"y":17,"range":4,"color":"#ffb850","intensity":0.6},
+    {"x":22.4,"y":17,"range":4,"color":"#ffb850","intensity":0.6},
+    {"x":30.4,"y":14.8,"range":4,"color":"#ffb850","intensity":0.6},
+    {"x":0.5,"y":8.7,"range":2,"color":"#ffb850","intensity":0.6},
+    {"x":31.5,"y":8.7,"range":2,"color":"#ffb850","intensity":0.6},
+    {"x":5.2,"y":7.75,"range":2,"color":"#ffb850","intensity":0.6},
+    {"x":5.2,"y":10.65,"range":2,"color":"#ffb850","intensity":0.6},
+    {"x":27,"y":7.75,"range":2,"color":"#ffb850","intensity":0.6},
+    {"x":27,"y":10.65,"range":2,"color":"#ffb850","intensity":0.6}
+  ],
+  "views": [
+    [16,12.3],
+    [5.5,5.5],
+    [27,14],
+    [2.5,9]
+  ]
+}

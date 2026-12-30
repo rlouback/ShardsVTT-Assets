@@ -1,0 +1,39 @@
+{
+  "walls": [
+    [[1.15,1.2],[30.85,1.2],[30.85,16.8],[1.15,16.8],[1.15,1.2]]
+  ],
+  "barriers": [],
+  "doors": [
+    [1.15,7.6,1.15,10.5],
+    [30.85,7.6,30.85,10.4],
+    [4,1.2,6,1.2],
+    [26.2,1.2,28.2,1.2],
+    [3.9,16.8,5.9,16.8],
+    [26.1,16.8,28.1,16.8]
+  ],
+  "windows": [],
+  "lights": [
+    {"x":16,"y":14.8,"range":7,"color":"#ff9030","intensity":0.7},
+    {"x":7.4,"y":2.3,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":12.95,"y":2.3,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":19.05,"y":2.3,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":24.55,"y":2.4,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":2.3,"y":6.4,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":29.7,"y":6.4,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":2.3,"y":11.6,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":29.7,"y":11.6,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":7.5,"y":15.7,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":24.5,"y":15.6,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":7.8,"y":4,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":24.2,"y":4,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":7.7,"y":13.9,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":24.3,"y":13.9,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":9.6,"y":9,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":12.8,"y":9,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":19.2,"y":9,"range":4,"color":"#ffa040","intensity":0.6},
+    {"x":22.4,"y":9,"range":4,"color":"#ffa040","intensity":0.6}
+  ],
+  "views": [
+    [16,6]
+  ]
+}

@@ -1,4 +1,5 @@
 // Lê assets/<tipo>/<categoria>/<arquivo> (tokens: assets/tokens/<sistema>/<categoria>/<arquivo>), gera thumbs/ e catalog.json.
+// Mapas com traçado em vtt/<categoria>/<arquivo>.json apontam para ele, e o ShardsVTT cria a cena já com paredes, portas e luzes.
 import { createHash } from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -37,6 +38,7 @@ if (invalid.length) {
     process.exit(1);
 }
 
+const hash = buffer => createHash('sha256').update(buffer).digest('hex');
 const ids = files.map(file => file.replace(/\.[a-z]+$/, ''));
 
 await fs.rm(path.join(root, 'thumbs'), { recursive: true, force: true });
@@ -48,6 +50,8 @@ for (const [index, file] of files.entries()) {
     const map = folder === 'maps' ? name.match(MAP_NAME_PATTERN) : null;
     const buffer = await fs.readFile(path.join(assetsDir, file));
     const { width, height } = await sharp(buffer).metadata();
+    const walls = `vtt/${category}/${name}.json`;
+    const wallsBuffer = map ? await fs.readFile(path.join(root, walls)).catch(() => null) : null;
     const thumb = `thumbs/${ids[index]}.webp`;
     await fs.mkdir(path.dirname(path.join(root, thumb)), { recursive: true });
     await sharp(buffer)
@@ -66,7 +70,8 @@ for (const [index, file] of files.entries()) {
         width,
         height,
         bytes: buffer.length,
-        sha256: createHash('sha256').update(buffer).digest('hex')
+        sha256: hash(buffer),
+        ...(wallsBuffer ? { walls, wallsSha256: hash(wallsBuffer) } : {})
     });
 }
 

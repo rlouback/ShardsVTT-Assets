@@ -15,7 +15,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 826876,
-      "sha256": "af9aff3a76eb13dca8b15e7388d2e65555802d1a888ac801f9031d4da473914d"
+      "sha256": "af9aff3a76eb13dca8b15e7388d2e65555802d1a888ac801f9031d4da473914d",
+      "walls": "vtt/Bares_Cafés_e_Lojas/Antiquário_à_Beira_do_Canal_32x18.json",
+      "wallsSha256": "7c6f19335f24b136e7c0e5ecd6a682b5668bbd4e07a7f2c3423d5e1deb54392c"
     },
     {
       "id": "maps/Bares_Cafés_e_Lojas/Bar_Deserto_Pátio_com_Fonte_32x18",
@@ -31,7 +33,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 691450,
-      "sha256": "c6c752535a7d09a24ab21e165c29cacc72dd00712ca4b21d7ac0b1bb43f8a37b"
+      "sha256": "c6c752535a7d09a24ab21e165c29cacc72dd00712ca4b21d7ac0b1bb43f8a37b",
+      "walls": "vtt/Bares_Cafés_e_Lojas/Bar_Deserto_Pátio_com_Fonte_32x18.json",
+      "wallsSha256": "493c660b9f499b9a95686dc1987a8465f7a7d15d063cb8a6ffcf7ca488da835f"
     },
     {
       "id": "maps/Bares_Cafés_e_Lojas/Bar_com_Sinuca_32x18",
@@ -47,7 +51,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 489014,
-      "sha256": "03830a59a6fb61a39255707411975e887d25c6a341337a1d8790253fa115468b"
+      "sha256": "03830a59a6fb61a39255707411975e887d25c6a341337a1d8790253fa115468b",
+      "walls": "vtt/Bares_Cafés_e_Lojas/Bar_com_Sinuca_32x18.json",
+      "wallsSha256": "fd9abc9a5d4c7ce9c3c64addd316c470d4a6e39171d5d21b30676c986af26b0d"
     },
     {
       "id": "maps/Bares_Cafés_e_Lojas/Boteco_de_Esquina_32x18",
@@ -63,7 +69,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 703636,
-      "sha256": "9635adb0c17d7045307a6b92d87cc06307d721d5dfe99658449a42214ca6f991"
+      "sha256": "9635adb0c17d7045307a6b92d87cc06307d721d5dfe99658449a42214ca6f991",
+      "walls": "vtt/Bares_Cafés_e_Lojas/Boteco_de_Esquina_32x18.json",
+      "wallsSha256": "4f1441d324f240a3de00972a50598b73f0227697434276b88e29a55d6b705b0f"
     },
     {
       "id": "maps/Bares_Cafés_e_Lojas/Cafeteria_com_Torrefação_32x18",
@@ -79,7 +87,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 557372,
-      "sha256": "21ff47ba461ed1fe95a7526dd7bef623046a98961a33507c3fbe94432d68584b"
+      "sha256": "21ff47ba461ed1fe95a7526dd7bef623046a98961a33507c3fbe94432d68584b",
+      "walls": "vtt/Bares_Cafés_e_Lojas/Cafeteria_com_Torrefação_32x18.json",
+      "wallsSha256": "72c3d9c90e162fe0764ad43bc0e88f80bd96eea7f8240a5aa79173327aae529a"
     },
     {
       "id": "maps/Bares_Cafés_e_Lojas/Café_Mediterrâneo_32x18",
@@ -95,7 +105,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 658554,
-      "sha256": "18851b90ce4c8a08263007648ad358f93add219a853a41c1e94cd14824acf0d6"
+      "sha256": "18851b90ce4c8a08263007648ad358f93add219a853a41c1e94cd14824acf0d6",
+      "walls": "vtt/Bares_Cafés_e_Lojas/Café_Mediterrâneo_32x18.json",
+      "wallsSha256": "a2caa3b3d222e008f91431ce7974818c916e8e7699f5238a4f0e4ab2d01a7234"
     },
     {
       "id": "maps/Bares_Cafés_e_Lojas/Café_Parisiense_32x18",
@@ -111,7 +123,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 637978,
-      "sha256": "a9198e900d8237592f073c275921d2dfadab07fa0b5aa9bdfe8f6cf07c050663"
+      "sha256": "a9198e900d8237592f073c275921d2dfadab07fa0b5aa9bdfe8f6cf07c050663",
+      "walls": "vtt/Bares_Cafés_e_Lojas/Café_Parisiense_32x18.json",
+      "wallsSha256": "90a6074c68ef986e26d4b8bbace942f5aae903175f47e36807583054e14e27a5"
     },
     {
       "id": "maps/Bares_Cafés_e_Lojas/Casa_de_Chá_com_Tapetes_32x18",
@@ -127,7 +141,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 730944,
-      "sha256": "04fc4f336f0c59123d46a49284a67beb3aaeb997d8a2bb71e5df6bfd5593ea98"
+      "sha256": "04fc4f336f0c59123d46a49284a67beb3aaeb997d8a2bb71e5df6bfd5593ea98",
+      "walls": "vtt/Bares_Cafés_e_Lojas/Casa_de_Chá_com_Tapetes_32x18.json",
+      "wallsSha256": "0b925726015cc081afab346e07a1fe8808ffbf43f03493c90870e1432e0aea1d"
     },
     {
       "id": "maps/Bares_Cafés_e_Lojas/Cervejaria_com_Jardim_32x18",
@@ -143,7 +159,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 646582,
-      "sha256": "eaa856f04fb86ccb1d3bd74e1e9c5597c8cf436501d725b346e2393a5e9ec93c"
+      "sha256": "eaa856f04fb86ccb1d3bd74e1e9c5597c8cf436501d725b346e2393a5e9ec93c",
+      "walls": "vtt/Bares_Cafés_e_Lojas/Cervejaria_com_Jardim_32x18.json",
+      "wallsSha256": "28abb3802c1a048053d644bab310f9481b61c1f36f04ad5c641547e34ee11159"
     },
     {
       "id": "maps/Bares_Cafés_e_Lojas/Padaria_32x18",
@@ -159,7 +177,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 834914,
-      "sha256": "29e963ff2c97b5e5d724891a7bc0b552669c3934c98a9e77061b8eccc7e5a7a8"
+      "sha256": "29e963ff2c97b5e5d724891a7bc0b552669c3934c98a9e77061b8eccc7e5a7a8",
+      "walls": "vtt/Bares_Cafés_e_Lojas/Padaria_32x18.json",
+      "wallsSha256": "b1e35b8fa64007b2e2e0ebc81455410ce780cd61246ae7950d10b7a6f14fd7ef"
     },
     {
       "id": "maps/Bares_Cafés_e_Lojas/Pub_Rural_32x18",
@@ -175,7 +195,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 596262,
-      "sha256": "d7764d4b61d33f493ee4eb7139d9d6af92651ce19dba8b663986a5fe88d5447a"
+      "sha256": "d7764d4b61d33f493ee4eb7139d9d6af92651ce19dba8b663986a5fe88d5447a",
+      "walls": "vtt/Bares_Cafés_e_Lojas/Pub_Rural_32x18.json",
+      "wallsSha256": "5f8408f891160069a7dd4f9c65831aed58288bef7b91968c52dfe71d8fa05fd6"
     },
     {
       "id": "maps/Cavernas_Naturais/Covil_Deserto_Pegadas_32x18",
@@ -191,7 +213,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 741730,
-      "sha256": "1f84104176d0dd2b5431129173a12f30d98c79c22075c4327bcf68cc6b7efa2f"
+      "sha256": "1f84104176d0dd2b5431129173a12f30d98c79c22075c4327bcf68cc6b7efa2f",
+      "walls": "vtt/Cavernas_Naturais/Covil_Deserto_Pegadas_32x18.json",
+      "wallsSha256": "2cf734169407362f3b1841fbe8e4ab0e6d5d85ae120076ffe623305740826c11"
     },
     {
       "id": "maps/Cavernas_Naturais/Covil_Fosso_de_Ossos_32x18",
@@ -207,7 +231,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 690710,
-      "sha256": "a4470eb2f0f877a5b17d93f8e649706479c23b9a49e30355439cc5e23c9e8fd3"
+      "sha256": "a4470eb2f0f877a5b17d93f8e649706479c23b9a49e30355439cc5e23c9e8fd3",
+      "walls": "vtt/Cavernas_Naturais/Covil_Fosso_de_Ossos_32x18.json",
+      "wallsSha256": "4f5d8d9242f0dde5cf3d7aecd6baeefe4fb883ab78d2127150af72553cf314d7"
     },
     {
       "id": "maps/Cavernas_Naturais/Covil_Vulcânico_32x18",
@@ -223,7 +249,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 447122,
-      "sha256": "5a1cf598a09335b035f2c3eaa97d65d84f74c1b9fb924d675c2828852e4dc32a"
+      "sha256": "5a1cf598a09335b035f2c3eaa97d65d84f74c1b9fb924d675c2828852e4dc32a",
+      "walls": "vtt/Cavernas_Naturais/Covil_Vulcânico_32x18.json",
+      "wallsSha256": "6fb65f5b14ff7b0b7c48c5086b466236b155deabb8a62cea0b478e9cdd8f1d47"
     },
     {
       "id": "maps/Cavernas_Naturais/Covil_de_Gelo_32x18",
@@ -239,7 +267,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 469748,
-      "sha256": "e5bbae3b5af98b9b1ecb01ab7071be59e28289234159925c3e53dff6f11ab340"
+      "sha256": "e5bbae3b5af98b9b1ecb01ab7071be59e28289234159925c3e53dff6f11ab340",
+      "walls": "vtt/Cavernas_Naturais/Covil_de_Gelo_32x18.json",
+      "wallsSha256": "b81ffe0fa8a637b66743921350b37b8b9cf8036d1f4f3e71c0707bc6871a451e"
     },
     {
       "id": "maps/Cavernas_Naturais/Lago_Subterrâneo_Cachoeira_32x18",
@@ -255,7 +285,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 596606,
-      "sha256": "834a32d2c58eed1f0815449448b7e814520059b5e5f838f3c706a570faeda99e"
+      "sha256": "834a32d2c58eed1f0815449448b7e814520059b5e5f838f3c706a570faeda99e",
+      "walls": "vtt/Cavernas_Naturais/Lago_Subterrâneo_Cachoeira_32x18.json",
+      "wallsSha256": "224a19055f1b7d0718ff529ce095d57df071111ad56fcbdd93f5916758cc8220"
     },
     {
       "id": "maps/Cavernas_Naturais/Lago_Subterrâneo_Ilha_32x18",
@@ -271,7 +303,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 644198,
-      "sha256": "7c5c8ff8b69af704d74835686651bbb561c3290c7a83cfc96e47f2a9bf6bfccc"
+      "sha256": "7c5c8ff8b69af704d74835686651bbb561c3290c7a83cfc96e47f2a9bf6bfccc",
+      "walls": "vtt/Cavernas_Naturais/Lago_Subterrâneo_Ilha_32x18.json",
+      "wallsSha256": "d4d157d970f079910ee7a6ee03b7e1e5180aacff8c76f4092fdca76896873da2"
     },
     {
       "id": "maps/Cavernas_Naturais/Lago_Subterrâneo_Luar_32x18",
@@ -287,7 +321,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 359106,
-      "sha256": "e40ca7f44f8d06b59b312f6f0345b3c81fc71ed7296444e726c545174cbeca1f"
+      "sha256": "e40ca7f44f8d06b59b312f6f0345b3c81fc71ed7296444e726c545174cbeca1f",
+      "walls": "vtt/Cavernas_Naturais/Lago_Subterrâneo_Luar_32x18.json",
+      "wallsSha256": "1d339f6b3973e31a8879e5809a013f5adaec5171f31e74c1c0e6ea289e574e93"
     },
     {
       "id": "maps/Cavernas_Naturais/Ninho_de_Aranhas_Fenda_32x18",
@@ -303,7 +339,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 653746,
-      "sha256": "68684ea857031be3f022b3544120e8ca61fddbca36bffd524a12f5c7e6c493cb"
+      "sha256": "68684ea857031be3f022b3544120e8ca61fddbca36bffd524a12f5c7e6c493cb",
+      "walls": "vtt/Cavernas_Naturais/Ninho_de_Aranhas_Fenda_32x18.json",
+      "wallsSha256": "abdefada03a2300f4a5b0f831fa55955f1c7a9a2e53d2cec4f3281ff081c63be"
     },
     {
       "id": "maps/Cavernas_Naturais/Ninho_de_Aranhas_Floresta_32x18",
@@ -319,7 +357,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 624388,
-      "sha256": "19a9142e4dc98fac0ebf828218f8d2387910249840c4344b521fbb7b7b0f55df"
+      "sha256": "19a9142e4dc98fac0ebf828218f8d2387910249840c4344b521fbb7b7b0f55df",
+      "walls": "vtt/Cavernas_Naturais/Ninho_de_Aranhas_Floresta_32x18.json",
+      "wallsSha256": "a4e4fb68525a19ccabef40f20da84c32d3d9800b92c84ccecc9acb88baa973d2"
     },
     {
       "id": "maps/Cavernas_Naturais/Ninho_de_Aranhas_Sombrio_32x18",
@@ -335,7 +375,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 481370,
-      "sha256": "3f5bd2a12477f134d4fb7967b22946ce2a2785ba0c930c43e90a96085e4ae3fe"
+      "sha256": "3f5bd2a12477f134d4fb7967b22946ce2a2785ba0c930c43e90a96085e4ae3fe",
+      "walls": "vtt/Cavernas_Naturais/Ninho_de_Aranhas_Sombrio_32x18.json",
+      "wallsSha256": "b2ca35111992f65b672f3bde699055356942b692976b630de686ea353b771fd3"
     },
     {
       "id": "maps/Cemitérios_e_Criptas/Cemitério_Abandonado_32x18",
@@ -351,7 +393,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 707342,
-      "sha256": "dc233c790592c89031c1a5f8acef9baf3874cf03e2f078677cda674f1de4fcd6"
+      "sha256": "dc233c790592c89031c1a5f8acef9baf3874cf03e2f078677cda674f1de4fcd6",
+      "walls": "vtt/Cemitérios_e_Criptas/Cemitério_Abandonado_32x18.json",
+      "wallsSha256": "1b59e34db9e41a958030463fdc1368657b57eee73c57625b251ff46601de48b3"
     },
     {
       "id": "maps/Cemitérios_e_Criptas/Cemitério_Névoa_32x18",
@@ -367,7 +411,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 561484,
-      "sha256": "9010ea127f83b82bd8e0fa3efc73dfa75f40eb7856c68c32a26080dd17483f6c"
+      "sha256": "9010ea127f83b82bd8e0fa3efc73dfa75f40eb7856c68c32a26080dd17483f6c",
+      "walls": "vtt/Cemitérios_e_Criptas/Cemitério_Névoa_32x18.json",
+      "wallsSha256": "681613526a6d672bd315d1586f01c390936cf4289bfdb51fd192a16583f79c28"
     },
     {
       "id": "maps/Cemitérios_e_Criptas/Cripta_Sarcófagos_32x18",
@@ -383,7 +429,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 608170,
-      "sha256": "7a1cb540fab72a0756d2c89a9a3267ed6fdac4dca8750c52a4d5252a397f3f7f"
+      "sha256": "7a1cb540fab72a0756d2c89a9a3267ed6fdac4dca8750c52a4d5252a397f3f7f",
+      "walls": "vtt/Cemitérios_e_Criptas/Cripta_Sarcófagos_32x18.json",
+      "wallsSha256": "f3f41854a11a0d265977fb001fc999643651d878d741974a30a6ba2183c4ad65"
     },
     {
       "id": "maps/Cidade_Medieval/Beco_Enxaimel_32x18",
@@ -399,7 +447,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 620448,
-      "sha256": "e3dbf7dc87b5e9262b2105e2e95c7f2860b149a75dfb60bc21098c51fa4759fe"
+      "sha256": "e3dbf7dc87b5e9262b2105e2e95c7f2860b149a75dfb60bc21098c51fa4759fe",
+      "walls": "vtt/Cidade_Medieval/Beco_Enxaimel_32x18.json",
+      "wallsSha256": "73debf71acf6844fe60d44def21ee8db9c8cb28f4b81d1be02002549af3bc2d4"
     },
     {
       "id": "maps/Cidade_Medieval/Canal_com_Ponte_32x18",
@@ -415,7 +465,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 481154,
-      "sha256": "0df760a809eceea97dcf15fbafbaa04136278f3cb47fa07e129040048a21e08f"
+      "sha256": "0df760a809eceea97dcf15fbafbaa04136278f3cb47fa07e129040048a21e08f",
+      "walls": "vtt/Cidade_Medieval/Canal_com_Ponte_32x18.json",
+      "wallsSha256": "0cf2084011e48b3cceb3b8b9775f896e6eee6e75fbba00e799d836a5f528d23b"
     },
     {
       "id": "maps/Cidade_Medieval/Cruzamento_Obelisco_32x18",
@@ -431,7 +483,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 628212,
-      "sha256": "8f468a04fc5ddc75347139f0d6f88536c4e6b2fdb6c8afa6c69887863ed85c49"
+      "sha256": "8f468a04fc5ddc75347139f0d6f88536c4e6b2fdb6c8afa6c69887863ed85c49",
+      "walls": "vtt/Cidade_Medieval/Cruzamento_Obelisco_32x18.json",
+      "wallsSha256": "bbc0917960216f635a48bf308425850932e57b576474952d363083fb49059cd3"
     },
     {
       "id": "maps/Cidade_Medieval/Duas_Lojas_Interior_32x18",
@@ -447,7 +501,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 648292,
-      "sha256": "53de22a3d6cd57ba2e773b82405d4517018de7f8f407ca87e3940e84f48cbbc4"
+      "sha256": "53de22a3d6cd57ba2e773b82405d4517018de7f8f407ca87e3940e84f48cbbc4",
+      "walls": "vtt/Cidade_Medieval/Duas_Lojas_Interior_32x18.json",
+      "wallsSha256": "84b3296265ce5fa35ebeded22543392a692a92e17f99a83f3b83f73d0b0f641e"
     },
     {
       "id": "maps/Cidade_Medieval/Escadarias_de_Tijolo_32x18",
@@ -463,7 +519,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 494418,
-      "sha256": "ca20e9cfc5d1ce496ff8df16544c5f743cc9ca789a07a7a259f838afcc2424e0"
+      "sha256": "ca20e9cfc5d1ce496ff8df16544c5f743cc9ca789a07a7a259f838afcc2424e0",
+      "walls": "vtt/Cidade_Medieval/Escadarias_de_Tijolo_32x18.json",
+      "wallsSha256": "8cfc9902ab6bae9a4fc113bc09d665cf5d7e14124db028369ca2d9a3a19524b4"
     },
     {
       "id": "maps/Cidade_Medieval/Favela_Poço_32x18",
@@ -479,7 +537,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 592172,
-      "sha256": "70ff32d98120c2165cc9166d3a7f785e7b1782dc71ec579f01e8f4eee38a8eb8"
+      "sha256": "70ff32d98120c2165cc9166d3a7f785e7b1782dc71ec579f01e8f4eee38a8eb8",
+      "walls": "vtt/Cidade_Medieval/Favela_Poço_32x18.json",
+      "wallsSha256": "f6071d3ade9c65fd9b9333ad77a5710233a508e3ca3581641dc397f6ae1fd3f7"
     },
     {
       "id": "maps/Cidade_Medieval/Galeria_Comercial_32x18",
@@ -495,7 +555,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 593824,
-      "sha256": "a1057ecb7a18e5fe703fa188070da07e1de4350e713a960b9ddc517c3eda252c"
+      "sha256": "a1057ecb7a18e5fe703fa188070da07e1de4350e713a960b9ddc517c3eda252c",
+      "walls": "vtt/Cidade_Medieval/Galeria_Comercial_32x18.json",
+      "wallsSha256": "03dbfbb46fd1726b9ff4ad562c2f6da18af5e62cddee8eeaf300ab5d3c890c49"
     },
     {
       "id": "maps/Cidade_Medieval/Praça_do_Mercado_Dia_32x18",
@@ -511,7 +573,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 787500,
-      "sha256": "5d4f7fbc8f213209ca8b1fd9311cb8f11aacd0f2e9fd13d6b570d6c5a7457ffd"
+      "sha256": "5d4f7fbc8f213209ca8b1fd9311cb8f11aacd0f2e9fd13d6b570d6c5a7457ffd",
+      "walls": "vtt/Cidade_Medieval/Praça_do_Mercado_Dia_32x18.json",
+      "wallsSha256": "45b5ea6c3614e525ac079b82add713173d7b75b17c3d3cbd78912e2b2be3da92"
     },
     {
       "id": "maps/Cidade_Medieval/Praça_do_Mercado_Noite_32x18",
@@ -527,7 +591,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 651878,
-      "sha256": "61aee6b2d4ee026700f2cef4eea946be7210e8b1f9f5713cd90647c4deb46742"
+      "sha256": "61aee6b2d4ee026700f2cef4eea946be7210e8b1f9f5713cd90647c4deb46742",
+      "walls": "vtt/Cidade_Medieval/Praça_do_Mercado_Noite_32x18.json",
+      "wallsSha256": "5ddd9388e471f58921648b0fc159c80a8f617044bc5dcee93203d2bde1760297"
     },
     {
       "id": "maps/Cidade_Medieval/Rua_Comercial_Noite_32x18",
@@ -543,7 +609,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 601082,
-      "sha256": "04f97fc52b71a9d41eefc414572fb5d8efae2af5cf75ee7334061624406144f0"
+      "sha256": "04f97fc52b71a9d41eefc414572fb5d8efae2af5cf75ee7334061624406144f0",
+      "walls": "vtt/Cidade_Medieval/Rua_Comercial_Noite_32x18.json",
+      "wallsSha256": "03d3fd543bfde2049e8286ed12f03b9f235302d9ce446164beb3fb388160f6df"
     },
     {
       "id": "maps/Cidade_Medieval/Rua_Lanternas_Vermelhas_32x18",
@@ -559,7 +627,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 495090,
-      "sha256": "0420ed831f090992b96cb4aff6e3dc862fce90461b74c65889e871d9fa43c5fe"
+      "sha256": "0420ed831f090992b96cb4aff6e3dc862fce90461b74c65889e871d9fa43c5fe",
+      "walls": "vtt/Cidade_Medieval/Rua_Lanternas_Vermelhas_32x18.json",
+      "wallsSha256": "b105851583361eec4cbd54480dc0ab35a42f83efee2bc7990fe909e44765d21e"
     },
     {
       "id": "maps/Cidade_Medieval/Rua_dos_Armazéns_32x18",
@@ -575,7 +645,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 564418,
-      "sha256": "f50ed95b7b2b78fb25df50c964011e230dd62b490a4596563cac62152e875b92"
+      "sha256": "f50ed95b7b2b78fb25df50c964011e230dd62b490a4596563cac62152e875b92",
+      "walls": "vtt/Cidade_Medieval/Rua_dos_Armazéns_32x18.json",
+      "wallsSha256": "ab52c6aa241cf6a82d99d4998698d2df468008c46041591294c8cd19d7bb0777"
     },
     {
       "id": "maps/Cyberpunk/Arena_de_Luta_Clandestina_32x18",
@@ -591,7 +663,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 620600,
-      "sha256": "44668111f420fa5372b5170768ba0b263fa421d438c5912ffb02803382368d5a"
+      "sha256": "44668111f420fa5372b5170768ba0b263fa421d438c5912ffb02803382368d5a",
+      "walls": "vtt/Cyberpunk/Arena_de_Luta_Clandestina_32x18.json",
+      "wallsSha256": "87fa0f85bbe1bfd585d128c052555c3ce26d2e4b9addacb0b92a29b87fefef34"
     },
     {
       "id": "maps/Cyberpunk/Becos_dos_Fundos_32x18",
@@ -607,7 +681,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 677970,
-      "sha256": "338d49fede0b8af8d2d8e8a678918addbcd4d8de6d68b671377603bb9431a05e"
+      "sha256": "338d49fede0b8af8d2d8e8a678918addbcd4d8de6d68b671377603bb9431a05e",
+      "walls": "vtt/Cyberpunk/Becos_dos_Fundos_32x18.json",
+      "wallsSha256": "6528cc7ebc6af493c1b32bc7dd0eaab7d1e795d15f03a0ac2211272b6b6d7517"
     },
     {
       "id": "maps/Cyberpunk/Boate_Neon_32x18",
@@ -623,7 +699,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 428268,
-      "sha256": "3b554a0d79c9c7e35107bc7653688cd3f84c7e7f3fbc40f4d8721bbea815e77f"
+      "sha256": "3b554a0d79c9c7e35107bc7653688cd3f84c7e7f3fbc40f4d8721bbea815e77f",
+      "walls": "vtt/Cyberpunk/Boate_Neon_32x18.json",
+      "wallsSha256": "bdf2a9edbc501997d5f4125d9f9648b7291edfe5a4e4b6df8c9bad099bf5299e"
     },
     {
       "id": "maps/Cyberpunk/Central_de_Segurança_com_Cofre_32x18",
@@ -639,7 +717,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 572954,
-      "sha256": "86cd841cdfddeefcd3157b4a76e92aa0712d5e4e4b8855fb3ffac83f06ab9360"
+      "sha256": "86cd841cdfddeefcd3157b4a76e92aa0712d5e4e4b8855fb3ffac83f06ab9360",
+      "walls": "vtt/Cyberpunk/Central_de_Segurança_com_Cofre_32x18.json",
+      "wallsSha256": "3e8fcf04cd3373bcd6d4fdae3b9ee1fafba7cdea0d1d926046efb175e20417c3"
     },
     {
       "id": "maps/Cyberpunk/Clínica_Clandestina_de_Implantes_32x18",
@@ -655,7 +735,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 485934,
-      "sha256": "5b7f5b5713bcf10139fd929cfdc3448da413f52d85abcc0d020e4e06f6c0e269"
+      "sha256": "5b7f5b5713bcf10139fd929cfdc3448da413f52d85abcc0d020e4e06f6c0e269",
+      "walls": "vtt/Cyberpunk/Clínica_Clandestina_de_Implantes_32x18.json",
+      "wallsSha256": "3acc5e27f0dcd7dff1342901b777e5da906c7b1fb4f9cb899a474ddfac407e30"
     },
     {
       "id": "maps/Cyberpunk/Cobertura_de_Luxo_com_Piscina_32x18",
@@ -671,7 +753,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 546400,
-      "sha256": "b96fb48b7b65af0296aa2b57e5498895dfb813915b988f83ef8c23f7838e372d"
+      "sha256": "b96fb48b7b65af0296aa2b57e5498895dfb813915b988f83ef8c23f7838e372d",
+      "walls": "vtt/Cyberpunk/Cobertura_de_Luxo_com_Piscina_32x18.json",
+      "wallsSha256": "345d092f767a36e6f76ef4644dac172ae0872dbcc571011f2855a41cb32deea1"
     },
     {
       "id": "maps/Cyberpunk/Cortiço_Vertical_32x18",
@@ -687,7 +771,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 773950,
-      "sha256": "53c16c1799500f474f0bf5d80919606a052d3feb3e102562422a039732e8092a"
+      "sha256": "53c16c1799500f474f0bf5d80919606a052d3feb3e102562422a039732e8092a",
+      "walls": "vtt/Cyberpunk/Cortiço_Vertical_32x18.json",
+      "wallsSha256": "2d7be545a2ca29c4088e1c85977a2b0d43bbe6b78bc29c1ca8bd927cbfa30952"
     },
     {
       "id": "maps/Cyberpunk/Cruzamento_Chuva_Noite_32x18",
@@ -703,7 +789,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 536760,
-      "sha256": "73d6dd7a3980b3c9387dac21acf560a98a7a29d55551b4e744e44e4d08ef88f0"
+      "sha256": "73d6dd7a3980b3c9387dac21acf560a98a7a29d55551b4e744e44e4d08ef88f0",
+      "walls": "vtt/Cyberpunk/Cruzamento_Chuva_Noite_32x18.json",
+      "wallsSha256": "9d5de33b10304f4278f175bcbaff41dfe2a1defc9bbdb68bd2df97bc93d9c6c2"
     },
     {
       "id": "maps/Cyberpunk/Cruzamento_Neon_32x18",
@@ -719,7 +807,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 171726,
-      "sha256": "59584ec3faad02367de4e77290ce0f050dd3313658c9335c5226b2343933d22a"
+      "sha256": "59584ec3faad02367de4e77290ce0f050dd3313658c9335c5226b2343933d22a",
+      "walls": "vtt/Cyberpunk/Cruzamento_Neon_32x18.json",
+      "wallsSha256": "79f614672c5b22f8b7abbc14c1f312ea2dac8f37c34189d2450167c525c8f051"
     },
     {
       "id": "maps/Cyberpunk/Esconderijo_Hacker_no_Metrô_32x18",
@@ -735,7 +825,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 626204,
-      "sha256": "243e02e2468106d3f7b2a6b862a09bdd6f07750e2104cbf5e7210b7d985d5a04"
+      "sha256": "243e02e2468106d3f7b2a6b862a09bdd6f07750e2104cbf5e7210b7d985d5a04",
+      "walls": "vtt/Cyberpunk/Esconderijo_Hacker_no_Metrô_32x18.json",
+      "wallsSha256": "7436acfd6fb9a308ed69fa383783b35e8d68aee36008ec42eba0bdd620abca6b"
     },
     {
       "id": "maps/Cyberpunk/Escritório_Corporativo_32x18",
@@ -751,7 +843,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 628576,
-      "sha256": "c3fa50e77cb699151f1bce69deb5fe36cdd8ed619a19558587ebe28337a7de7f"
+      "sha256": "c3fa50e77cb699151f1bce69deb5fe36cdd8ed619a19558587ebe28337a7de7f",
+      "walls": "vtt/Cyberpunk/Escritório_Corporativo_32x18.json",
+      "wallsSha256": "fb7e05661449dd2a7d4b7ff0d65d366219eecf29f37bb9588b8822915e5c17c1"
     },
     {
       "id": "maps/Cyberpunk/Estacionamento_Abandonado_32x18",
@@ -767,7 +861,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 512560,
-      "sha256": "5180423455fc7296b35452850cb8b0e9ced9644319f344167d413b5ee5ba5d8c"
+      "sha256": "5180423455fc7296b35452850cb8b0e9ced9644319f344167d413b5ee5ba5d8c",
+      "walls": "vtt/Cyberpunk/Estacionamento_Abandonado_32x18.json",
+      "wallsSha256": "ea0ea10abf789791a8b22c5052d6d932df3340c68a762a461348c2179737e078"
     },
     {
       "id": "maps/Cyberpunk/Estande_de_Tiro_e_Arsenal_32x18",
@@ -783,7 +879,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 508484,
-      "sha256": "7c6f02459d08d7dcfbb21db7a3194b276d2364339eac0210d2a127fc8ac51988"
+      "sha256": "7c6f02459d08d7dcfbb21db7a3194b276d2364339eac0210d2a127fc8ac51988",
+      "walls": "vtt/Cyberpunk/Estande_de_Tiro_e_Arsenal_32x18.json",
+      "wallsSha256": "b7cb21b00f6638d8537ef648f0dab3bc6719e61cdf332b87fd823330bb7d6db0"
     },
     {
       "id": "maps/Cyberpunk/Estação_de_Tratamento_Tóxica_32x18",
@@ -799,7 +897,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 630854,
-      "sha256": "05224a5aa75e68377815c5acc40c0ebc25b30417c5a847d4e1b7e04c7eb9017d"
+      "sha256": "05224a5aa75e68377815c5acc40c0ebc25b30417c5a847d4e1b7e04c7eb9017d",
+      "walls": "vtt/Cyberpunk/Estação_de_Tratamento_Tóxica_32x18.json",
+      "wallsSha256": "8badc3b558da860a78e5a74315a363c12a33d47be6f81ded60bf4e5bebb5414b"
     },
     {
       "id": "maps/Cyberpunk/Ferro-Velho_32x18",
@@ -815,7 +915,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 861434,
-      "sha256": "561f94f98072db3d0bf1963ce8fc9cf02d5830028903aeae5e770675a8e00d5e"
+      "sha256": "561f94f98072db3d0bf1963ce8fc9cf02d5830028903aeae5e770675a8e00d5e",
+      "walls": "vtt/Cyberpunk/Ferro-Velho_32x18.json",
+      "wallsSha256": "fafd04b7c980caeb0adf0060cc7d9f6a7397a55ddafe7f3b117b7679fa1aa420"
     },
     {
       "id": "maps/Cyberpunk/Galeria_de_Esgoto_32x18",
@@ -831,7 +933,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 573476,
-      "sha256": "b252faadf68882dff039f5e51ef599efd951bd50b67d675683dac4bdcd9411e2"
+      "sha256": "b252faadf68882dff039f5e51ef599efd951bd50b67d675683dac4bdcd9411e2",
+      "walls": "vtt/Cyberpunk/Galeria_de_Esgoto_32x18.json",
+      "wallsSha256": "8037eac39397ec8aad6bb4a70cad2e38a2d2a95f59c7d7faeb84c55822f37c01"
     },
     {
       "id": "maps/Cyberpunk/Galpão_de_Carga_com_Caminhão_32x18",
@@ -847,7 +951,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 613556,
-      "sha256": "2c636ada4bb6a7684486e15c98c9f67296fc9c4a528215f87fb3a2ffebefc7b3"
+      "sha256": "2c636ada4bb6a7684486e15c98c9f67296fc9c4a528215f87fb3a2ffebefc7b3",
+      "walls": "vtt/Cyberpunk/Galpão_de_Carga_com_Caminhão_32x18.json",
+      "wallsSha256": "9e31f9032a1bda0ad02b8e6f954d868e3415f6fd52ac5dff9f6601a165b053d1"
     },
     {
       "id": "maps/Cyberpunk/Hangar_com_Aeronave_32x18",
@@ -863,7 +969,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 552234,
-      "sha256": "a39bfe0803632c6daec3449cbf606fa736cbd191229e4336ff1036d4c96fe2b1"
+      "sha256": "a39bfe0803632c6daec3449cbf606fa736cbd191229e4336ff1036d4c96fe2b1",
+      "walls": "vtt/Cyberpunk/Hangar_com_Aeronave_32x18.json",
+      "wallsSha256": "420a59744eaf2edca1337fd6d7ab7719c60f57b92e7662deb0ed8d7706fc2a59"
     },
     {
       "id": "maps/Cyberpunk/Heliponto_Cobertura_32x18",
@@ -879,7 +987,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 175906,
-      "sha256": "017524eca5b07dff9ecb4129eec7c2a6dd3770fc2dac81f45ab69f71b6d4ffa3"
+      "sha256": "017524eca5b07dff9ecb4129eec7c2a6dd3770fc2dac81f45ab69f71b6d4ffa3",
+      "walls": "vtt/Cyberpunk/Heliponto_Cobertura_32x18.json",
+      "wallsSha256": "986ba9e622b7f271ecedf35ebf81ecb462a7ccaa2e99f4d8866a6a17a8ed9858"
     },
     {
       "id": "maps/Cyberpunk/Heliponto_com_Antenas_32x18",
@@ -895,7 +1005,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 530618,
-      "sha256": "a530ecbaaee3e3248e62989302ce34eef7c982b09243c3db784c1464ce9b9f4b"
+      "sha256": "a530ecbaaee3e3248e62989302ce34eef7c982b09243c3db784c1464ce9b9f4b",
+      "walls": "vtt/Cyberpunk/Heliponto_com_Antenas_32x18.json",
+      "wallsSha256": "0c6d06dccdf9024e09e91b45d3e50b8afb121372373757abe4564dfd6a4c762f"
     },
     {
       "id": "maps/Cyberpunk/Laboratório_de_Biotecnologia_32x18",
@@ -911,7 +1023,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 691576,
-      "sha256": "4a75de02a198c8d07285c8db488f3e0002e54a89083baf0315de80ff86b94756"
+      "sha256": "4a75de02a198c8d07285c8db488f3e0002e54a89083baf0315de80ff86b94756",
+      "walls": "vtt/Cyberpunk/Laboratório_de_Biotecnologia_32x18.json",
+      "wallsSha256": "47b77c67bd7a15d6efa890b79e7e7f50fc2218568c879c29215a448d91f4d1ca"
     },
     {
       "id": "maps/Cyberpunk/Mercado_Sob_o_Viaduto_32x18",
@@ -927,7 +1041,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 623008,
-      "sha256": "fb8fd1f9f5594979c948ea02cd40f2d37e8f404672e9731df72f853edb67b8e6"
+      "sha256": "fb8fd1f9f5594979c948ea02cd40f2d37e8f404672e9731df72f853edb67b8e6",
+      "walls": "vtt/Cyberpunk/Mercado_Sob_o_Viaduto_32x18.json",
+      "wallsSha256": "fd10668d45b8a5a8fe2ac39a574a5539be2ec93ff2a06163f876b97d98da5240"
     },
     {
       "id": "maps/Cyberpunk/Oficina_Mecânica_32x18",
@@ -943,7 +1059,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 711084,
-      "sha256": "c66435a69a4d80ed819a57d98f87e3f88300e599a35b72a73bfc9e835b1e9ecb"
+      "sha256": "c66435a69a4d80ed819a57d98f87e3f88300e599a35b72a73bfc9e835b1e9ecb",
+      "walls": "vtt/Cyberpunk/Oficina_Mecânica_32x18.json",
+      "wallsSha256": "3614a1b636608fa3a51aa5589608936d5f4df46c1ef74b3f354251bcc2175f2d"
     },
     {
       "id": "maps/Cyberpunk/Passarela_Neon_Chuva_32x18",
@@ -959,7 +1077,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 468100,
-      "sha256": "6e995d98735deaaf15f31832feb5655d39a84501cd8c6a6c3c301079661c85cc"
+      "sha256": "6e995d98735deaaf15f31832feb5655d39a84501cd8c6a6c3c301079661c85cc",
+      "walls": "vtt/Cyberpunk/Passarela_Neon_Chuva_32x18.json",
+      "wallsSha256": "11a92b44af071b1be377032d96128a5606a40a7850ca6fe3fb6867fa069ada19"
     },
     {
       "id": "maps/Cyberpunk/Porto_de_Contêineres_32x18",
@@ -975,7 +1095,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 529380,
-      "sha256": "71cfd365bd7aa7ca9973c53d3f283260ae9ff72d9507a1c713e24ec8ebde76ab"
+      "sha256": "71cfd365bd7aa7ca9973c53d3f283260ae9ff72d9507a1c713e24ec8ebde76ab",
+      "walls": "vtt/Cyberpunk/Porto_de_Contêineres_32x18.json",
+      "wallsSha256": "7c4c934b20a129b4946521ba4870a15fa1241e718ce33c741ccfb256f0ebd956"
     },
     {
       "id": "maps/Cyberpunk/Praça_Corporativa_32x18",
@@ -991,7 +1113,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 505154,
-      "sha256": "83cfc12d163e0c1e9470acbfc9183413889142d59257d79d5b83612e52669463"
+      "sha256": "83cfc12d163e0c1e9470acbfc9183413889142d59257d79d5b83612e52669463",
+      "walls": "vtt/Cyberpunk/Praça_Corporativa_32x18.json",
+      "wallsSha256": "b9092fabdfce9841de9add7c66e07edf530728677da44a27ba64228ff9326505"
     },
     {
       "id": "maps/Cyberpunk/Saguão_Corporativo_32x18",
@@ -1007,7 +1131,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 546020,
-      "sha256": "250ed6f69c2843b1b0c3d04d507e80f61be4a1fc9384a9a889e999a8c8e1a502"
+      "sha256": "250ed6f69c2843b1b0c3d04d507e80f61be4a1fc9384a9a889e999a8c8e1a502",
+      "walls": "vtt/Cyberpunk/Saguão_Corporativo_32x18.json",
+      "wallsSha256": "784914b70c4fd8fd556c62691b11394cffee4cff64eced87e4ffb8ad619eaed1"
     },
     {
       "id": "maps/Cyberpunk/Sala_de_Reunião_Executiva_32x18",
@@ -1023,7 +1149,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 478788,
-      "sha256": "4f29885db15288bd7fb96ed431451b8263e8445069b9e611b292e161c68bf7b8"
+      "sha256": "4f29885db15288bd7fb96ed431451b8263e8445069b9e611b292e161c68bf7b8",
+      "walls": "vtt/Cyberpunk/Sala_de_Reunião_Executiva_32x18.json",
+      "wallsSha256": "da92ab541e6ef6f168ce18991d4c5ead4163c395014cbdc6afa6be51f1b7321b"
     },
     {
       "id": "maps/Cyberpunk/Sala_de_Servidores_Refrigerada_32x18",
@@ -1039,7 +1167,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 619762,
-      "sha256": "40caf3eb8797d43107819f6cf1bfbfdfb92f2c964d5047ee448186d730498cd3"
+      "sha256": "40caf3eb8797d43107819f6cf1bfbfdfb92f2c964d5047ee448186d730498cd3",
+      "walls": "vtt/Cyberpunk/Sala_de_Servidores_Refrigerada_32x18.json",
+      "wallsSha256": "9e99c0a6fd9c69e0043bc453f673b1ff2d6c1251bab549594f70be48f804bd68"
     },
     {
       "id": "maps/Cyberpunk/Subestação_Elétrica_32x18",
@@ -1055,7 +1185,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 742436,
-      "sha256": "ff83d17b7784375a8152213bc7423402a33ef8b733780caa45be39e4c4061a14"
+      "sha256": "ff83d17b7784375a8152213bc7423402a33ef8b733780caa45be39e4c4061a14",
+      "walls": "vtt/Cyberpunk/Subestação_Elétrica_32x18.json",
+      "wallsSha256": "a98a3bf959d7c55e2fa21a17b1d5410ccbb6ee8867f738013dc8ab1dcbc508db"
     },
     {
       "id": "maps/Cyberpunk/Trem_Elevado_32x18",
@@ -1071,7 +1203,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 530406,
-      "sha256": "0cadf0d7839d5a552d595e02aa40acbdb49f481b130d74df25d546978d1a1bf0"
+      "sha256": "0cadf0d7839d5a552d595e02aa40acbdb49f481b130d74df25d546978d1a1bf0",
+      "walls": "vtt/Cyberpunk/Trem_Elevado_32x18.json",
+      "wallsSha256": "64563fcdf02c25b728dcc51c8996476b8494f0eda4570031e5232379ddafdc15"
     },
     {
       "id": "maps/Cyberpunk/Usina_de_Reciclagem_com_Incinerador_32x18",
@@ -1087,7 +1221,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 693122,
-      "sha256": "0dede7e38eb485c25257dce056536e6d57eecb410e4e82df190e08f2cb4bc78c"
+      "sha256": "0dede7e38eb485c25257dce056536e6d57eecb410e4e82df190e08f2cb4bc78c",
+      "walls": "vtt/Cyberpunk/Usina_de_Reciclagem_com_Incinerador_32x18.json",
+      "wallsSha256": "a25c4af23b1c440e530b785e72c0e957eec398f8af3582448ab71390a47baf79"
     },
     {
       "id": "maps/Floresta_e_Estradas/Acampamento_Abandonado_32x18",
@@ -1103,7 +1239,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 684916,
-      "sha256": "370f94b466b6bf918de9d561f7d1376566384215aaa2d1c4c40af2d560b35675"
+      "sha256": "370f94b466b6bf918de9d561f7d1376566384215aaa2d1c4c40af2d560b35675",
+      "walls": "vtt/Floresta_e_Estradas/Acampamento_Abandonado_32x18.json",
+      "wallsSha256": "678cd857f7017ec4a17f997843cc170e536dd29ea8c2f540ce2bab8b98186964"
     },
     {
       "id": "maps/Floresta_e_Estradas/Caravana_Beira_do_Lago_Noite_32x18",
@@ -1119,7 +1257,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 420334,
-      "sha256": "29aba383c40c2e943bede0ae4da1875e387aa5a0ca312d8d98a06636fcc98997"
+      "sha256": "29aba383c40c2e943bede0ae4da1875e387aa5a0ca312d8d98a06636fcc98997",
+      "walls": "vtt/Floresta_e_Estradas/Caravana_Beira_do_Lago_Noite_32x18.json",
+      "wallsSha256": "ace5e3e0e3e77bacb4d323b4c274b374d7b1bdc6e56095bcc38b48e70a5bc6df"
     },
     {
       "id": "maps/Floresta_e_Estradas/Caravana_Cemitério_Névoa_32x18",
@@ -1135,7 +1275,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 653878,
-      "sha256": "43f1d8dfa8d7e9404c64d14059819de60281bbff63e9e0a8f8cc74a1352b7569"
+      "sha256": "43f1d8dfa8d7e9404c64d14059819de60281bbff63e9e0a8f8cc74a1352b7569",
+      "walls": "vtt/Floresta_e_Estradas/Caravana_Cemitério_Névoa_32x18.json",
+      "wallsSha256": "3a8aa62faa59a86a21c6ee807f1904f9795f81620d1f551a585fd13db96bf4ee"
     },
     {
       "id": "maps/Floresta_e_Estradas/Caravana_Clareira_na_Floresta_32x18",
@@ -1151,7 +1293,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 496428,
-      "sha256": "09e71357b2a54ee79cac7716025c95bdf5ca988f41bb8a9ead1a486b1f4b5559"
+      "sha256": "09e71357b2a54ee79cac7716025c95bdf5ca988f41bb8a9ead1a486b1f4b5559",
+      "walls": "vtt/Floresta_e_Estradas/Caravana_Clareira_na_Floresta_32x18.json",
+      "wallsSha256": "490943925038f8bf37e5bd070ea0ae309efcb6d2f523fc09605da37e4ba1d145"
     },
     {
       "id": "maps/Floresta_e_Estradas/Caravana_Cânion_Deserto_32x18",
@@ -1167,7 +1311,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 679496,
-      "sha256": "87ea5b91113e6076cbbb5d981a97f3fc89d0029c81604a06ed0bd2581c94b325"
+      "sha256": "87ea5b91113e6076cbbb5d981a97f3fc89d0029c81604a06ed0bd2581c94b325",
+      "walls": "vtt/Floresta_e_Estradas/Caravana_Cânion_Deserto_32x18.json",
+      "wallsSha256": "1b84ac4df671ed8bab1c185e609daa848573b10019c564bb3b878ab7c300fd24"
     },
     {
       "id": "maps/Floresta_e_Estradas/Caravana_Desfiladeiro_Neve_32x18",
@@ -1183,7 +1329,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 677048,
-      "sha256": "e73e315341f2cc5cc595d31e94a02bfc3f03b5d0a589f4db9a22be27fb1f0363"
+      "sha256": "e73e315341f2cc5cc595d31e94a02bfc3f03b5d0a589f4db9a22be27fb1f0363",
+      "walls": "vtt/Floresta_e_Estradas/Caravana_Desfiladeiro_Neve_32x18.json",
+      "wallsSha256": "ea82f27dec47670e1c339623343b542e311ea9b1c1cb0c630e6362e9c164b1da"
     },
     {
       "id": "maps/Floresta_e_Estradas/Caravana_Encruzilhada_com_Ruína_32x18",
@@ -1199,7 +1347,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 709870,
-      "sha256": "ab6d46c1667b750a2e302446ec11beb8cbde40a11716a60fa8c20dfd84a3db52"
+      "sha256": "ab6d46c1667b750a2e302446ec11beb8cbde40a11716a60fa8c20dfd84a3db52",
+      "walls": "vtt/Floresta_e_Estradas/Caravana_Encruzilhada_com_Ruína_32x18.json",
+      "wallsSha256": "0e795ef6f9b90a5da56bb0121aa868a92536cec4be951b0bbac26f47f031f71f"
     },
     {
       "id": "maps/Floresta_e_Estradas/Caravana_Penhasco_à_Beira-Mar_32x18",
@@ -1215,7 +1365,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 618650,
-      "sha256": "209a56e6bab6005d91556f35ad180d7ccf85a79bde820f47bb7604aa8ec687ea"
+      "sha256": "209a56e6bab6005d91556f35ad180d7ccf85a79bde820f47bb7604aa8ec687ea",
+      "walls": "vtt/Floresta_e_Estradas/Caravana_Penhasco_à_Beira-Mar_32x18.json",
+      "wallsSha256": "2ade0b43ecec33119b26b4f1c53841abf884268faf7ead818cc50d3d8e7bef2d"
     },
     {
       "id": "maps/Floresta_e_Estradas/Caravana_Pomar_Outono_32x18",
@@ -1231,7 +1383,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 839484,
-      "sha256": "4469e63815edcc69546fc557456c7ad93d657ef864c8e9f78ad372d1b5e4672a"
+      "sha256": "4469e63815edcc69546fc557456c7ad93d657ef864c8e9f78ad372d1b5e4672a",
+      "walls": "vtt/Floresta_e_Estradas/Caravana_Pomar_Outono_32x18.json",
+      "wallsSha256": "9550a2b797773e36b36eb0c518cc8219a08ff6fd3cdd69b9e02feecb492dea05"
     },
     {
       "id": "maps/Floresta_e_Estradas/Caravana_Ponte_de_Pedra_Noite_32x18",
@@ -1247,7 +1401,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 467362,
-      "sha256": "ec4d3023e1e3aad247ab2938d531368fea7e4b3073a98e5f899502f59d4bb9e7"
+      "sha256": "ec4d3023e1e3aad247ab2938d531368fea7e4b3073a98e5f899502f59d4bb9e7",
+      "walls": "vtt/Floresta_e_Estradas/Caravana_Ponte_de_Pedra_Noite_32x18.json",
+      "wallsSha256": "2241b7001afa4a2b90ec29203f78ec51dfe4440e39ba8b938b834cc39333bf46"
     },
     {
       "id": "maps/Floresta_e_Estradas/Caravana_Pântano_com_Passarelas_32x18",
@@ -1263,7 +1419,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 617382,
-      "sha256": "e6f021095cc0016b652df58fb24b4e634a67088cd1915dfea6453c8d7f10e6d1"
+      "sha256": "e6f021095cc0016b652df58fb24b4e634a67088cd1915dfea6453c8d7f10e6d1",
+      "walls": "vtt/Floresta_e_Estradas/Caravana_Pântano_com_Passarelas_32x18.json",
+      "wallsSha256": "be181985593450e9bb7ee98dc1e1932bf68cd0662173e9f9ab4272737989afbf"
     },
     {
       "id": "maps/Floresta_e_Estradas/Corredeira_Pinheiros_32x18",
@@ -1279,7 +1437,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 800724,
-      "sha256": "7b6987df37d958a9366e3d954d7b67886f3264e021778a30d880e8abbc9a513c"
+      "sha256": "7b6987df37d958a9366e3d954d7b67886f3264e021778a30d880e8abbc9a513c",
+      "walls": "vtt/Floresta_e_Estradas/Corredeira_Pinheiros_32x18.json",
+      "wallsSha256": "72b9e47262191de2b990b1fffe3aa9bd0be39d8fa99db63dc819499a8668afe0"
     },
     {
       "id": "maps/Floresta_e_Estradas/Encruzilhada_com_Santuário_32x18",
@@ -1295,7 +1455,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 645574,
-      "sha256": "be551942249f97564948b994df0d4859bf49e0c89c19e454f97e9dae76d760cb"
+      "sha256": "be551942249f97564948b994df0d4859bf49e0c89c19e454f97e9dae76d760cb",
+      "walls": "vtt/Floresta_e_Estradas/Encruzilhada_com_Santuário_32x18.json",
+      "wallsSha256": "8b1d6febe9c8c691f6000b64fd0a5f27de99f7f66c2617e0f2b1c5e562703ac5"
     },
     {
       "id": "maps/Floresta_e_Estradas/Entrada_de_Mina_32x18",
@@ -1311,7 +1473,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 722884,
-      "sha256": "a01a2ecd191876e339a85e502181db400eeaa602545f48f89f31a3731377c124"
+      "sha256": "a01a2ecd191876e339a85e502181db400eeaa602545f48f89f31a3731377c124",
+      "walls": "vtt/Floresta_e_Estradas/Entrada_de_Mina_32x18.json",
+      "wallsSha256": "2cfe013d0d2d9b25c19e5145f457457ec56989e539db7c7e1db0f194708880d4"
     },
     {
       "id": "maps/Floresta_e_Estradas/Estrada_Desmoronamento_32x18",
@@ -1327,7 +1491,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 244790,
-      "sha256": "162261190d445e787001532f566579b1e22bee8329d3de44c9eeb8ed78cdfe41"
+      "sha256": "162261190d445e787001532f566579b1e22bee8329d3de44c9eeb8ed78cdfe41",
+      "walls": "vtt/Floresta_e_Estradas/Estrada_Desmoronamento_32x18.json",
+      "wallsSha256": "85e5a0d431c9095e660914cf8c439bca4c0d3845c67dd0091c2fa41a19573777"
     },
     {
       "id": "maps/Floresta_e_Estradas/Ponte_Bétulas_Outono_32x18",
@@ -1343,7 +1509,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 858948,
-      "sha256": "72a3296a2770e6ced2766e45994d01d687a317f20f03b5b12edc04934ef6d3cb"
+      "sha256": "72a3296a2770e6ced2766e45994d01d687a317f20f03b5b12edc04934ef6d3cb",
+      "walls": "vtt/Floresta_e_Estradas/Ponte_Bétulas_Outono_32x18.json",
+      "wallsSha256": "09d5b53fe25ff5bf3951c574100b8392a5954ce70f30fb90706f10cb39bef7bf"
     },
     {
       "id": "maps/Floresta_e_Estradas/Ponte_de_Pedra_Quebrada_32x18",
@@ -1359,7 +1527,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 693216,
-      "sha256": "92b35ad9e93eaaf6243319da0c969141a414105a8305c046d2fd63b01a413cd9"
+      "sha256": "92b35ad9e93eaaf6243319da0c969141a414105a8305c046d2fd63b01a413cd9",
+      "walls": "vtt/Floresta_e_Estradas/Ponte_de_Pedra_Quebrada_32x18.json",
+      "wallsSha256": "fc4aa885f120122927749c5611107fd5edfef86fd92f741e472329cdff2f3db0"
     },
     {
       "id": "maps/Floresta_e_Estradas/Ravina_Outono_32x18",
@@ -1375,7 +1545,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 725548,
-      "sha256": "d226c56c900de5d0f7435e23056eb6ad714013e7a758607001c6b6caa57f0e04"
+      "sha256": "d226c56c900de5d0f7435e23056eb6ad714013e7a758607001c6b6caa57f0e04",
+      "walls": "vtt/Floresta_e_Estradas/Ravina_Outono_32x18.json",
+      "wallsSha256": "44309724fbc9d5f812af70d6c49db5539d69c487de5eb9e47fd2e03f40ce64aa"
     },
     {
       "id": "maps/Floresta_e_Estradas/Rio_Cerejeiras_32x18",
@@ -1391,7 +1563,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 826572,
-      "sha256": "e38361353e4ffe190e655ad91deec05ce720e968e939d92ca6bb1e76584399d3"
+      "sha256": "e38361353e4ffe190e655ad91deec05ce720e968e939d92ca6bb1e76584399d3",
+      "walls": "vtt/Floresta_e_Estradas/Rio_Cerejeiras_32x18.json",
+      "wallsSha256": "a30a395b83d2bfdda353d91d5dfe3ebed2b0812b17e382d5f7d323ffd0cbca1a"
     },
     {
       "id": "maps/Floresta_e_Estradas/Árvore_Sagrada_Outono_32x18",
@@ -1407,7 +1581,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 746790,
-      "sha256": "e16e37691da924984964c33d9a3c9953fec1e16553f1913e955d57e83e9e970d"
+      "sha256": "e16e37691da924984964c33d9a3c9953fec1e16553f1913e955d57e83e9e970d",
+      "walls": "vtt/Floresta_e_Estradas/Árvore_Sagrada_Outono_32x18.json",
+      "wallsSha256": "69533044d77af0f5f712a34599a0cca020bcd8ec32b17eb4537fc945010bc2c6"
     },
     {
       "id": "maps/Horror_Anos_1920/Casa_Abandonada_Poço_32x18",
@@ -1423,7 +1599,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 474356,
-      "sha256": "2845f3e2eddb9873c3e352d70d450f737dddabc5b3a13c192f8ff053e44b72c9"
+      "sha256": "2845f3e2eddb9873c3e352d70d450f737dddabc5b3a13c192f8ff053e44b72c9",
+      "walls": "vtt/Horror_Anos_1920/Casa_Abandonada_Poço_32x18.json",
+      "wallsSha256": "1b64114cc83ce2f56190138cc670c74d3ae5fd40a3a0844ae3c6504554fea33a"
     },
     {
       "id": "maps/Horror_Anos_1920/Casa_Cena_de_Crime_01_32x18",
@@ -1439,7 +1617,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 231698,
-      "sha256": "71c2ad6c650c68d476ab0a9d52bdcf5db363c14db5521840fb20286de979c775"
+      "sha256": "71c2ad6c650c68d476ab0a9d52bdcf5db363c14db5521840fb20286de979c775",
+      "walls": "vtt/Horror_Anos_1920/Casa_Cena_de_Crime_01_32x18.json",
+      "wallsSha256": "c8dd55d69fc25fba54e90083a00adb4e068b01a97410237484a3805f6a6c14fd"
     },
     {
       "id": "maps/Horror_Anos_1920/Casa_Cena_de_Crime_02_32x18",
@@ -1455,7 +1635,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 212348,
-      "sha256": "2a48629570ad9a6c7113580ef66dbc01b12b3a611973e99f5ee9ac79efe39471"
+      "sha256": "2a48629570ad9a6c7113580ef66dbc01b12b3a611973e99f5ee9ac79efe39471",
+      "walls": "vtt/Horror_Anos_1920/Casa_Cena_de_Crime_02_32x18.json",
+      "wallsSha256": "e131129c062130c5efe1233a88a97a73f09081c3b8438ee808ba22c61f9b62a3"
     },
     {
       "id": "maps/Horror_Anos_1920/Cemitério_com_Carros_32x18",
@@ -1471,7 +1653,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 749430,
-      "sha256": "1132998d62e4bde752a30a144d163044c5536fddc3a7c28f5a7ab4e89d14c6bc"
+      "sha256": "1132998d62e4bde752a30a144d163044c5536fddc3a7c28f5a7ab4e89d14c6bc",
+      "walls": "vtt/Horror_Anos_1920/Cemitério_com_Carros_32x18.json",
+      "wallsSha256": "00aa439eec3dc08c60aff305408f73cc8e6be06057e7096336d61a86c88367df"
     },
     {
       "id": "maps/Horror_Anos_1920/Hotel_Saguão_32x18",
@@ -1487,7 +1671,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 185092,
-      "sha256": "76909ac889029d3ff2f27ec294be980bed1a9f70e62e1662c5ec05674315fd4c"
+      "sha256": "76909ac889029d3ff2f27ec294be980bed1a9f70e62e1662c5ec05674315fd4c",
+      "walls": "vtt/Horror_Anos_1920/Hotel_Saguão_32x18.json",
+      "wallsSha256": "eaa6711d570c304181cd462f16ecd25b303efc11c9f8c20b8f494b720afcc27f"
     },
     {
       "id": "maps/Horror_Anos_1920/Porto_Armazéns_Noite_32x18",
@@ -1503,7 +1689,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 158020,
-      "sha256": "385a95ea7a8080b3b742721fb2297098ada22bfc8a5a45cf1d096823136949c7"
+      "sha256": "385a95ea7a8080b3b742721fb2297098ada22bfc8a5a45cf1d096823136949c7",
+      "walls": "vtt/Horror_Anos_1920/Porto_Armazéns_Noite_32x18.json",
+      "wallsSha256": "913105223aadb98a175fb7add39659277826bff8b14dfbe28e2beb4fec3208e5"
     },
     {
       "id": "maps/Horror_Anos_1920/Sanatório_Dia_32x18",
@@ -1519,7 +1707,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 242880,
-      "sha256": "03b1a3e44a507a7da5e15be06367517194c8d1c0ce08552d159821c67dce2a79"
+      "sha256": "03b1a3e44a507a7da5e15be06367517194c8d1c0ce08552d159821c67dce2a79",
+      "walls": "vtt/Horror_Anos_1920/Sanatório_Dia_32x18.json",
+      "wallsSha256": "bb82fa9a97773b0b9ef2b8d56e86ae5796ae68eae9a90987703f07e39eb3a6d3"
     },
     {
       "id": "maps/Horror_Anos_1920/Sanatório_Noite_32x18",
@@ -1535,7 +1725,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 223462,
-      "sha256": "5d8869e0aa6d07a044c7c5586e54d8aa65e8a566315e04b13392661462850f88"
+      "sha256": "5d8869e0aa6d07a044c7c5586e54d8aa65e8a566315e04b13392661462850f88",
+      "walls": "vtt/Horror_Anos_1920/Sanatório_Noite_32x18.json",
+      "wallsSha256": "bb82fa9a97773b0b9ef2b8d56e86ae5796ae68eae9a90987703f07e39eb3a6d3"
     },
     {
       "id": "maps/Horror_Anos_1920/Sanatório_Porão_32x18",
@@ -1551,7 +1743,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 208970,
-      "sha256": "4c538f0260e2090921a987247f23253d696bef2eaa15f8df2ba067ddbf536227"
+      "sha256": "4c538f0260e2090921a987247f23253d696bef2eaa15f8df2ba067ddbf536227",
+      "walls": "vtt/Horror_Anos_1920/Sanatório_Porão_32x18.json",
+      "wallsSha256": "74bd16776578817fd691fc5f218ddfc5ae2cf687c73e3491b77538816e88324f"
     },
     {
       "id": "maps/Igrejas_e_Templos/Basílica_Noite_32x18",
@@ -1567,7 +1761,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 629512,
-      "sha256": "b3691148a976e86e31d8b14da6eb5c1b90942fd767c9b3a027d20dd61d5090d5"
+      "sha256": "b3691148a976e86e31d8b14da6eb5c1b90942fd767c9b3a027d20dd61d5090d5",
+      "walls": "vtt/Igrejas_e_Templos/Basílica_Noite_32x18.json",
+      "wallsSha256": "e54e4ade6a33261eac4ca5c1ff476efce15a525e20e3b7ffed045258d6fe861c"
     },
     {
       "id": "maps/Igrejas_e_Templos/Capela_Subterrânea_32x18",
@@ -1583,7 +1779,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 377294,
-      "sha256": "f853b810402256740ac2243d60a61e633019af371b917f00e5eed3a66c1a1d45"
+      "sha256": "f853b810402256740ac2243d60a61e633019af371b917f00e5eed3a66c1a1d45",
+      "walls": "vtt/Igrejas_e_Templos/Capela_Subterrânea_32x18.json",
+      "wallsSha256": "eb353fe35a2e5d30d72efe65e7e76638bd9c703dd685e0282dad465e9f5f2f81"
     },
     {
       "id": "maps/Igrejas_e_Templos/Capela_em_Ruínas_01_32x18",
@@ -1599,7 +1797,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 647410,
-      "sha256": "b34bc79015efe9a4f2498dd69818d0de1f8751ded4a75eee808766092560ce93"
+      "sha256": "b34bc79015efe9a4f2498dd69818d0de1f8751ded4a75eee808766092560ce93",
+      "walls": "vtt/Igrejas_e_Templos/Capela_em_Ruínas_01_32x18.json",
+      "wallsSha256": "e6dd7e3b22a8ad73758659088196dc1558ea9098c2a8e3f0aa2db1663dfa8fef"
     },
     {
       "id": "maps/Igrejas_e_Templos/Capela_em_Ruínas_02_32x18",
@@ -1615,7 +1815,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 653044,
-      "sha256": "7b396f22d1a66661c43e604b77135778a7fd00d64aabdacc9cb3c0311de12172"
+      "sha256": "7b396f22d1a66661c43e604b77135778a7fd00d64aabdacc9cb3c0311de12172",
+      "walls": "vtt/Igrejas_e_Templos/Capela_em_Ruínas_02_32x18.json",
+      "wallsSha256": "274ac2425c25143848cd2007d4bb7172bc818768e886f0e46aad7c80925e63fc"
     },
     {
       "id": "maps/Igrejas_e_Templos/Igreja_Entardecer_32x18",
@@ -1631,7 +1833,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 611148,
-      "sha256": "c94ca0cbc82a0b8b975d08abf5bff0f10c00077a5e0757110a5bc8274cd8dc4f"
+      "sha256": "c94ca0cbc82a0b8b975d08abf5bff0f10c00077a5e0757110a5bc8274cd8dc4f",
+      "walls": "vtt/Igrejas_e_Templos/Igreja_Entardecer_32x18.json",
+      "wallsSha256": "d2ffe56ef33cdea45ea2472209d8e1a2377d386e290ca45497c35b17ae3a3297"
     },
     {
       "id": "maps/Igrejas_e_Templos/Igreja_Primavera_32x18",
@@ -1647,7 +1851,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 682330,
-      "sha256": "50e00201f413f89a5383c6a58b9646e313b8d3d4c3a2235dc8e95ec1364519aa"
+      "sha256": "50e00201f413f89a5383c6a58b9646e313b8d3d4c3a2235dc8e95ec1364519aa",
+      "walls": "vtt/Igrejas_e_Templos/Igreja_Primavera_32x18.json",
+      "wallsSha256": "07d979138205668fb0aaa2cfbf84ccfae3c6ff2c21af0df9ea162bb05b1ffbcd"
     },
     {
       "id": "maps/Igrejas_e_Templos/Igreja_Rural_Lama_32x18",
@@ -1663,7 +1869,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 606346,
-      "sha256": "4aa3e0496e90e406297d23ac108620735fda2ecf4506268e438cb5cc1412c3e1"
+      "sha256": "4aa3e0496e90e406297d23ac108620735fda2ecf4506268e438cb5cc1412c3e1",
+      "walls": "vtt/Igrejas_e_Templos/Igreja_Rural_Lama_32x18.json",
+      "wallsSha256": "51f7190d1f95b641856a86268b00d201db350bd3d328b7af464c9260853666cd"
     },
     {
       "id": "maps/Igrejas_e_Templos/Igreja_com_Pomar_32x18",
@@ -1679,7 +1887,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 656350,
-      "sha256": "2c34af7aa863819d9b9509788d3d0bc515e9caa11e0673d1bdd70a7db2d823b6"
+      "sha256": "2c34af7aa863819d9b9509788d3d0bc515e9caa11e0673d1bdd70a7db2d823b6",
+      "walls": "vtt/Igrejas_e_Templos/Igreja_com_Pomar_32x18.json",
+      "wallsSha256": "5b30d8fdb91dbc27499d6003479755e8082e8a57bb15bf048fbcea8e801ddeb5"
     },
     {
       "id": "maps/Igrejas_e_Templos/Igreja_de_Madeira_Neve_32x18",
@@ -1695,7 +1905,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 608504,
-      "sha256": "0dc5fa69e3ab0146d4c8196752538f2754a5e1e76dc267fc926b5aa0296c1bad"
+      "sha256": "0dc5fa69e3ab0146d4c8196752538f2754a5e1e76dc267fc926b5aa0296c1bad",
+      "walls": "vtt/Igrejas_e_Templos/Igreja_de_Madeira_Neve_32x18.json",
+      "wallsSha256": "cda6f9f53f9d545e9292fd3ed9c582a0bf436bc7cc920bff6c8fcd596175cd95"
     },
     {
       "id": "maps/Igrejas_e_Templos/Mosteiro_com_Claustro_Chuva_32x18",
@@ -1711,7 +1923,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 601408,
-      "sha256": "950c1c14ecc7ea9d15852425b446b57138dce5588ae45fce23998394efad0d15"
+      "sha256": "950c1c14ecc7ea9d15852425b446b57138dce5588ae45fce23998394efad0d15",
+      "walls": "vtt/Igrejas_e_Templos/Mosteiro_com_Claustro_Chuva_32x18.json",
+      "wallsSha256": "1d0df91b340d6aed43d358e97663d69d0ddbfe2c382db172fe3e2a3bdea7154a"
     },
     {
       "id": "maps/Igrejas_e_Templos/Mosteiro_no_Penhasco_Outono_32x18",
@@ -1727,7 +1941,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 601372,
-      "sha256": "f59f05239cbf9bb2df6c35438b805d821f569237f29ec4701699430c6361c522"
+      "sha256": "f59f05239cbf9bb2df6c35438b805d821f569237f29ec4701699430c6361c522",
+      "walls": "vtt/Igrejas_e_Templos/Mosteiro_no_Penhasco_Outono_32x18.json",
+      "wallsSha256": "b7b871a331c1b42c4f46010ba2aa441a66bfa1786fa4600db7266a127c4e201f"
     },
     {
       "id": "maps/Japão/Botica_à_Beira_do_Rio_32x18",
@@ -1743,7 +1959,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 946512,
-      "sha256": "efb2b90005ca3c403311c4c5bcbc9bd2da043ab6dcd1210704edd6507bddf5da"
+      "sha256": "efb2b90005ca3c403311c4c5bcbc9bd2da043ab6dcd1210704edd6507bddf5da",
+      "walls": "vtt/Japão/Botica_à_Beira_do_Rio_32x18.json",
+      "wallsSha256": "788ccc0ae741da7e11a29804bae9961f692d29cd32dd1f257430a3614515d7b0"
     },
     {
       "id": "maps/Japão/Casa_Rural_Arrozal_32x18",
@@ -1759,7 +1977,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 826056,
-      "sha256": "1a2ac043a695ec034b2c34fcfff78ed1b4440df1ac1f3ca9282c641bf4f5a578"
+      "sha256": "1a2ac043a695ec034b2c34fcfff78ed1b4440df1ac1f3ca9282c641bf4f5a578",
+      "walls": "vtt/Japão/Casa_Rural_Arrozal_32x18.json",
+      "wallsSha256": "c1ee3e1a03bddbcfa01b4cef0cb46699da8795262050370e479f88dc36cf9429"
     },
     {
       "id": "maps/Japão/Casa_de_Banho_Outono_32x18",
@@ -1775,7 +1995,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 767254,
-      "sha256": "4ad9ab45bb5f80aa17c8aadd553c2073614291a85ec6aec7d0621abca940a8a7"
+      "sha256": "4ad9ab45bb5f80aa17c8aadd553c2073614291a85ec6aec7d0621abca940a8a7",
+      "walls": "vtt/Japão/Casa_de_Banho_Outono_32x18.json",
+      "wallsSha256": "1f1ed8a45924bd4aeff04fd04ee9d179ef92858ebab50604c52ca5f7dd3e78cd"
     },
     {
       "id": "maps/Japão/Casa_de_Chá_no_Bambuzal_32x18",
@@ -1791,7 +2013,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 813252,
-      "sha256": "4b1f1dc149e1b305e44e0a0cd209fa54540552ea59f01892dd8f5c3117f62ce4"
+      "sha256": "4b1f1dc149e1b305e44e0a0cd209fa54540552ea59f01892dd8f5c3117f62ce4",
+      "walls": "vtt/Japão/Casa_de_Chá_no_Bambuzal_32x18.json",
+      "wallsSha256": "fef620955751ec4c156c9347b944de87688e10e710c691560428fd0f08eeb2b6"
     },
     {
       "id": "maps/Japão/Estalagem_com_Irori_32x18",
@@ -1807,7 +2031,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 639508,
-      "sha256": "632648edb5f8237636f3b69d22ce08698acc72fadde5aca3c53e78085262ce7f"
+      "sha256": "632648edb5f8237636f3b69d22ce08698acc72fadde5aca3c53e78085262ce7f",
+      "walls": "vtt/Japão/Estalagem_com_Irori_32x18.json",
+      "wallsSha256": "b44ef81f7ca134ffcdc5363689064ec1221734c0e1dab23faedf61aa6326dc1e"
     },
     {
       "id": "maps/Japão/Estação_de_Trem_na_Praia_32x18",
@@ -1823,7 +2049,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 741816,
-      "sha256": "fb511fce20f2a3769cc486da06227d3e34c02fb8690e17c69d3401ba17373802"
+      "sha256": "fb511fce20f2a3769cc486da06227d3e34c02fb8690e17c69d3401ba17373802",
+      "walls": "vtt/Japão/Estação_de_Trem_na_Praia_32x18.json",
+      "wallsSha256": "9c2efd37cdb84cc3ef1c65b8972bbde35de74d5a01f9758051cbe69c5dc9d8b4"
     },
     {
       "id": "maps/Japão/Izakaya_32x18",
@@ -1839,7 +2067,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 571206,
-      "sha256": "a46996d04bdc2209b2a514cc099548693fa544af1267cfe27d6edb2434093405"
+      "sha256": "a46996d04bdc2209b2a514cc099548693fa544af1267cfe27d6edb2434093405",
+      "walls": "vtt/Japão/Izakaya_32x18.json",
+      "wallsSha256": "1f919ad2febe66998fd3d0949d01d39be6c148462ac49008396d9c62819b91be"
     },
     {
       "id": "maps/Japão/Pousada_Lago_de_Carpas_Primavera_32x18",
@@ -1855,7 +2085,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 713994,
-      "sha256": "e2b43d015787f25e17d5bf4ec81df5e82046319278700ca644503088ffd01bda"
+      "sha256": "e2b43d015787f25e17d5bf4ec81df5e82046319278700ca644503088ffd01bda",
+      "walls": "vtt/Japão/Pousada_Lago_de_Carpas_Primavera_32x18.json",
+      "wallsSha256": "40dd8bc6cf68b524d3a5a773b9feb38e632b59bba37766596116bd79f4af874d"
     },
     {
       "id": "maps/Japão/Restaurante_de_Lámen_Entardecer_32x18",
@@ -1871,7 +2103,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 672104,
-      "sha256": "bd65f7ddb138c835b6389bf4459ddb8e969dfa2bfbf86e373141727d7a0fdef1"
+      "sha256": "bd65f7ddb138c835b6389bf4459ddb8e969dfa2bfbf86e373141727d7a0fdef1",
+      "walls": "vtt/Japão/Restaurante_de_Lámen_Entardecer_32x18.json",
+      "wallsSha256": "18f78a65c5cb36f43eef23acb7cea8b403b1ec9397c3b6689afbfa7c8af544c1"
     },
     {
       "id": "maps/Japão/Restaurante_de_Lámen_Noite_32x18",
@@ -1887,7 +2121,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 718310,
-      "sha256": "8f84cedf52e953b88904c8a33877ca0eb8e59ce11a738149065d51ca4c6942f3"
+      "sha256": "8f84cedf52e953b88904c8a33877ca0eb8e59ce11a738149065d51ca4c6942f3",
+      "walls": "vtt/Japão/Restaurante_de_Lámen_Noite_32x18.json",
+      "wallsSha256": "dbc3073c2ac71aa90fb200ac3cdc92457519ca52a91a0b2bd8afef155c8ea4b8"
     },
     {
       "id": "maps/Japão/Santuário_na_Floresta_32x18",
@@ -1903,7 +2139,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 783568,
-      "sha256": "0d867095e5a87ff0fb54aecb9221bdd9ac7ae6e4b9cc3c401a0c8880700ee8f5"
+      "sha256": "0d867095e5a87ff0fb54aecb9221bdd9ac7ae6e4b9cc3c401a0c8880700ee8f5",
+      "walls": "vtt/Japão/Santuário_na_Floresta_32x18.json",
+      "wallsSha256": "eccb58c7bf28d3194bbd497f7016a46df52bab755ff5de0f49ab8182ad02b381"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Biblioteca_Arcana_32x18",
@@ -1919,7 +2157,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 663868,
-      "sha256": "4b716fecb9c13daa51855f8adc27577448e892021e4a66c33350f104c43d043e"
+      "sha256": "4b716fecb9c13daa51855f8adc27577448e892021e4a66c33350f104c43d043e",
+      "walls": "vtt/Laboratórios_e_Oficinas/Biblioteca_Arcana_32x18.json",
+      "wallsSha256": "a714741f80714d845d54cc01c1516d9a1cbf5a6953b0cad09f4b0087859f3911"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Escritório_Arcano_32x18",
@@ -1935,7 +2175,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 551116,
-      "sha256": "6dc104da935533bcbaccdc733c3f99f16c6570267566928c00973d097db8e474"
+      "sha256": "6dc104da935533bcbaccdc733c3f99f16c6570267566928c00973d097db8e474",
+      "walls": "vtt/Laboratórios_e_Oficinas/Escritório_Arcano_32x18.json",
+      "wallsSha256": "578ba9d609665695f72c5b34b3ea77b219f36c23a6269b17ee13c759a2085f0c"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Estufa_de_Fungos_em_Ruínas_32x18",
@@ -1951,7 +2193,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 783650,
-      "sha256": "54f1201bcdf98f7e2df1d60cb78b0a22bc25d2bd2e48184023cf6e0c6b711a1a"
+      "sha256": "54f1201bcdf98f7e2df1d60cb78b0a22bc25d2bd2e48184023cf6e0c6b711a1a",
+      "walls": "vtt/Laboratórios_e_Oficinas/Estufa_de_Fungos_em_Ruínas_32x18.json",
+      "wallsSha256": "2120b5cdd1cb1aaf630167e114a488b84d795b7636c958e8da5e67d1986970b3"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Forja_Mágica_32x18",
@@ -1967,7 +2211,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 551912,
-      "sha256": "90aafd28f435cbc9adeaba3866be65e666f723e3027ce9262d7411dc3a8e97d1"
+      "sha256": "90aafd28f435cbc9adeaba3866be65e666f723e3027ce9262d7411dc3a8e97d1",
+      "walls": "vtt/Laboratórios_e_Oficinas/Forja_Mágica_32x18.json",
+      "wallsSha256": "ccf8929c806c2686315596644981a0362f487094310d586f4aec49160696feb9"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Forja_Rúnica_Vulcânica_32x18",
@@ -1983,7 +2229,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 516138,
-      "sha256": "d89df6c524f665f8da009c8edbc85ce923de055ad1ccae833db463758f68382d"
+      "sha256": "d89df6c524f665f8da009c8edbc85ce923de055ad1ccae833db463758f68382d",
+      "walls": "vtt/Laboratórios_e_Oficinas/Forja_Rúnica_Vulcânica_32x18.json",
+      "wallsSha256": "b6d2c98f50e1777772424ea6d3b40b82b3d35e225ba975c8c6ff9fbc48e08ae8"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Herbário_32x18",
@@ -1999,7 +2247,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 750380,
-      "sha256": "ea1a437495bb835e3453e7e2b29afbc8e727c246783500a1e4aa9cab1a4a75e3"
+      "sha256": "ea1a437495bb835e3453e7e2b29afbc8e727c246783500a1e4aa9cab1a4a75e3",
+      "walls": "vtt/Laboratórios_e_Oficinas/Herbário_32x18.json",
+      "wallsSha256": "a7258ab2fa9077b1539c88d6965c3532682fec2b09ad8d3148a22e2f7aa65b15"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Laboratório_de_Alquimia_32x18",
@@ -2015,7 +2265,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 703302,
-      "sha256": "bb70e69c85cc073ee0cca8a9d1494edaa51f5c72569eb038c02d26565fb47537"
+      "sha256": "bb70e69c85cc073ee0cca8a9d1494edaa51f5c72569eb038c02d26565fb47537",
+      "walls": "vtt/Laboratórios_e_Oficinas/Laboratório_de_Alquimia_32x18.json",
+      "wallsSha256": "5d05e34a7c56e80bbea9cd4ba52b4892bde0ca0f6fbcc68d0387fcc1a36b20a7"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Laboratório_de_Alquimia_no_Esgoto_32x18",
@@ -2031,7 +2283,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 582408,
-      "sha256": "f0d91b1e2bad8db455fa61f3994f065d295f1238ba8d14501d20762896384840"
+      "sha256": "f0d91b1e2bad8db455fa61f3994f065d295f1238ba8d14501d20762896384840",
+      "walls": "vtt/Laboratórios_e_Oficinas/Laboratório_de_Alquimia_no_Esgoto_32x18.json",
+      "wallsSha256": "6e3528ffd73eb32abfcbabaa782c4cf4d9a5a1cfff6b666a38417797ac679fe3"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Laboratório_de_Fungos_Caverna_32x18",
@@ -2047,7 +2301,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 599382,
-      "sha256": "3de14b576549bda5ea864f4b256946d9164a3da170598949c8227a849a4c65f0"
+      "sha256": "3de14b576549bda5ea864f4b256946d9164a3da170598949c8227a849a4c65f0",
+      "walls": "vtt/Laboratórios_e_Oficinas/Laboratório_de_Fungos_Caverna_32x18.json",
+      "wallsSha256": "2a01bf139d86c267b5fa3918331a82afcc2611876afa1b92adbb131985b5123c"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Laboratório_de_Gelo_32x18",
@@ -2063,7 +2319,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 660324,
-      "sha256": "62ffbd6d855622a41ff8d1ec226df4b7a52b5f3020e0d47d5cbe6e67bb4c5ec8"
+      "sha256": "62ffbd6d855622a41ff8d1ec226df4b7a52b5f3020e0d47d5cbe6e67bb4c5ec8",
+      "walls": "vtt/Laboratórios_e_Oficinas/Laboratório_de_Gelo_32x18.json",
+      "wallsSha256": "45713bd8f210ff100fc601bbdba1419ccd3e178847f4cec3c94777e08d885619"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Laboratório_de_Gelo_Cristais_32x18",
@@ -2079,7 +2337,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 754086,
-      "sha256": "a44f5856da47b8964d3e56ef8f3946f9e4ad56fe088a60120f46dd08cafa1d7e"
+      "sha256": "a44f5856da47b8964d3e56ef8f3946f9e4ad56fe088a60120f46dd08cafa1d7e",
+      "walls": "vtt/Laboratórios_e_Oficinas/Laboratório_de_Gelo_Cristais_32x18.json",
+      "wallsSha256": "ad836a2e65e7c84b846d7149c63400e7672c9d67d24a5714c01f72572d2fe2b6"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Laboratório_de_Necromancia_01_32x18",
@@ -2095,7 +2355,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 575672,
-      "sha256": "9de9eac00c6c81a1439903e80df2c0e5f9cd764f2e49a32cdb93b3b8216e1651"
+      "sha256": "9de9eac00c6c81a1439903e80df2c0e5f9cd764f2e49a32cdb93b3b8216e1651",
+      "walls": "vtt/Laboratórios_e_Oficinas/Laboratório_de_Necromancia_01_32x18.json",
+      "wallsSha256": "623ef36a39f232f0dbaa4693401c1cb103dfde9322f78c033e29944f79b4196d"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Laboratório_de_Necromancia_02_32x18",
@@ -2111,7 +2373,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 670910,
-      "sha256": "bef868f9c80bcc40f06a91281bf4dfe0d0fb825b06942dd63b71929036373a13"
+      "sha256": "bef868f9c80bcc40f06a91281bf4dfe0d0fb825b06942dd63b71929036373a13",
+      "walls": "vtt/Laboratórios_e_Oficinas/Laboratório_de_Necromancia_02_32x18.json",
+      "wallsSha256": "f39a5ba25f3b40b1f939e3bd58969994236f6390f9990ced731e338a4c206fad"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Loja_de_Poções_32x18",
@@ -2127,7 +2391,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 651220,
-      "sha256": "d7770a2f331b80d89df34598cdad79f8e024c7ec1b9e82b7dd853733b3815581"
+      "sha256": "d7770a2f331b80d89df34598cdad79f8e024c7ec1b9e82b7dd853733b3815581",
+      "walls": "vtt/Laboratórios_e_Oficinas/Loja_de_Poções_32x18.json",
+      "wallsSha256": "be3d25c9a73e1ae6a392e3b36521f710b69cf7a02b95ffdab4ed05b2fedb0628"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Observatório_Astral_32x18",
@@ -2143,7 +2409,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 646968,
-      "sha256": "2a7e6b5783d882b01fde7037d88e5d98b4b048802bef2c0ba17571187b6d88b8"
+      "sha256": "2a7e6b5783d882b01fde7037d88e5d98b4b048802bef2c0ba17571187b6d88b8",
+      "walls": "vtt/Laboratórios_e_Oficinas/Observatório_Astral_32x18.json",
+      "wallsSha256": "2e595a2daa2aaf20bfddedefcd810774b848a549aef00aa7e83efb46f9f89165"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Observatório_na_Torre_Noite_32x18",
@@ -2159,7 +2427,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 450700,
-      "sha256": "805c967da4b80ee05587329ebc40932d943dc31682c77ba7b7b68f355ae8b254"
+      "sha256": "805c967da4b80ee05587329ebc40932d943dc31682c77ba7b7b68f355ae8b254",
+      "walls": "vtt/Laboratórios_e_Oficinas/Observatório_na_Torre_Noite_32x18.json",
+      "wallsSha256": "8ba99b9320ba27aea08105a6b03149e428c70a0f01e6d77e865b107d474987f2"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Oficina_a_Vapor_32x18",
@@ -2175,7 +2445,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 580562,
-      "sha256": "1974193c709eefab556ea8862c2b976ac8f072e9cf6f9aaeb18256ebbff90908"
+      "sha256": "1974193c709eefab556ea8862c2b976ac8f072e9cf6f9aaeb18256ebbff90908",
+      "walls": "vtt/Laboratórios_e_Oficinas/Oficina_a_Vapor_32x18.json",
+      "wallsSha256": "762b1601393cd7d35692b25a8c4f78ec22346a7b5fd90753d14cf5482308dc00"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Oficina_de_Bobinas_e_Engrenagens_32x18",
@@ -2191,7 +2463,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 834018,
-      "sha256": "57c38b1acfcf49b9ba637d784c7bdad415f1563fbfc30431566b5c358a3efb9f"
+      "sha256": "57c38b1acfcf49b9ba637d784c7bdad415f1563fbfc30431566b5c358a3efb9f",
+      "walls": "vtt/Laboratórios_e_Oficinas/Oficina_de_Bobinas_e_Engrenagens_32x18.json",
+      "wallsSha256": "d002d0c2f1cc2bac81326087a0510a5b8f36388f58f1059ca769c1abe7933df6"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Sala_de_Dissecação_32x18",
@@ -2207,7 +2481,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 528478,
-      "sha256": "7dacad4ba25b60524b6bb2c2b3f8722fccff8c756b633552ed2f333495b42151"
+      "sha256": "7dacad4ba25b60524b6bb2c2b3f8722fccff8c756b633552ed2f333495b42151",
+      "walls": "vtt/Laboratórios_e_Oficinas/Sala_de_Dissecação_32x18.json",
+      "wallsSha256": "cf26c6ddb4470fd22e1fffcc800968c07cb5db780c3609d483ef8f9d98f3c72b"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Sala_de_Dissecação_Mesas_com_Correntes_32x18",
@@ -2223,7 +2499,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 569588,
-      "sha256": "19661fe64c3bbcab6ebd953f0a54ccb5838b42fd7202d17fa62fdbb553974b49"
+      "sha256": "19661fe64c3bbcab6ebd953f0a54ccb5838b42fd7202d17fa62fdbb553974b49",
+      "walls": "vtt/Laboratórios_e_Oficinas/Sala_de_Dissecação_Mesas_com_Correntes_32x18.json",
+      "wallsSha256": "ccb99609fd4695cd97a365b618d9109bc495a92d2f8057d756512f665b66ecab"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Sala_de_Dissecação_com_Cortinas_32x18",
@@ -2239,7 +2517,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 691932,
-      "sha256": "cf5a30b9683dc82241a1150eeff520c87b616d1340d8b192473495e6a389f951"
+      "sha256": "cf5a30b9683dc82241a1150eeff520c87b616d1340d8b192473495e6a389f951",
+      "walls": "vtt/Laboratórios_e_Oficinas/Sala_de_Dissecação_com_Cortinas_32x18.json",
+      "wallsSha256": "a41a1ca5a0144c3ed1437a4840f889064004790b4fb7e9058c616644964ba07d"
     },
     {
       "id": "maps/Laboratórios_e_Oficinas/Sala_de_Ritual_32x18",
@@ -2255,7 +2535,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 528536,
-      "sha256": "62d1f37d0edf2f1d2b76a32e901d0cb393e0b361bcc8e34c6f73b72f5fad3d21"
+      "sha256": "62d1f37d0edf2f1d2b76a32e901d0cb393e0b361bcc8e34c6f73b72f5fad3d21",
+      "walls": "vtt/Laboratórios_e_Oficinas/Sala_de_Ritual_32x18.json",
+      "wallsSha256": "f6961a51e17be22335d62e14a1a760df792297c60661c53f6d835265b6186537"
     },
     {
       "id": "maps/Mansão_e_Castelo/Adega_32x18",
@@ -2271,7 +2553,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 581274,
-      "sha256": "45928b45cc4daccd712f026836913f093a80561c8030d08a247516f21f149535"
+      "sha256": "45928b45cc4daccd712f026836913f093a80561c8030d08a247516f21f149535",
+      "walls": "vtt/Mansão_e_Castelo/Adega_32x18.json",
+      "wallsSha256": "d749df8b782cf387493cf15a3cce976b972274a985f0d9e2f65543aff5f399c6"
     },
     {
       "id": "maps/Mansão_e_Castelo/Biblioteca_32x18",
@@ -2287,7 +2571,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 684696,
-      "sha256": "d4ed36d4e68270642f429f6e13746f9c37e3fca54ed640b4858bc1dfedb4a209"
+      "sha256": "d4ed36d4e68270642f429f6e13746f9c37e3fca54ed640b4858bc1dfedb4a209",
+      "walls": "vtt/Mansão_e_Castelo/Biblioteca_32x18.json",
+      "wallsSha256": "41b2bc4830c390dc379f7be161815a5da6781f405d94eb3ca545e0f171f45f40"
     },
     {
       "id": "maps/Mansão_e_Castelo/Cozinha_32x18",
@@ -2303,7 +2589,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 551060,
-      "sha256": "a735099be0e203e5a20454d71e658f0aacf61f098a8697ae71f625aff98e2c3d"
+      "sha256": "a735099be0e203e5a20454d71e658f0aacf61f098a8697ae71f625aff98e2c3d",
+      "walls": "vtt/Mansão_e_Castelo/Cozinha_32x18.json",
+      "wallsSha256": "ed8de8b7485c53285b59a52169ad6b8479caf5671d56d4283d693f3e5317dd91"
     },
     {
       "id": "maps/Mansão_e_Castelo/Galeria_de_Retratos_32x18",
@@ -2319,7 +2607,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 495190,
-      "sha256": "a51dd8c59ec133838178e1f257a9e196be3c9170cc3145a3bbcd7323e506ff19"
+      "sha256": "a51dd8c59ec133838178e1f257a9e196be3c9170cc3145a3bbcd7323e506ff19",
+      "walls": "vtt/Mansão_e_Castelo/Galeria_de_Retratos_32x18.json",
+      "wallsSha256": "f5b6c14296ad2706c226cf0f03c67662f30c7d1f60a6011823d338593e55e4b0"
     },
     {
       "id": "maps/Mansão_e_Castelo/Hall_de_Entrada_32x18",
@@ -2335,7 +2625,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 601526,
-      "sha256": "4943926618680e6ac9fca0c89cee4f562869e260d4c43adf58ffe51abf211677"
+      "sha256": "4943926618680e6ac9fca0c89cee4f562869e260d4c43adf58ffe51abf211677",
+      "walls": "vtt/Mansão_e_Castelo/Hall_de_Entrada_32x18.json",
+      "wallsSha256": "c403efd6ecf87e3265dc13c6461de3617b609c42b844ab3fd40a36abbe309e87"
     },
     {
       "id": "maps/Mansão_e_Castelo/Jardim_de_Inverno_32x18",
@@ -2351,7 +2643,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 740650,
-      "sha256": "6a88413add308c8ea82c79d01e3756c6a47dce29112bd70ace427c8dc658745c"
+      "sha256": "6a88413add308c8ea82c79d01e3756c6a47dce29112bd70ace427c8dc658745c",
+      "walls": "vtt/Mansão_e_Castelo/Jardim_de_Inverno_32x18.json",
+      "wallsSha256": "5e4b35dc69e76cdb6001ab832c6de2548a8dd40e65509fb7a903ec9d1093babf"
     },
     {
       "id": "maps/Mansão_e_Castelo/Quarto_Principal_32x18",
@@ -2367,7 +2661,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 464858,
-      "sha256": "48e94d94f3ae5b8da7782fbc84aacc9288285007010608721a8e55c613eda11e"
+      "sha256": "48e94d94f3ae5b8da7782fbc84aacc9288285007010608721a8e55c613eda11e",
+      "walls": "vtt/Mansão_e_Castelo/Quarto_Principal_32x18.json",
+      "wallsSha256": "baf74d2d0f76a5aa4cdf2ea0a5eed331ab4c3f5c4df1ec0de95c7812126edd7d"
     },
     {
       "id": "maps/Mansão_e_Castelo/Sala_de_Banquete_32x18",
@@ -2383,7 +2679,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 467464,
-      "sha256": "165539ba65ae18fa83d456d5fe5728ecdbc7b286f166e4ded784c09a7076b7da"
+      "sha256": "165539ba65ae18fa83d456d5fe5728ecdbc7b286f166e4ded784c09a7076b7da",
+      "walls": "vtt/Mansão_e_Castelo/Sala_de_Banquete_32x18.json",
+      "wallsSha256": "e621980326cdba7e4436e51ffed34c576e32a86e621f1f420df9cde7ebca8106"
     },
     {
       "id": "maps/Mansão_e_Castelo/Salão_de_Baile_32x18",
@@ -2399,7 +2697,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 774088,
-      "sha256": "98124f0cbda4f2cdea07467447be227d47a5c64d440b093ce8ae4e1969a25767"
+      "sha256": "98124f0cbda4f2cdea07467447be227d47a5c64d440b093ce8ae4e1969a25767",
+      "walls": "vtt/Mansão_e_Castelo/Salão_de_Baile_32x18.json",
+      "wallsSha256": "64de81fe95a3a4d1e0321e5add2fa8a09e682f832e18b09b0b636635a4fd5125"
     },
     {
       "id": "maps/Masmorras_e_Cavernas/Labirinto_de_Pedra_32x18",
@@ -2415,7 +2715,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 800060,
-      "sha256": "5cb3f9c80e24642e6d5e827a660bdf065a959b81034307978e38eeae7f79a472"
+      "sha256": "5cb3f9c80e24642e6d5e827a660bdf065a959b81034307978e38eeae7f79a472",
+      "walls": "vtt/Masmorras_e_Cavernas/Labirinto_de_Pedra_32x18.json",
+      "wallsSha256": "111db0ceb143bd3b949a5b4df10d64718bfb222a95eed70d016e707f603e6638"
     },
     {
       "id": "maps/Masmorras_e_Cavernas/Ponte_sobre_Abismo_32x18",
@@ -2431,7 +2733,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 165190,
-      "sha256": "cda67a99d1600dcb9e4d74dc19f40310a59886aebbcbf526851e5c9763520b74"
+      "sha256": "cda67a99d1600dcb9e4d74dc19f40310a59886aebbcbf526851e5c9763520b74",
+      "walls": "vtt/Masmorras_e_Cavernas/Ponte_sobre_Abismo_32x18.json",
+      "wallsSha256": "60cd3f3c6ce713168c408a10a2cd55929e98591d4c18c3bec77666d4a282df00"
     },
     {
       "id": "maps/Masmorras_e_Cavernas/Poço_Ancestral_Túneis_32x18",
@@ -2447,7 +2751,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 617894,
-      "sha256": "1270aa2dff78c7a3e0e3b9a0cdd0ac5271b68860556fb561637bc88aa58d5ccb"
+      "sha256": "1270aa2dff78c7a3e0e3b9a0cdd0ac5271b68860556fb561637bc88aa58d5ccb",
+      "walls": "vtt/Masmorras_e_Cavernas/Poço_Ancestral_Túneis_32x18.json",
+      "wallsSha256": "9fba6b6e172682482e455d779d0a6b374b05165dfa98d2b872b124f6baae74d8"
     },
     {
       "id": "maps/Masmorras_e_Cavernas/Prisão_Subterrânea_32x18",
@@ -2463,7 +2769,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 566824,
-      "sha256": "f4a2feb59868dee68ea4e03ca0964078c89f78bf257af03074f95361b0561105"
+      "sha256": "f4a2feb59868dee68ea4e03ca0964078c89f78bf257af03074f95361b0561105",
+      "walls": "vtt/Masmorras_e_Cavernas/Prisão_Subterrânea_32x18.json",
+      "wallsSha256": "597350e50b1dcca6abc62029491ebee12beabba8c3cd99d4e21f09c984f61c04"
     },
     {
       "id": "maps/Masmorras_e_Cavernas/Ruína_Ritual_Vermelho_32x18",
@@ -2479,7 +2787,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 568002,
-      "sha256": "357175b177344dee1e3dad76d125a062f5e237ef1bb4b197a3cde88e01b8669f"
+      "sha256": "357175b177344dee1e3dad76d125a062f5e237ef1bb4b197a3cde88e01b8669f",
+      "walls": "vtt/Masmorras_e_Cavernas/Ruína_Ritual_Vermelho_32x18.json",
+      "wallsSha256": "e33908817a40d255df26f9184596d3450e90b1993d2a73e829b79401aa7833fa"
     },
     {
       "id": "maps/Masmorras_e_Cavernas/Templo_do_Dragão_32x18",
@@ -2495,7 +2805,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 725048,
-      "sha256": "77ab72da9ec04d5a401dbb9978fd5580a55f7d38495c7209321ea282bd0ff3cc"
+      "sha256": "77ab72da9ec04d5a401dbb9978fd5580a55f7d38495c7209321ea282bd0ff3cc",
+      "walls": "vtt/Masmorras_e_Cavernas/Templo_do_Dragão_32x18.json",
+      "wallsSha256": "8bb264c87a0092850958de8934d1c1e42a2416d17ea7d2d30d1fc87394e6b11b"
     },
     {
       "id": "maps/Navio_e_Costa/Contrabandistas_Basalto_Entardecer_32x18",
@@ -2511,7 +2823,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 614000,
-      "sha256": "7b382f141426b90a05f88c4703aa5887f7f533510bdde3ef9de2659eafc2841a"
+      "sha256": "7b382f141426b90a05f88c4703aa5887f7f533510bdde3ef9de2659eafc2841a",
+      "walls": "vtt/Navio_e_Costa/Contrabandistas_Basalto_Entardecer_32x18.json",
+      "wallsSha256": "ff314dad42ce010be609c6da4f3b6eaa77a7784aea6f27e32fbe50963b45ccfb"
     },
     {
       "id": "maps/Navio_e_Costa/Contrabandistas_Caverna_de_Gelo_32x18",
@@ -2527,7 +2841,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 449288,
-      "sha256": "ab00cbec95c214f2d5fda474ae5d9ae2a4e819ee34af048f0c397ed4a4bacac0"
+      "sha256": "ab00cbec95c214f2d5fda474ae5d9ae2a4e819ee34af048f0c397ed4a4bacac0",
+      "walls": "vtt/Navio_e_Costa/Contrabandistas_Caverna_de_Gelo_32x18.json",
+      "wallsSha256": "8600cba25bec10489defae4389abe889ed4eaa034ab0c50a83696039989954f0"
     },
     {
       "id": "maps/Navio_e_Costa/Contrabandistas_Cânion_Deserto_32x18",
@@ -2543,7 +2859,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 610606,
-      "sha256": "3e48c3a3f99fb127660329b8169cad22a557db7bafa6b917ab8a0120462045b8"
+      "sha256": "3e48c3a3f99fb127660329b8169cad22a557db7bafa6b917ab8a0120462045b8",
+      "walls": "vtt/Navio_e_Costa/Contrabandistas_Cânion_Deserto_32x18.json",
+      "wallsSha256": "d52fb27c58aab41d9e847cc4a4be10f4785fd3b985e17d199962f6ad63ec113f"
     },
     {
       "id": "maps/Navio_e_Costa/Contrabandistas_Enseada_Dia_32x18",
@@ -2559,7 +2877,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 724254,
-      "sha256": "274c68292144a2dbafd2ed1480f5241e0988c4c43d52dba32c21357ff0e6e74b"
+      "sha256": "274c68292144a2dbafd2ed1480f5241e0988c4c43d52dba32c21357ff0e6e74b",
+      "walls": "vtt/Navio_e_Costa/Contrabandistas_Enseada_Dia_32x18.json",
+      "wallsSha256": "790a7eeaea561c77066389305d847d64caeccdb7d5f68acd8984c6f8add6bccd"
     },
     {
       "id": "maps/Navio_e_Costa/Contrabandistas_Lagoa_Tropical_32x18",
@@ -2575,7 +2895,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 815450,
-      "sha256": "a90cde9d47e6a71fac13d1a4e0b67ccfd22de825604a4be700fd2d781d6d344b"
+      "sha256": "a90cde9d47e6a71fac13d1a4e0b67ccfd22de825604a4be700fd2d781d6d344b",
+      "walls": "vtt/Navio_e_Costa/Contrabandistas_Lagoa_Tropical_32x18.json",
+      "wallsSha256": "e5717ac9876548a4cc53c244d481377750ec72aceef986d72228532204d70cad"
     },
     {
       "id": "maps/Navio_e_Costa/Contrabandistas_Penhasco_Tempestade_32x18",
@@ -2591,7 +2913,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 576760,
-      "sha256": "3699674b2906c81189c858dd5f6b17c92e50179b67aa55e2a0b4c887d3e1d387"
+      "sha256": "3699674b2906c81189c858dd5f6b17c92e50179b67aa55e2a0b4c887d3e1d387",
+      "walls": "vtt/Navio_e_Costa/Contrabandistas_Penhasco_Tempestade_32x18.json",
+      "wallsSha256": "7be5655ab170046d8753b5c688fab972113711e72c07771cf0d11cafe8b1c1f7"
     },
     {
       "id": "maps/Navio_e_Costa/Contrabandistas_Porto_Subterrâneo_Noite_32x18",
@@ -2607,7 +2931,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 431472,
-      "sha256": "29eee758ca2e14fbf7a966680a363827db443be6892628d0ac2ec42e1d2bf35a"
+      "sha256": "29eee758ca2e14fbf7a966680a363827db443be6892628d0ac2ec42e1d2bf35a",
+      "walls": "vtt/Navio_e_Costa/Contrabandistas_Porto_Subterrâneo_Noite_32x18.json",
+      "wallsSha256": "022ca5ee9816cce3e755a5f3d7cc08773fea3c8d63c6fc9e5f8c1e54c8ce2f37"
     },
     {
       "id": "maps/Navio_e_Costa/Contrabandistas_Praia_Névoa_32x18",
@@ -2623,7 +2949,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 518190,
-      "sha256": "ee592a625141c819b71640e683cb72db08563340a633ea314a352943c015f4c4"
+      "sha256": "ee592a625141c819b71640e683cb72db08563340a633ea314a352943c015f4c4",
+      "walls": "vtt/Navio_e_Costa/Contrabandistas_Praia_Névoa_32x18.json",
+      "wallsSha256": "b5048035fa702cc6bf4c8227dceeb1e851f5e5ee95c0e232c99f387cc243ff91"
     },
     {
       "id": "maps/Navio_e_Costa/Contrabandistas_Pântano_32x18",
@@ -2639,7 +2967,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 543832,
-      "sha256": "1785a98470f79f7e0f0e216831f14e870c286350489bc6edf114827fc1f03745"
+      "sha256": "1785a98470f79f7e0f0e216831f14e870c286350489bc6edf114827fc1f03745",
+      "walls": "vtt/Navio_e_Costa/Contrabandistas_Pântano_32x18.json",
+      "wallsSha256": "c41129f8a49da8c19b612ad29f89b7bbcaaa9dcf6f991dedbd89c06ee352e882"
     },
     {
       "id": "maps/Navio_e_Costa/Contrabandistas_Rio_na_Selva_32x18",
@@ -2655,7 +2985,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 627000,
-      "sha256": "b45866ebaf3aa67961fde785c88ba4b68f0b4580431bcd348d78dbf06b313242"
+      "sha256": "b45866ebaf3aa67961fde785c88ba4b68f0b4580431bcd348d78dbf06b313242",
+      "walls": "vtt/Navio_e_Costa/Contrabandistas_Rio_na_Selva_32x18.json",
+      "wallsSha256": "1169c4139a67a708e8036ee4d2324c490b6a4f397b8fc7ae6f49b3f0e200b88d"
     },
     {
       "id": "maps/Neve/Círculo_de_Pedras_32x18",
@@ -2671,7 +3003,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 677294,
-      "sha256": "b1deb1f673a99e223927cf69a0335b1270ced480243b6c66b03628099980652d"
+      "sha256": "b1deb1f673a99e223927cf69a0335b1270ced480243b6c66b03628099980652d",
+      "walls": "vtt/Neve/Círculo_de_Pedras_32x18.json",
+      "wallsSha256": "8d27ab43595b644d973cb630390904e860c20dc6aa2a8acf55c9dbc7b8b9bab8"
     },
     {
       "id": "maps/Neve/Lago_Congelado_32x18",
@@ -2687,7 +3021,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 644182,
-      "sha256": "e90b498f8fa40688328a09efce551563066ff45de2b165e75d98ad5a6958d868"
+      "sha256": "e90b498f8fa40688328a09efce551563066ff45de2b165e75d98ad5a6958d868",
+      "walls": "vtt/Neve/Lago_Congelado_32x18.json",
+      "wallsSha256": "0b096c8600d9cf6444400c323c3ef88eba8157bbcb4d530824215a089f294922"
     },
     {
       "id": "maps/Neve/Ponte_Rio_Congelado_32x18",
@@ -2703,7 +3039,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 705428,
-      "sha256": "953da9e59f67db802eba515d16464c39ea38c06cf098d66b4977d0183891d8ba"
+      "sha256": "953da9e59f67db802eba515d16464c39ea38c06cf098d66b4977d0183891d8ba",
+      "walls": "vtt/Neve/Ponte_Rio_Congelado_32x18.json",
+      "wallsSha256": "bb753f887559360d373b828aaac3c77f0598701aa49abd060180da4262dab55e"
     },
     {
       "id": "maps/Pântano_e_Lago/Cabana_da_Bruxa_no_Pântano_32x18",
@@ -2719,7 +3057,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 580724,
-      "sha256": "d7f0ae03cd4120ca8999848eb045ba54be82e5b9aac667721ef1b5bb2b27b47d"
+      "sha256": "d7f0ae03cd4120ca8999848eb045ba54be82e5b9aac667721ef1b5bb2b27b47d",
+      "walls": "vtt/Pântano_e_Lago/Cabana_da_Bruxa_no_Pântano_32x18.json",
+      "wallsSha256": "76a960e54d4adf25214a16776a01d76b0345467da96d61e8236d935e1f8ce30b"
     },
     {
       "id": "maps/Pântano_e_Lago/Cabana_no_Pântano_32x18",
@@ -2735,7 +3075,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 663506,
-      "sha256": "7b39bc23d2003031a1f0abe299e197f257d8b74d6a7f667687627d45de42cb99"
+      "sha256": "7b39bc23d2003031a1f0abe299e197f257d8b74d6a7f667687627d45de42cb99",
+      "walls": "vtt/Pântano_e_Lago/Cabana_no_Pântano_32x18.json",
+      "wallsSha256": "53e81e125cad13196409dc48fc38f45066eff6cb9d6e3b69d4cb3fc7f89f61c0"
     },
     {
       "id": "maps/Pântano_e_Lago/Charneca_Ruína_Submersa_32x18",
@@ -2751,7 +3093,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 479424,
-      "sha256": "3aab1d5a9380429a81b698529ad82e62ec86130b06633fa3d0a012f65f2e7258"
+      "sha256": "3aab1d5a9380429a81b698529ad82e62ec86130b06633fa3d0a012f65f2e7258",
+      "walls": "vtt/Pântano_e_Lago/Charneca_Ruína_Submersa_32x18.json",
+      "wallsSha256": "06dd25db82130440052c1211e854cea9f4b32f5bf0e5f67c1366a92408d85a7e"
     },
     {
       "id": "maps/Pântano_e_Lago/Passarelas_Salgueiros_32x18",
@@ -2767,7 +3111,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 761358,
-      "sha256": "55b69f424828646ebb1444e88c06b1f313c785b27e507e321d68e9600b2762ba"
+      "sha256": "55b69f424828646ebb1444e88c06b1f313c785b27e507e321d68e9600b2762ba",
+      "walls": "vtt/Pântano_e_Lago/Passarelas_Salgueiros_32x18.json",
+      "wallsSha256": "6137dec8854b57079b6932dc82ab7c51d12be89674394f035deee0f9eb31d211"
     },
     {
       "id": "maps/Pântano_e_Lago/Pântano_Feérico_32x18",
@@ -2783,7 +3129,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 188474,
-      "sha256": "bc4b6fd2014f593043c85afbe35270c15e26215c1064c659de09a81b94c96c46"
+      "sha256": "bc4b6fd2014f593043c85afbe35270c15e26215c1064c659de09a81b94c96c46",
+      "walls": "vtt/Pântano_e_Lago/Pântano_Feérico_32x18.json",
+      "wallsSha256": "1b8576e4096b93297794f42e243ef234ab03cf68d74fa105a45c0a65458af984"
     },
     {
       "id": "maps/Pântano_e_Lago/Píer_Abandonado_32x18",
@@ -2799,7 +3147,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 473482,
-      "sha256": "605cba9a226516192dbf3864450e42da9a03e924b66b932b97c2a1ee19a198c4"
+      "sha256": "605cba9a226516192dbf3864450e42da9a03e924b66b932b97c2a1ee19a198c4",
+      "walls": "vtt/Pântano_e_Lago/Píer_Abandonado_32x18.json",
+      "wallsSha256": "a243ed0a227310f8c7714792572304b07026f9dfffd409e56f31d6ab2c7e8379"
     },
     {
       "id": "maps/Pós-Apocalíptico/Ponte_Destruída_Farol_32x18",
@@ -2815,7 +3165,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 624212,
-      "sha256": "d7de3210ef6ec97a4bb8a80d74149fef6bce709b0c5787cec2e8f55a9696a5a3"
+      "sha256": "d7de3210ef6ec97a4bb8a80d74149fef6bce709b0c5787cec2e8f55a9696a5a3",
+      "walls": "vtt/Pós-Apocalíptico/Ponte_Destruída_Farol_32x18.json",
+      "wallsSha256": "76c2386cdc0aaf6c0a0291d61e8b6db20f40b0d588aaecad3761d63df3e3a519"
     },
     {
       "id": "maps/Pós-Apocalíptico/Ponte_Destruída_Farol_Veículos_32x18",
@@ -2831,7 +3183,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 646152,
-      "sha256": "506d040dff9a40c02504325765a4a1a884a60b708bc1c91f4f9964511613254d"
+      "sha256": "506d040dff9a40c02504325765a4a1a884a60b708bc1c91f4f9964511613254d",
+      "walls": "vtt/Pós-Apocalíptico/Ponte_Destruída_Farol_Veículos_32x18.json",
+      "wallsSha256": "154400cfb2d7ad2631cfd735e366663db4ce654430d2a5b60f0bbfe52d693dc8"
     },
     {
       "id": "maps/Pós-Apocalíptico/Rua_Deserta_32x18",
@@ -2847,7 +3201,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 178010,
-      "sha256": "871c018a8bad278ef1e4679da30fc4611f0bf64bfb6250c77a2157a37d011823"
+      "sha256": "871c018a8bad278ef1e4679da30fc4611f0bf64bfb6250c77a2157a37d011823",
+      "walls": "vtt/Pós-Apocalíptico/Rua_Deserta_32x18.json",
+      "wallsSha256": "742179493abb54e15280677157c93e4e7eb12f997fd9c401e242e07357d8f378"
     },
     {
       "id": "maps/Ruínas/Claustro_32x18",
@@ -2863,7 +3219,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 715032,
-      "sha256": "5b364c1ff88a247cd0d7ba57ed58105dd4037d0ccd5cb78c1e18e998a1d315f8"
+      "sha256": "5b364c1ff88a247cd0d7ba57ed58105dd4037d0ccd5cb78c1e18e998a1d315f8",
+      "walls": "vtt/Ruínas/Claustro_32x18.json",
+      "wallsSha256": "165cc74deeec5e5a857509309b577341cd62b38e7e3e1455d1c801dfaa4376dd"
     },
     {
       "id": "maps/Ruínas/Estufa_32x18",
@@ -2879,7 +3237,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 793376,
-      "sha256": "0dd624182a2e3871614e5e7ac67b542909fad5d272e848c50d25bc82763df80e"
+      "sha256": "0dd624182a2e3871614e5e7ac67b542909fad5d272e848c50d25bc82763df80e",
+      "walls": "vtt/Ruínas/Estufa_32x18.json",
+      "wallsSha256": "49b9ad052cdc44d9cf96bd3c7cd2e5ea12a526eaaaa52fd12bd6a46bc45cd861"
     },
     {
       "id": "maps/Ruínas/Farol_32x18",
@@ -2895,7 +3255,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 689092,
-      "sha256": "14963dadc2d2f8c28a448cfd172e3ad2575eae0ef808ee8c979f406cbca288c4"
+      "sha256": "14963dadc2d2f8c28a448cfd172e3ad2575eae0ef808ee8c979f406cbca288c4",
+      "walls": "vtt/Ruínas/Farol_32x18.json",
+      "wallsSha256": "ba6c085c387f02858cb650b9ba456fa285bb8a26b89d601a4df6857b367ade2d"
     },
     {
       "id": "maps/Ruínas/Ferraria_32x18",
@@ -2911,7 +3273,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 718494,
-      "sha256": "063fb062621b91118a6199b479eb79867b6591fddedca9cb6d680d07b70c8b74"
+      "sha256": "063fb062621b91118a6199b479eb79867b6591fddedca9cb6d680d07b70c8b74",
+      "walls": "vtt/Ruínas/Ferraria_32x18.json",
+      "wallsSha256": "a7d5e7adeeef26c22918e10a47fc560c0d087046897afd2957ec673e31e903ae"
     },
     {
       "id": "maps/Ruínas/Laboratório_32x18",
@@ -2927,7 +3291,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 701766,
-      "sha256": "3ebf4b4f3ea096232858243d3296932844de9abe6d273d5166c3bea2c6d6ad12"
+      "sha256": "3ebf4b4f3ea096232858243d3296932844de9abe6d273d5166c3bea2c6d6ad12",
+      "walls": "vtt/Ruínas/Laboratório_32x18.json",
+      "wallsSha256": "62b9761bc72a1a3290b02cde91454bf57404f192ade3851757a98a7a5875e742"
     },
     {
       "id": "maps/Ruínas/Moinho_32x18",
@@ -2943,7 +3309,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 711190,
-      "sha256": "c610fa03137a6c345d5e793b2170e434ba327194559511c9a128850a32ff2c29"
+      "sha256": "c610fa03137a6c345d5e793b2170e434ba327194559511c9a128850a32ff2c29",
+      "walls": "vtt/Ruínas/Moinho_32x18.json",
+      "wallsSha256": "d1f6c55e04f823f33d2aacfc5619e77183e5bdd74842393fe622efbb23f444e4"
     },
     {
       "id": "maps/Ruínas/Portão_do_Castelo_32x18",
@@ -2959,7 +3327,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 724272,
-      "sha256": "84c85d12b304cff67fe8b17b9e8d5725cb837c2137c7b0bbe69a0807f24b8c0e"
+      "sha256": "84c85d12b304cff67fe8b17b9e8d5725cb837c2137c7b0bbe69a0807f24b8c0e",
+      "walls": "vtt/Ruínas/Portão_do_Castelo_32x18.json",
+      "wallsSha256": "612621d6828c60622f1e8e62c7663c4d91ecf12451b1903acc88c6e63c60267b"
     },
     {
       "id": "maps/Ruínas/Prisão_32x18",
@@ -2975,7 +3345,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 712918,
-      "sha256": "fd800e1040c9b3e11e110e85a3b887fbed7aad9c3e5415826b44620be87c0cdc"
+      "sha256": "fd800e1040c9b3e11e110e85a3b887fbed7aad9c3e5415826b44620be87c0cdc",
+      "walls": "vtt/Ruínas/Prisão_32x18.json",
+      "wallsSha256": "7079d1e9d40e6a0a7f7bb38e370758fb4a3ac771a5fac2a72465a707685a9654"
     },
     {
       "id": "maps/Ruínas/Pátio_com_Fonte_32x18",
@@ -2991,7 +3363,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 785996,
-      "sha256": "32e3d4a39754a82e4ee4d28fa3d7e5d92454ec54bf988e156c1a185db0e8632e"
+      "sha256": "32e3d4a39754a82e4ee4d28fa3d7e5d92454ec54bf988e156c1a185db0e8632e",
+      "walls": "vtt/Ruínas/Pátio_com_Fonte_32x18.json",
+      "wallsSha256": "7563797847d79d2229531e1d91572e182f74bac12144d5bd6b43f20da666bd7d"
     },
     {
       "id": "maps/Ruínas/Taverna_Abandonada_32x18",
@@ -3007,7 +3381,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 721796,
-      "sha256": "906e13eb890a8f7d07b082055a66858de2f84288eda5d0e9cfa98cfcc013f567"
+      "sha256": "906e13eb890a8f7d07b082055a66858de2f84288eda5d0e9cfa98cfcc013f567",
+      "walls": "vtt/Ruínas/Taverna_Abandonada_32x18.json",
+      "wallsSha256": "a0ca795050a9a4caa52252c4aa3b717510929590f37df5143a1dbcfb3b4d5058"
     },
     {
       "id": "maps/Ruínas/Torre_na_Ravina_32x18",
@@ -3023,7 +3399,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 661650,
-      "sha256": "2034a772763a590759019f19361a2f6cb4ff01ce782498576acd8818d61ae806"
+      "sha256": "2034a772763a590759019f19361a2f6cb4ff01ce782498576acd8818d61ae806",
+      "walls": "vtt/Ruínas/Torre_na_Ravina_32x18.json",
+      "wallsSha256": "13acf7a521963c98cab409b77ce537aeb0cd5060a88ae61edd43bbcef9b8e5b7"
     },
     {
       "id": "maps/Ruínas/Vila_com_Cadafalso_32x18",
@@ -3039,7 +3417,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 856324,
-      "sha256": "cc22885dfd21997fb8cde8a366b1e1badff73d3167642919a71e636f08c04e2e"
+      "sha256": "cc22885dfd21997fb8cde8a366b1e1badff73d3167642919a71e636f08c04e2e",
+      "walls": "vtt/Ruínas/Vila_com_Cadafalso_32x18.json",
+      "wallsSha256": "1228275ed3de056c08f451831e7754e75fd47dbe8a9269968fdaba9affd4afab"
     },
     {
       "id": "maps/Tavernas_e_Estalagens/Caravançarai_Deserto_32x18",
@@ -3055,7 +3435,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 627744,
-      "sha256": "553342bc02abcd311344cf112bd4f31fc09a51043c7602a7d6f9adce5cf0b52d"
+      "sha256": "553342bc02abcd311344cf112bd4f31fc09a51043c7602a7d6f9adce5cf0b52d",
+      "walls": "vtt/Tavernas_e_Estalagens/Caravançarai_Deserto_32x18.json",
+      "wallsSha256": "6481837ed3cda8bb52230ec991d782a8d06cd87173148a4e066e3f0f8e1095f1"
     },
     {
       "id": "maps/Tavernas_e_Estalagens/Estalagem_Beira_de_Estrada_32x18",
@@ -3071,7 +3453,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 470788,
-      "sha256": "afcb9e0dd1ec839011340d1ee29258a196c5d3e59b095634969c9590572eac4a"
+      "sha256": "afcb9e0dd1ec839011340d1ee29258a196c5d3e59b095634969c9590572eac4a",
+      "walls": "vtt/Tavernas_e_Estalagens/Estalagem_Beira_de_Estrada_32x18.json",
+      "wallsSha256": "d7b5471f538811a4897a14be903f9ab5eb85106348d1bc5f6db7f17a4923520d"
     },
     {
       "id": "maps/Tavernas_e_Estalagens/Estalagem_Fortificada_32x18",
@@ -3087,7 +3471,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 664866,
-      "sha256": "2b029f6091ac075062714a043b469ba6cd764df5b3c30565dc5e364f68aab961"
+      "sha256": "2b029f6091ac075062714a043b469ba6cd764df5b3c30565dc5e364f68aab961",
+      "walls": "vtt/Tavernas_e_Estalagens/Estalagem_Fortificada_32x18.json",
+      "wallsSha256": "55520be7fc44df0c652df6c8679ad4cc510a29176e239cb6fee1edd0ab77f123"
     },
     {
       "id": "maps/Tavernas_e_Estalagens/Estalagem_Neve_Salão_32x18",
@@ -3103,7 +3489,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 620606,
-      "sha256": "3049962fc93ac9d8bb935dd6e151ce8a1b46af95411d3fe53ffa3b6fda4075ae"
+      "sha256": "3049962fc93ac9d8bb935dd6e151ce8a1b46af95411d3fe53ffa3b6fda4075ae",
+      "walls": "vtt/Tavernas_e_Estalagens/Estalagem_Neve_Salão_32x18.json",
+      "wallsSha256": "5af484ffc8be8a4566db7424b24657cfa04e13ae8a748fb88076bb1fcef95505"
     },
     {
       "id": "maps/Tavernas_e_Estalagens/Estalagem_Rural_com_Estábulo_32x18",
@@ -3119,7 +3507,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 592338,
-      "sha256": "4ba57cdc75b6752a1443213c867e827dd3d6b5d77fe3b514bc4362898524fd2a"
+      "sha256": "4ba57cdc75b6752a1443213c867e827dd3d6b5d77fe3b514bc4362898524fd2a",
+      "walls": "vtt/Tavernas_e_Estalagens/Estalagem_Rural_com_Estábulo_32x18.json",
+      "wallsSha256": "476adbba25ee4d08e1e08529d0e3dd74a6e4e42c73fd5f521f6be91241d22e35"
     },
     {
       "id": "maps/Tavernas_e_Estalagens/Salão_Nórdico_32x18",
@@ -3135,7 +3525,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 665164,
-      "sha256": "08991b71d84e122dbd8aac0f20e39afb2def621d3518dff99062927240a94f26"
+      "sha256": "08991b71d84e122dbd8aac0f20e39afb2def621d3518dff99062927240a94f26",
+      "walls": "vtt/Tavernas_e_Estalagens/Salão_Nórdico_32x18.json",
+      "wallsSha256": "ffcaeeecfef5673fc48343d0ae585bf8d09bcb78850bcf7a314494aef3a123d0"
     },
     {
       "id": "maps/Tavernas_e_Estalagens/Taverna_Cervejaria_com_Pátio_32x18",
@@ -3151,7 +3543,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 664208,
-      "sha256": "693cb1bcaae2cd38894701c028cb0230babd6ee4de303a0a191653ef76be753d"
+      "sha256": "693cb1bcaae2cd38894701c028cb0230babd6ee4de303a0a191653ef76be753d",
+      "walls": "vtt/Tavernas_e_Estalagens/Taverna_Cervejaria_com_Pátio_32x18.json",
+      "wallsSha256": "8f7b0d61dea470d1ee32461e40ce16103862d1422ba097680f1f40b403bea8cb"
     },
     {
       "id": "maps/Tavernas_e_Estalagens/Taverna_Cidade_Dia_32x18",
@@ -3167,7 +3561,9 @@
       "width": 1344,
       "height": 756,
       "bytes": 214906,
-      "sha256": "5c44497911336682a5d8bdf912fcb57a881cb10cf6581e681322fa31d3bce435"
+      "sha256": "5c44497911336682a5d8bdf912fcb57a881cb10cf6581e681322fa31d3bce435",
+      "walls": "vtt/Tavernas_e_Estalagens/Taverna_Cidade_Dia_32x18.json",
+      "wallsSha256": "40eb807478241bc4284322299af3f3f23253cd5d4197efafa89f8818a7f7fdbf"
     },
     {
       "id": "maps/Tavernas_e_Estalagens/Taverna_Cidade_Noite_32x18",
@@ -3183,7 +3579,9 @@
       "width": 2688,
       "height": 1512,
       "bytes": 539334,
-      "sha256": "424503efb3aa014597269f02db489b3c050cbc2f4286f7b80517a985969c119d"
+      "sha256": "424503efb3aa014597269f02db489b3c050cbc2f4286f7b80517a985969c119d",
+      "walls": "vtt/Tavernas_e_Estalagens/Taverna_Cidade_Noite_32x18.json",
+      "wallsSha256": "ad74750ec1f0bb15e025009031aec4a1ea4a33b41c958403c11a6835186cbd43"
     },
     {
       "id": "maps/Tavernas_e_Estalagens/Taverna_Vinícola_com_Pátio_32x18",
@@ -3199,7 +3597,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 724340,
-      "sha256": "8fd203d1beb0a38fc29fe69c8956ece2d4d6c17424b84a30e156e5543a3b1994"
+      "sha256": "8fd203d1beb0a38fc29fe69c8956ece2d4d6c17424b84a30e156e5543a3b1994",
+      "walls": "vtt/Tavernas_e_Estalagens/Taverna_Vinícola_com_Pátio_32x18.json",
+      "wallsSha256": "cd9d2f3d5df5318bfa741aa1f5e1da92676ba9469871f8f68ab7900ea6c383de"
     },
     {
       "id": "maps/Tavernas_e_Estalagens/Taverna_da_Montanha_32x18",
@@ -3215,7 +3615,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 718638,
-      "sha256": "bacff5d77b6be0c63dc85e521edd29f9ce97db12516cf41cecefe3e368e1fd49"
+      "sha256": "bacff5d77b6be0c63dc85e521edd29f9ce97db12516cf41cecefe3e368e1fd49",
+      "walls": "vtt/Tavernas_e_Estalagens/Taverna_da_Montanha_32x18.json",
+      "wallsSha256": "25f7f3c0e53091e35d53cb50ec3dbad745b6c98524aa218c0ab66d661cfa8739"
     },
     {
       "id": "maps/Tavernas_e_Estalagens/Taverna_do_Cais_Pescadores_32x18",
@@ -3231,7 +3633,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 661024,
-      "sha256": "f7214a366daf012c2a4386b3e1434543a1d32fae509ab0be5d26fbe95d8140b6"
+      "sha256": "f7214a366daf012c2a4386b3e1434543a1d32fae509ab0be5d26fbe95d8140b6",
+      "walls": "vtt/Tavernas_e_Estalagens/Taverna_do_Cais_Pescadores_32x18.json",
+      "wallsSha256": "d73ead1281baebba3530d2ad1886b8743b84559781b243a612e3bec368f2455e"
     },
     {
       "id": "maps/Tavernas_e_Estalagens/Taverna_do_Cais_Tijolos_32x18",
@@ -3247,7 +3651,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 740512,
-      "sha256": "b94808de66e0d42cf8c5c655d00f9577156a0d9f4b8f0bc3ad05a98b016c1282"
+      "sha256": "b94808de66e0d42cf8c5c655d00f9577156a0d9f4b8f0bc3ad05a98b016c1282",
+      "walls": "vtt/Tavernas_e_Estalagens/Taverna_do_Cais_Tijolos_32x18.json",
+      "wallsSha256": "192724543a6218bcdf2f2fefd8055bdfd40f0bc185b98e7c478654b31c8f3f71"
     },
     {
       "id": "maps/Vila_e_Fazenda/Celeiro_Chuva_32x18",
@@ -3263,7 +3669,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 609416,
-      "sha256": "be4ab299cfeb9858e2fd35e0d344c9b45c41c8467a8eff227b6f8b0127cbd656"
+      "sha256": "be4ab299cfeb9858e2fd35e0d344c9b45c41c8467a8eff227b6f8b0127cbd656",
+      "walls": "vtt/Vila_e_Fazenda/Celeiro_Chuva_32x18.json",
+      "wallsSha256": "7ca4c33934576aac5938b2cd438431b2f2b55906989cd1b6bfe64da8b4f4c392"
     },
     {
       "id": "maps/Vila_e_Fazenda/Celeiro_Vermelho_Dia_32x18",
@@ -3279,7 +3687,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 634510,
-      "sha256": "639724428b6e0158383e7f2ab66faa6265b40d7ea0c1716f1be475740e08c2a6"
+      "sha256": "639724428b6e0158383e7f2ab66faa6265b40d7ea0c1716f1be475740e08c2a6",
+      "walls": "vtt/Vila_e_Fazenda/Celeiro_Vermelho_Dia_32x18.json",
+      "wallsSha256": "241a0d094e9a5f95d7778697372c63a4caa1d5e6cc430d842fd195635742b8d8"
     },
     {
       "id": "maps/Vila_e_Fazenda/Moinho_de_Vento_Anoitecer_32x18",
@@ -3295,7 +3705,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 657994,
-      "sha256": "ecc6c56bddf99fbe3c7eb32bd60a58ad78ca116e6c134e5e719e8943b2fe01f0"
+      "sha256": "ecc6c56bddf99fbe3c7eb32bd60a58ad78ca116e6c134e5e719e8943b2fe01f0",
+      "walls": "vtt/Vila_e_Fazenda/Moinho_de_Vento_Anoitecer_32x18.json",
+      "wallsSha256": "03f0fda8e57a793a20c876ef3e792a038ea03231e75f556d91674ff796cedfe6"
     },
     {
       "id": "maps/Vila_e_Fazenda/Moinho_de_Água_32x18",
@@ -3311,7 +3723,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 779834,
-      "sha256": "47f2d157e86e3bb281043676f930b30d048baf1e64fdf24795e4bc538530d356"
+      "sha256": "47f2d157e86e3bb281043676f930b30d048baf1e64fdf24795e4bc538530d356",
+      "walls": "vtt/Vila_e_Fazenda/Moinho_de_Água_32x18.json",
+      "wallsSha256": "f8fc7d0909b9c6f5e941f4a7f08953f603ff502ae6887be951331fc3e6b17d92"
     },
     {
       "id": "maps/Vila_e_Fazenda/Plantação_Horta_e_Espantalho_32x18",
@@ -3327,7 +3741,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 713860,
-      "sha256": "bc20c2777dcea7c67c59c2f7022e0c13e9a43697b2bcecd1c79e4bd8ecd979d4"
+      "sha256": "bc20c2777dcea7c67c59c2f7022e0c13e9a43697b2bcecd1c79e4bd8ecd979d4",
+      "walls": "vtt/Vila_e_Fazenda/Plantação_Horta_e_Espantalho_32x18.json",
+      "wallsSha256": "4e5f515c8f852374ed860968987c075bd9f1239f70f15474ebc75ff0510343e9"
     },
     {
       "id": "maps/Vila_e_Fazenda/Plantação_Milho_e_Abóboras_Outono_32x18",
@@ -3343,7 +3759,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 839598,
-      "sha256": "5a88fb3789408be5607da5e338d2ea65560c1c8f509e452e75a23e90c6cdb295"
+      "sha256": "5a88fb3789408be5607da5e338d2ea65560c1c8f509e452e75a23e90c6cdb295",
+      "walls": "vtt/Vila_e_Fazenda/Plantação_Milho_e_Abóboras_Outono_32x18.json",
+      "wallsSha256": "4748b059f334d60ba48d8a4887cdbb8f97d03a62baad70317d78c22d76792057"
     },
     {
       "id": "maps/Vila_e_Fazenda/Plantação_Vinhedo_e_Pomar_32x18",
@@ -3359,7 +3777,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 838852,
-      "sha256": "a9ef4d061e8319ea9c73c51bfb7c2d67e18972ab15ab0ac9386578b69cdb816a"
+      "sha256": "a9ef4d061e8319ea9c73c51bfb7c2d67e18972ab15ab0ac9386578b69cdb816a",
+      "walls": "vtt/Vila_e_Fazenda/Plantação_Vinhedo_e_Pomar_32x18.json",
+      "wallsSha256": "d5ad262b29472bfe0aeebad630f090cfd8475a31ce0f8bb1e941f4d37744e596"
     },
     {
       "id": "maps/Vila_e_Fazenda/Praça_da_Aldeia_Colheita_Outono_32x18",
@@ -3375,7 +3795,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 867636,
-      "sha256": "65e0f71dc0a619835acf7fc9f0809671e7fbdfd32f7bad12368988acd3adbf6e"
+      "sha256": "65e0f71dc0a619835acf7fc9f0809671e7fbdfd32f7bad12368988acd3adbf6e",
+      "walls": "vtt/Vila_e_Fazenda/Praça_da_Aldeia_Colheita_Outono_32x18.json",
+      "wallsSha256": "6d4df014432b1ecab024f5e2f77bd627f92db891c7a6b2faa78d0de8c77555ac"
     },
     {
       "id": "maps/Vila_e_Fazenda/Praça_da_Aldeia_Mercado_Dia_32x18",
@@ -3391,7 +3813,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 856042,
-      "sha256": "b27fc9b9efa6ba8509f634377c256fe27cdc26cb9bf4d37109bb459c15bc87fb"
+      "sha256": "b27fc9b9efa6ba8509f634377c256fe27cdc26cb9bf4d37109bb459c15bc87fb",
+      "walls": "vtt/Vila_e_Fazenda/Praça_da_Aldeia_Mercado_Dia_32x18.json",
+      "wallsSha256": "7fb06e2b5b8a99b63a2c29657530d2f53cb611e6dc7488a5b4f4519919edcdb1"
     },
     {
       "id": "maps/Vila_e_Fazenda/Praça_da_Aldeia_Noite_32x18",
@@ -3407,7 +3831,9 @@
       "width": 2720,
       "height": 1530,
       "bytes": 620922,
-      "sha256": "d9fc43446d8c1296ad9708e4aa729117306a44a33cd9d0872b6a10c388e1026d"
+      "sha256": "d9fc43446d8c1296ad9708e4aa729117306a44a33cd9d0872b6a10c388e1026d",
+      "walls": "vtt/Vila_e_Fazenda/Praça_da_Aldeia_Noite_32x18.json",
+      "wallsSha256": "1338d07ad04190bade68857e9ddf7fe1d43ee2a9b0bba4bbad6fe8a3ea660d06"
     },
     {
       "id": "tokens/cthulhu/Alta_Sociedade/Alta_Sociedade_F01",
