@@ -3584,6 +3584,150 @@
       "wallsSha256": "64de81fe95a3a4d1e0321e5add2fa8a09e682f832e18b09b0b636635a4fd5125"
     },
     {
+      "id": "maps/Masmorras_e_Cavernas/Arena_Coliseu_Dia_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Arena Coliseu Dia",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Arena_Coliseu_Dia_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Arena_Coliseu_Dia_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 879968,
+      "sha256": "5cd371d6d509b434b1f6fb00dc1e33cea8b113866d5b8040fbabdbb306e9fbfd",
+      "walls": "vtt/Masmorras_e_Cavernas/Arena_Coliseu_Dia_32x18.json",
+      "wallsSha256": "c7aeec290c203821db1c95b8545fc483c641a542cd396900ee0d33ad307ad78d"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Arena_Subterrânea_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Arena Subterrânea",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Arena_Subterrânea_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Arena_Subterrânea_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 601000,
+      "sha256": "32353354bc202430c550854ea131d6066258f66de4ef3d356c060c4605ececac",
+      "walls": "vtt/Masmorras_e_Cavernas/Arena_Subterrânea_32x18.json",
+      "wallsSha256": "a7f14a1c7f4ba894fd6e2c863e59d002add491bb3a6a8acfce669f9379cc097c"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Corredor_de_Armadilhas_Labirinto_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Corredor de Armadilhas Labirinto",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Corredor_de_Armadilhas_Labirinto_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Corredor_de_Armadilhas_Labirinto_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 785166,
+      "sha256": "63ee5847312db33b4047827fcb8573365a5a576c6f4f0f3fe84f8438515e8e43",
+      "walls": "vtt/Masmorras_e_Cavernas/Corredor_de_Armadilhas_Labirinto_32x18.json",
+      "wallsSha256": "57fb313254a4c411800e97a8c51f06da5b406176bf9eb53550046d31e7bb75a1"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Corredor_de_Armadilhas_Ruínas_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Corredor de Armadilhas Ruínas",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Corredor_de_Armadilhas_Ruínas_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Corredor_de_Armadilhas_Ruínas_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 759414,
+      "sha256": "38645ce6528bb36fbc6c757f600dcd7ee19883516cdfb5fd9092d3f8084faf1c",
+      "walls": "vtt/Masmorras_e_Cavernas/Corredor_de_Armadilhas_Ruínas_32x18.json",
+      "wallsSha256": "ba25b0148f189682793a7a7d9df2e5dc9a480cadccdaab0d8484f3249009d14d"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Covil_do_Dragão_Gelo_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Covil do Dragão Gelo",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Covil_do_Dragão_Gelo_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Covil_do_Dragão_Gelo_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 687106,
+      "sha256": "6c165941713545d9a3e4e0783dac1830f576b5f2ab1f0cde40be9ce0662c18c1",
+      "walls": "vtt/Masmorras_e_Cavernas/Covil_do_Dragão_Gelo_32x18.json",
+      "wallsSha256": "4c5dd49e9a380cfe1a312751fe2bb5ef4bd36a82f22f73433094df19db20fe5a"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Covil_do_Dragão_Vulcânico_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Covil do Dragão Vulcânico",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Covil_do_Dragão_Vulcânico_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Covil_do_Dragão_Vulcânico_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 604326,
+      "sha256": "9e5d7dafc6360e67db1958cfeac471b08fed75b8bce5954bc098b3ffd495ba69",
+      "walls": "vtt/Masmorras_e_Cavernas/Covil_do_Dragão_Vulcânico_32x18.json",
+      "wallsSha256": "298e962e5e1ea8483448cb9c29a1193301ccf6ef213e8a50fc09612c00f0a761"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Esgoto_Cruzamento_Tóxico_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Esgoto Cruzamento Tóxico",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Esgoto_Cruzamento_Tóxico_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Esgoto_Cruzamento_Tóxico_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 594680,
+      "sha256": "0e947da8b81eb0eb8f3a79a3cc914d91b3e27d3f16cbf4543e514e55fdfa3f8c",
+      "walls": "vtt/Masmorras_e_Cavernas/Esgoto_Cruzamento_Tóxico_32x18.json",
+      "wallsSha256": "4f8f53854f683c68b9722dc3d8ec7dd646d4f0f457b0a57f975282e5b5d2c396"
+    },
+    {
+      "id": "maps/Masmorras_e_Cavernas/Esgoto_Rotunda_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Esgoto Rotunda",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Esgoto_Rotunda_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Esgoto_Rotunda_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 597062,
+      "sha256": "db054dd9cf19ea21225fea1848999ded498dc1dd31303e49782ede17ee5c4f18",
+      "walls": "vtt/Masmorras_e_Cavernas/Esgoto_Rotunda_32x18.json",
+      "wallsSha256": "c6ac4fa701635655197dbc135e376b853e595a6a17bf0c93fa2ba219c99a53d6"
+    },
+    {
       "id": "maps/Masmorras_e_Cavernas/Labirinto_de_Pedra_32x18",
       "type": "map",
       "category": "Masmorras e Cavernas",
@@ -3854,6 +3998,24 @@
       "wallsSha256": "d5b73ababfd002d4887b029887dad3c757cb69ad0071577579e2755a66e69072"
     },
     {
+      "id": "maps/Masmorras_e_Cavernas/Templo_de_Sacrifício_32x18",
+      "type": "map",
+      "category": "Masmorras e Cavernas",
+      "name": "Templo de Sacrifício",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Masmorras_e_Cavernas/Templo_de_Sacrifício_32x18.webp",
+      "thumb": "thumbs/maps/Masmorras_e_Cavernas/Templo_de_Sacrifício_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 592334,
+      "sha256": "bead16edae7177a45457d96b842069b087f2db823a1978114001083430d21bcc",
+      "walls": "vtt/Masmorras_e_Cavernas/Templo_de_Sacrifício_32x18.json",
+      "wallsSha256": "3a447ef32a6f7acd8f7a469cd580ba133ff607d27b51bf667cad8e8eb967d8b8"
+    },
+    {
       "id": "maps/Masmorras_e_Cavernas/Templo_do_Dragão_32x18",
       "type": "map",
       "category": "Masmorras e Cavernas",
@@ -4032,6 +4194,42 @@
       "sha256": "fb0686179b3d3188836a5b855f44a75a50c21647fe125fd32289cd5b3827e665",
       "walls": "vtt/Masmorras_e_Cavernas/Templo_em_Ruínas_Vulcânico_32x18.json",
       "wallsSha256": "2cbe9726010714e2e6ed0090f4e167ce99d9f4bd60240f4b4b6ee7c8385e4e0e"
+    },
+    {
+      "id": "maps/Navio_e_Costa/Abordagem_Entardecer_32x18",
+      "type": "map",
+      "category": "Navio e Costa",
+      "name": "Abordagem Entardecer",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Navio_e_Costa/Abordagem_Entardecer_32x18.webp",
+      "thumb": "thumbs/maps/Navio_e_Costa/Abordagem_Entardecer_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 690034,
+      "sha256": "29542c72e60eee0e93e82ed725859c55b767bb0c8380d327448b37ea19d8141b",
+      "walls": "vtt/Navio_e_Costa/Abordagem_Entardecer_32x18.json",
+      "wallsSha256": "226848355177eadee40c100a44d005522d89d8f93aa3a81b964cb0fab62d1a0b"
+    },
+    {
+      "id": "maps/Navio_e_Costa/Abordagem_Névoa_32x18",
+      "type": "map",
+      "category": "Navio e Costa",
+      "name": "Abordagem Névoa",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Navio_e_Costa/Abordagem_Névoa_32x18.webp",
+      "thumb": "thumbs/maps/Navio_e_Costa/Abordagem_Névoa_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 698770,
+      "sha256": "a3738cd13e182aae007253f60c888de49cc2d31b58d648578f56939b51cfe315",
+      "walls": "vtt/Navio_e_Costa/Abordagem_Névoa_32x18.json",
+      "wallsSha256": "c7c264ae253c69a0c1197d970a5fd2d0be74751ba3822e33f2f031ba9ee899c6"
     },
     {
       "id": "maps/Navio_e_Costa/Contrabandistas_Basalto_Entardecer_32x18",
@@ -4214,6 +4412,222 @@
       "wallsSha256": "1169c4139a67a708e8036ee4d2324c490b6a4f397b8fc7ae6f49b3f0e200b88d"
     },
     {
+      "id": "maps/Navio_e_Costa/Fortaleza_Submersa_Fossa_32x18",
+      "type": "map",
+      "category": "Navio e Costa",
+      "name": "Fortaleza Submersa Fossa",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Navio_e_Costa/Fortaleza_Submersa_Fossa_32x18.webp",
+      "thumb": "thumbs/maps/Navio_e_Costa/Fortaleza_Submersa_Fossa_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 570484,
+      "sha256": "4cdfb23a33feb95fa8dde1e82f7f598fbc16b06ec6c8752d940fe125c44f2d5b",
+      "walls": "vtt/Navio_e_Costa/Fortaleza_Submersa_Fossa_32x18.json",
+      "wallsSha256": "3e541751691633e75d76b350a2448a95a300cc1ddfdd922f380bbd5fba943aed"
+    },
+    {
+      "id": "maps/Navio_e_Costa/Naufrágio_Enseada_Vulcânica_32x18",
+      "type": "map",
+      "category": "Navio e Costa",
+      "name": "Naufrágio Enseada Vulcânica",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Navio_e_Costa/Naufrágio_Enseada_Vulcânica_32x18.webp",
+      "thumb": "thumbs/maps/Navio_e_Costa/Naufrágio_Enseada_Vulcânica_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 671026,
+      "sha256": "efd03fddc0a6d4c3b8676d3e5b15b00d87c34d634adb01d4a1f8bf341f7b3f6b",
+      "walls": "vtt/Navio_e_Costa/Naufrágio_Enseada_Vulcânica_32x18.json",
+      "wallsSha256": "3327f0fce33062dfa8cabba8c0905e83305dea0edbef3e1cfc0f8bce711d242c"
+    },
+    {
+      "id": "maps/Navio_e_Costa/Naufrágio_Praia_32x18",
+      "type": "map",
+      "category": "Navio e Costa",
+      "name": "Naufrágio Praia",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Navio_e_Costa/Naufrágio_Praia_32x18.webp",
+      "thumb": "thumbs/maps/Navio_e_Costa/Naufrágio_Praia_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 896712,
+      "sha256": "47e70a15a9766d009d188c28dd43d80a9c40846f96d2843dc6e75d83a25554c8",
+      "walls": "vtt/Navio_e_Costa/Naufrágio_Praia_32x18.json",
+      "wallsSha256": "64e9b14d41b5d79e044bc14e4a33db79128f187c545cbe28b0fd1318bbf61a0a"
+    },
+    {
+      "id": "maps/Navio_e_Costa/Navio_Convés_Dia_32x18",
+      "type": "map",
+      "category": "Navio e Costa",
+      "name": "Navio Convés Dia",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Navio_e_Costa/Navio_Convés_Dia_32x18.webp",
+      "thumb": "thumbs/maps/Navio_e_Costa/Navio_Convés_Dia_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 557866,
+      "sha256": "780eb4312511b4b6fc1455e7238569b901b3114b2adddd96f4426b7029efd8fd",
+      "walls": "vtt/Navio_e_Costa/Navio_Convés_Dia_32x18.json",
+      "wallsSha256": "9709c2f96ffe97aded89bca89b7da3e855edec5e72cdb7e438648f6c99edb48d"
+    },
+    {
+      "id": "maps/Navio_e_Costa/Navio_Convés_Tempestade_32x18",
+      "type": "map",
+      "category": "Navio e Costa",
+      "name": "Navio Convés Tempestade",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Navio_e_Costa/Navio_Convés_Tempestade_32x18.webp",
+      "thumb": "thumbs/maps/Navio_e_Costa/Navio_Convés_Tempestade_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 513902,
+      "sha256": "7500ee0d563f6afbaa9cc141d61e184878c32913e759fd4691cdf463c377266b",
+      "walls": "vtt/Navio_e_Costa/Navio_Convés_Tempestade_32x18.json",
+      "wallsSha256": "d11e23e67c49f3df1c4977544e6bd0897ca3085103dfa979bb05a061f29f24d2"
+    },
+    {
+      "id": "maps/Navio_e_Costa/Navio_Porão_32x18",
+      "type": "map",
+      "category": "Navio e Costa",
+      "name": "Navio Porão",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Navio_e_Costa/Navio_Porão_32x18.webp",
+      "thumb": "thumbs/maps/Navio_e_Costa/Navio_Porão_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 388810,
+      "sha256": "08d41823bbc73ed79db208cec27591ed9c5bbe197b458daa7d65a88154db2ed9",
+      "walls": "vtt/Navio_e_Costa/Navio_Porão_32x18.json",
+      "wallsSha256": "ad2f527f9f959ddb5313ac6bcf8dedc7f0aa579f1b927619f6265149c90cd31d"
+    },
+    {
+      "id": "maps/Navio_e_Costa/Templo_Submerso_Recife_32x18",
+      "type": "map",
+      "category": "Navio e Costa",
+      "name": "Templo Submerso Recife",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Navio_e_Costa/Templo_Submerso_Recife_32x18.webp",
+      "thumb": "thumbs/maps/Navio_e_Costa/Templo_Submerso_Recife_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 941368,
+      "sha256": "38c2059fb534e507086ab23a2bfd0c01d1ba8377bb943327b4451129ff569cd5",
+      "walls": "vtt/Navio_e_Costa/Templo_Submerso_Recife_32x18.json",
+      "wallsSha256": "8706924aa9dad5b7d848ce0a2674c086dabaf65fd8141737254d7d356cc70d03"
+    },
+    {
+      "id": "maps/Neve/Aldeia_Serraria_32x18",
+      "type": "map",
+      "category": "Neve",
+      "name": "Aldeia Serraria",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Neve/Aldeia_Serraria_32x18.webp",
+      "thumb": "thumbs/maps/Neve/Aldeia_Serraria_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 911368,
+      "sha256": "558701b039e95b550cfd399626643a3af548619a493ec9caecaa444993b87c4e",
+      "walls": "vtt/Neve/Aldeia_Serraria_32x18.json",
+      "wallsSha256": "7f6428bb11182473e88c1d115f6425a25ba85839b4e9cdeea79b0064518ff401"
+    },
+    {
+      "id": "maps/Neve/Aldeia_com_Fonte_Noite_32x18",
+      "type": "map",
+      "category": "Neve",
+      "name": "Aldeia com Fonte Noite",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Neve/Aldeia_com_Fonte_Noite_32x18.webp",
+      "thumb": "thumbs/maps/Neve/Aldeia_com_Fonte_Noite_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 695166,
+      "sha256": "0ca302e9834f447a77a8aeadfdeedd13b55bfec49f5a530c019517f54cab94f2",
+      "walls": "vtt/Neve/Aldeia_com_Fonte_Noite_32x18.json",
+      "wallsSha256": "88e565b94207dce7ab59045506c2971ae45c3528bb23206376d1338c5747d872"
+    },
+    {
+      "id": "maps/Neve/Aldeia_em_Terraços_32x18",
+      "type": "map",
+      "category": "Neve",
+      "name": "Aldeia em Terraços",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Neve/Aldeia_em_Terraços_32x18.webp",
+      "thumb": "thumbs/maps/Neve/Aldeia_em_Terraços_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 648238,
+      "sha256": "55a076f3fc981bd52964d9a7d9d0d2b830b513b9dd930882d76e119b70e75877",
+      "walls": "vtt/Neve/Aldeia_em_Terraços_32x18.json",
+      "wallsSha256": "23dcb1890a104c782f3c500cc9d23564e2ad5398cc09b56ca50bd6203ac27bc5"
+    },
+    {
+      "id": "maps/Neve/Aldeia_à_Beira_do_Rio_32x18",
+      "type": "map",
+      "category": "Neve",
+      "name": "Aldeia à Beira do Rio",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Neve/Aldeia_à_Beira_do_Rio_32x18.webp",
+      "thumb": "thumbs/maps/Neve/Aldeia_à_Beira_do_Rio_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 710244,
+      "sha256": "219901b4ea1e192f9536f3811e1f10bcfc07b4e875b3a04c1ac9f9608c66d70e",
+      "walls": "vtt/Neve/Aldeia_à_Beira_do_Rio_32x18.json",
+      "wallsSha256": "2ac8503e3618f66f7a51ffa55cc4b628c7dd38483426ee8e61d8944c87205c9f"
+    },
+    {
+      "id": "maps/Neve/Arena_Congelada_32x18",
+      "type": "map",
+      "category": "Neve",
+      "name": "Arena Congelada",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Neve/Arena_Congelada_32x18.webp",
+      "thumb": "thumbs/maps/Neve/Arena_Congelada_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 767096,
+      "sha256": "9fe869e56f12d310a0e3eab537b1007fac6f5fc09cc14476bdc7fef1b2e650bd",
+      "walls": "vtt/Neve/Arena_Congelada_32x18.json",
+      "wallsSha256": "c9aba226569ee892a268058b36fa72dc2522be49665edd3ed146290419a0bc09"
+    },
+    {
       "id": "maps/Neve/Círculo_de_Pedras_32x18",
       "type": "map",
       "category": "Neve",
@@ -4230,6 +4644,42 @@
       "sha256": "b1deb1f673a99e223927cf69a0335b1270ced480243b6c66b03628099980652d",
       "walls": "vtt/Neve/Círculo_de_Pedras_32x18.json",
       "wallsSha256": "8d27ab43595b644d973cb630390904e860c20dc6aa2a8acf55c9dbc7b8b9bab8"
+    },
+    {
+      "id": "maps/Neve/Desfiladeiro_Ponte_de_Corda_32x18",
+      "type": "map",
+      "category": "Neve",
+      "name": "Desfiladeiro Ponte de Corda",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Neve/Desfiladeiro_Ponte_de_Corda_32x18.webp",
+      "thumb": "thumbs/maps/Neve/Desfiladeiro_Ponte_de_Corda_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 640962,
+      "sha256": "e1b8996563776a142e57c05f705e08c8fe4a4daeaf4d9c8a6f73dc9d5257a0c1",
+      "walls": "vtt/Neve/Desfiladeiro_Ponte_de_Corda_32x18.json",
+      "wallsSha256": "f694482b379d05111d845e273be48fb7a3fbc4848fac9d56fbc0e939c24136e3"
+    },
+    {
+      "id": "maps/Neve/Desfiladeiro_Ponte_de_Pedra_32x18",
+      "type": "map",
+      "category": "Neve",
+      "name": "Desfiladeiro Ponte de Pedra",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Neve/Desfiladeiro_Ponte_de_Pedra_32x18.webp",
+      "thumb": "thumbs/maps/Neve/Desfiladeiro_Ponte_de_Pedra_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 619338,
+      "sha256": "963aea7e624efee11b6ea5888b2b15953e50c1b34c5186f2d9888dd5ed24a7cf",
+      "walls": "vtt/Neve/Desfiladeiro_Ponte_de_Pedra_32x18.json",
+      "wallsSha256": "50639eca5623d309277125dbd95d6179bc3277b9778d5e2872b9e1de72677771"
     },
     {
       "id": "maps/Neve/Lago_Congelado_32x18",
@@ -4266,6 +4716,240 @@
       "sha256": "953da9e59f67db802eba515d16464c39ea38c06cf098d66b4977d0183891d8ba",
       "walls": "vtt/Neve/Ponte_Rio_Congelado_32x18.json",
       "wallsSha256": "bb753f887559360d373b828aaac3c77f0598701aa49abd060180da4262dab55e"
+    },
+    {
+      "id": "maps/Neve/Templo_Fonte_Congelada_32x18",
+      "type": "map",
+      "category": "Neve",
+      "name": "Templo Fonte Congelada",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Neve/Templo_Fonte_Congelada_32x18.webp",
+      "thumb": "thumbs/maps/Neve/Templo_Fonte_Congelada_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 721736,
+      "sha256": "f54416c7e4d375288af004ba1d18817498b9a7b88f56f831f3bd039fb0e35cdf",
+      "walls": "vtt/Neve/Templo_Fonte_Congelada_32x18.json",
+      "wallsSha256": "29c6bee57b2ce9fa672207445b07a02d47ab64c5f0bc02b5cc21ba986ca7ad62"
+    },
+    {
+      "id": "maps/Neve/Templo_em_Terraços_32x18",
+      "type": "map",
+      "category": "Neve",
+      "name": "Templo em Terraços",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Neve/Templo_em_Terraços_32x18.webp",
+      "thumb": "thumbs/maps/Neve/Templo_em_Terraços_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 795150,
+      "sha256": "c0366a85974895458eb5932a6717bacc257464712c6f12e6c0c8eb3f669b25c8",
+      "walls": "vtt/Neve/Templo_em_Terraços_32x18.json",
+      "wallsSha256": "f595166fa3a388045438793842516a8d81fc5e4905b476fc83ce00c3105444dc"
+    },
+    {
+      "id": "maps/Neve/Trilha_Sinuosa_nos_Penhascos_32x18",
+      "type": "map",
+      "category": "Neve",
+      "name": "Trilha Sinuosa nos Penhascos",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Neve/Trilha_Sinuosa_nos_Penhascos_32x18.webp",
+      "thumb": "thumbs/maps/Neve/Trilha_Sinuosa_nos_Penhascos_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 895822,
+      "sha256": "f0269b651c9473435be3096349468404790eba8fe1eb8871913d660abe412025",
+      "walls": "vtt/Neve/Trilha_Sinuosa_nos_Penhascos_32x18.json",
+      "wallsSha256": "4affdaaf9ef09f42aee465a2588d74e797359178b070c33754aedd0c6098cb23"
+    },
+    {
+      "id": "maps/Planos_e_Ilhas_Flutuantes/Bosque_Feérico_Cogumelos_32x18",
+      "type": "map",
+      "category": "Planos e Ilhas Flutuantes",
+      "name": "Bosque Feérico Cogumelos",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Planos_e_Ilhas_Flutuantes/Bosque_Feérico_Cogumelos_32x18.webp",
+      "thumb": "thumbs/maps/Planos_e_Ilhas_Flutuantes/Bosque_Feérico_Cogumelos_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 980470,
+      "sha256": "9a10ef0903afef0f852e69d8e219044d45e2a2cfe47c0a7e56f356bfbd3db881",
+      "walls": "vtt/Planos_e_Ilhas_Flutuantes/Bosque_Feérico_Cogumelos_32x18.json",
+      "wallsSha256": "c43774288eeeadc25bcae9b5b92e0fc8d85f4e644549ab4254195d05eaa11c23"
+    },
+    {
+      "id": "maps/Planos_e_Ilhas_Flutuantes/Castelo_Sombrio_em_Ruínas_32x18",
+      "type": "map",
+      "category": "Planos e Ilhas Flutuantes",
+      "name": "Castelo Sombrio em Ruínas",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Planos_e_Ilhas_Flutuantes/Castelo_Sombrio_em_Ruínas_32x18.webp",
+      "thumb": "thumbs/maps/Planos_e_Ilhas_Flutuantes/Castelo_Sombrio_em_Ruínas_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 813076,
+      "sha256": "1752d091a38e017d74beb311182c09741277147af778ced3cc50f99397cfea43",
+      "walls": "vtt/Planos_e_Ilhas_Flutuantes/Castelo_Sombrio_em_Ruínas_32x18.json",
+      "wallsSha256": "e3e45e8fde5071508529275f042f466bbbdc973c5f89464c665dca2e13b1c6d9"
+    },
+    {
+      "id": "maps/Planos_e_Ilhas_Flutuantes/Cemitério_Sombrio_Alagado_32x18",
+      "type": "map",
+      "category": "Planos e Ilhas Flutuantes",
+      "name": "Cemitério Sombrio Alagado",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Planos_e_Ilhas_Flutuantes/Cemitério_Sombrio_Alagado_32x18.webp",
+      "thumb": "thumbs/maps/Planos_e_Ilhas_Flutuantes/Cemitério_Sombrio_Alagado_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 716462,
+      "sha256": "549918ecc2e07cf167d1f715fc7ec6b47d072bc2de05f66c09793205f8fa7b62",
+      "walls": "vtt/Planos_e_Ilhas_Flutuantes/Cemitério_Sombrio_Alagado_32x18.json",
+      "wallsSha256": "97b178121aef1f8204019ee27693828b35036a6b8a66d3bcb62d191aad48f47b"
+    },
+    {
+      "id": "maps/Planos_e_Ilhas_Flutuantes/Engrenagens_Astrais_32x18",
+      "type": "map",
+      "category": "Planos e Ilhas Flutuantes",
+      "name": "Engrenagens Astrais",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Planos_e_Ilhas_Flutuantes/Engrenagens_Astrais_32x18.webp",
+      "thumb": "thumbs/maps/Planos_e_Ilhas_Flutuantes/Engrenagens_Astrais_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 644060,
+      "sha256": "0601f298900c31387a6e3d750af807ebee2feddd87741fdfab6c0dfbe9c047a1",
+      "walls": "vtt/Planos_e_Ilhas_Flutuantes/Engrenagens_Astrais_32x18.json",
+      "wallsSha256": "e13e1ed6773fd66f336adf6baf47b8448cb01e595b7d15f24234f64a765f79a5"
+    },
+    {
+      "id": "maps/Planos_e_Ilhas_Flutuantes/Ilhas_Acorrentadas_Neve_32x18",
+      "type": "map",
+      "category": "Planos e Ilhas Flutuantes",
+      "name": "Ilhas Acorrentadas Neve",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Planos_e_Ilhas_Flutuantes/Ilhas_Acorrentadas_Neve_32x18.webp",
+      "thumb": "thumbs/maps/Planos_e_Ilhas_Flutuantes/Ilhas_Acorrentadas_Neve_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 708722,
+      "sha256": "3093578ba0251a0bc02a42f2aabd08859e444fc202676cdc03cc0d407844e302",
+      "walls": "vtt/Planos_e_Ilhas_Flutuantes/Ilhas_Acorrentadas_Neve_32x18.json",
+      "wallsSha256": "680765701d88ffced49c4e207ec8a87c1fda156bf3f76f32840dcaed1d8f0c8e"
+    },
+    {
+      "id": "maps/Planos_e_Ilhas_Flutuantes/Ilhas_Flutuantes_Dia_32x18",
+      "type": "map",
+      "category": "Planos e Ilhas Flutuantes",
+      "name": "Ilhas Flutuantes Dia",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Planos_e_Ilhas_Flutuantes/Ilhas_Flutuantes_Dia_32x18.webp",
+      "thumb": "thumbs/maps/Planos_e_Ilhas_Flutuantes/Ilhas_Flutuantes_Dia_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 672818,
+      "sha256": "8e9e5ca6bf3b671f3ac9cc07ec696480f621497495608f1f983fd215656b38c8",
+      "walls": "vtt/Planos_e_Ilhas_Flutuantes/Ilhas_Flutuantes_Dia_32x18.json",
+      "wallsSha256": "e0ef759ec05b34be3f9c08089d06e9960ce2c273f79cf7b6b650718c3735f81f"
+    },
+    {
+      "id": "maps/Planos_e_Ilhas_Flutuantes/Ilhas_Flutuantes_Outono_32x18",
+      "type": "map",
+      "category": "Planos e Ilhas Flutuantes",
+      "name": "Ilhas Flutuantes Outono",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Planos_e_Ilhas_Flutuantes/Ilhas_Flutuantes_Outono_32x18.webp",
+      "thumb": "thumbs/maps/Planos_e_Ilhas_Flutuantes/Ilhas_Flutuantes_Outono_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 783590,
+      "sha256": "a1e48a864d642f6922c4030fc54a6d7edd7a5963a854fb62ed6df1c512f7ec20",
+      "walls": "vtt/Planos_e_Ilhas_Flutuantes/Ilhas_Flutuantes_Outono_32x18.json",
+      "wallsSha256": "d74525064e13fa2060980879c56498e575760a0156def2ad035e6cfa12029a44"
+    },
+    {
+      "id": "maps/Planos_e_Ilhas_Flutuantes/Ilhas_Vulcânicas_do_Vazio_32x18",
+      "type": "map",
+      "category": "Planos e Ilhas Flutuantes",
+      "name": "Ilhas Vulcânicas do Vazio",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Planos_e_Ilhas_Flutuantes/Ilhas_Vulcânicas_do_Vazio_32x18.webp",
+      "thumb": "thumbs/maps/Planos_e_Ilhas_Flutuantes/Ilhas_Vulcânicas_do_Vazio_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 513206,
+      "sha256": "57e21fb8f2368bd390c934117ad510f4004c1f94d5431863da9a34738eb5d0c3",
+      "walls": "vtt/Planos_e_Ilhas_Flutuantes/Ilhas_Vulcânicas_do_Vazio_32x18.json",
+      "wallsSha256": "e524e0826d9b866696071205b8e50ca62b06e967a2b2ac58fbb3d3d5de8f3b94"
+    },
+    {
+      "id": "maps/Planos_e_Ilhas_Flutuantes/Jardim_Feérico_Cerejeiras_32x18",
+      "type": "map",
+      "category": "Planos e Ilhas Flutuantes",
+      "name": "Jardim Feérico Cerejeiras",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Planos_e_Ilhas_Flutuantes/Jardim_Feérico_Cerejeiras_32x18.webp",
+      "thumb": "thumbs/maps/Planos_e_Ilhas_Flutuantes/Jardim_Feérico_Cerejeiras_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 1068912,
+      "sha256": "1493ee4b0be2f949e5dcb185aef9c753469580f2f01a6f097b42cf13b294ae9a",
+      "walls": "vtt/Planos_e_Ilhas_Flutuantes/Jardim_Feérico_Cerejeiras_32x18.json",
+      "wallsSha256": "8771c92bccd380dba08ce537fbf72010d92b1b7fe220c125635f9cd1b28bc27b"
+    },
+    {
+      "id": "maps/Planos_e_Ilhas_Flutuantes/Santuário_Astral_Partido_32x18",
+      "type": "map",
+      "category": "Planos e Ilhas Flutuantes",
+      "name": "Santuário Astral Partido",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Planos_e_Ilhas_Flutuantes/Santuário_Astral_Partido_32x18.webp",
+      "thumb": "thumbs/maps/Planos_e_Ilhas_Flutuantes/Santuário_Astral_Partido_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 678574,
+      "sha256": "793f4cdbedc0b8428652ea60d5c2c14fef39d87d55c40d8e27b807bff3c73117",
+      "walls": "vtt/Planos_e_Ilhas_Flutuantes/Santuário_Astral_Partido_32x18.json",
+      "wallsSha256": "bfd2eddf3b9301593e73430d0608de5c33f3d0f49326bdc4b0a5812117f36950"
     },
     {
       "id": "maps/Pântano_e_Lago/Cabana_da_Bruxa_no_Pântano_32x18",
@@ -4376,6 +5060,114 @@
       "wallsSha256": "a243ed0a227310f8c7714792572304b07026f9dfffd409e56f31d6ab2c7e8379"
     },
     {
+      "id": "maps/Pós-Apocalíptico/Bunker_Subterrâneo_32x18",
+      "type": "map",
+      "category": "Pós-Apocalíptico",
+      "name": "Bunker Subterrâneo",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Pós-Apocalíptico/Bunker_Subterrâneo_32x18.webp",
+      "thumb": "thumbs/maps/Pós-Apocalíptico/Bunker_Subterrâneo_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 576298,
+      "sha256": "1e5316be1b96f1f467875a62c1890b7ae6b335c9a160acf66d73885a4e5984c3",
+      "walls": "vtt/Pós-Apocalíptico/Bunker_Subterrâneo_32x18.json",
+      "wallsSha256": "828eb63a8bb198088c93761f019536962d547875b43aa8cf27070a5e63357afa"
+    },
+    {
+      "id": "maps/Pós-Apocalíptico/Bunker_no_Gelo_32x18",
+      "type": "map",
+      "category": "Pós-Apocalíptico",
+      "name": "Bunker no Gelo",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Pós-Apocalíptico/Bunker_no_Gelo_32x18.webp",
+      "thumb": "thumbs/maps/Pós-Apocalíptico/Bunker_no_Gelo_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 698608,
+      "sha256": "7f9b1dc353191afee376539cba43a65f7a21b22c4bafe3e4066d976bb9d37885",
+      "walls": "vtt/Pós-Apocalíptico/Bunker_no_Gelo_32x18.json",
+      "wallsSha256": "a53a8dc2b5ef142349fbc65a982bdf0980a54732a0c52d7a27b2fbd59e291d87"
+    },
+    {
+      "id": "maps/Pós-Apocalíptico/Hospital_com_Pátio_32x18",
+      "type": "map",
+      "category": "Pós-Apocalíptico",
+      "name": "Hospital com Pátio",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Pós-Apocalíptico/Hospital_com_Pátio_32x18.webp",
+      "thumb": "thumbs/maps/Pós-Apocalíptico/Hospital_com_Pátio_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 896202,
+      "sha256": "0e92ff430611bdba414ef7d782b293ab187aa54335b007588f796802d6c20083",
+      "walls": "vtt/Pós-Apocalíptico/Hospital_com_Pátio_32x18.json",
+      "wallsSha256": "707a523578f757ede2d01e1191be2e98e65c88c63c09a4eee39dcf64b5a78f4c"
+    },
+    {
+      "id": "maps/Pós-Apocalíptico/Hospital_no_Pântano_32x18",
+      "type": "map",
+      "category": "Pós-Apocalíptico",
+      "name": "Hospital no Pântano",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Pós-Apocalíptico/Hospital_no_Pântano_32x18.webp",
+      "thumb": "thumbs/maps/Pós-Apocalíptico/Hospital_no_Pântano_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 771778,
+      "sha256": "30597cdac94893eb3b8332948aae6553d4b0d7971d96f7711d1f5690eeee6177",
+      "walls": "vtt/Pós-Apocalíptico/Hospital_no_Pântano_32x18.json",
+      "wallsSha256": "1bc1b54a2fc2b040b98ed8e8a2812c91458a9d96fa8aaebe6febf4c53f44f92c"
+    },
+    {
+      "id": "maps/Pós-Apocalíptico/Metrô_Refúgio_Cruzamento_de_Trilhos_32x18",
+      "type": "map",
+      "category": "Pós-Apocalíptico",
+      "name": "Metrô Refúgio Cruzamento de Trilhos",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Pós-Apocalíptico/Metrô_Refúgio_Cruzamento_de_Trilhos_32x18.webp",
+      "thumb": "thumbs/maps/Pós-Apocalíptico/Metrô_Refúgio_Cruzamento_de_Trilhos_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 718724,
+      "sha256": "80a3ffb2bc0701c541a2ca2dda498119ac39252c4b31cad0915f766245a0b1de",
+      "walls": "vtt/Pós-Apocalíptico/Metrô_Refúgio_Cruzamento_de_Trilhos_32x18.json",
+      "wallsSha256": "3c8e250914b0f4fac06667978f516e1c08830d41131b215ba9461204dcd56aa5"
+    },
+    {
+      "id": "maps/Pós-Apocalíptico/Metrô_Refúgio_Plataformas_32x18",
+      "type": "map",
+      "category": "Pós-Apocalíptico",
+      "name": "Metrô Refúgio Plataformas",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Pós-Apocalíptico/Metrô_Refúgio_Plataformas_32x18.webp",
+      "thumb": "thumbs/maps/Pós-Apocalíptico/Metrô_Refúgio_Plataformas_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 657788,
+      "sha256": "edbfc638aa39801534e020ce50bbb8bc39a63c39a38f5d8f17fc1134a23b0945",
+      "walls": "vtt/Pós-Apocalíptico/Metrô_Refúgio_Plataformas_32x18.json",
+      "wallsSha256": "bcef88b410a85ef0a79f7147ff16295f6f7a8d5041bdc56dd7b32447583e76ef"
+    },
+    {
       "id": "maps/Pós-Apocalíptico/Ponte_Destruída_Farol_32x18",
       "type": "map",
       "category": "Pós-Apocalíptico",
@@ -4412,6 +5204,42 @@
       "wallsSha256": "154400cfb2d7ad2631cfd735e366663db4ce654430d2a5b60f0bbfe52d693dc8"
     },
     {
+      "id": "maps/Pós-Apocalíptico/Posto_Fortificado_Deserto_32x18",
+      "type": "map",
+      "category": "Pós-Apocalíptico",
+      "name": "Posto Fortificado Deserto",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Pós-Apocalíptico/Posto_Fortificado_Deserto_32x18.webp",
+      "thumb": "thumbs/maps/Pós-Apocalíptico/Posto_Fortificado_Deserto_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 775178,
+      "sha256": "e24eace30b2267caf331e8593472a2a55878219ba52acd6a046a761055bf02d9",
+      "walls": "vtt/Pós-Apocalíptico/Posto_Fortificado_Deserto_32x18.json",
+      "wallsSha256": "2b67a2012eabb28f3d78fac95de9ca661b5c39004d721d05a08c6202525932d1"
+    },
+    {
+      "id": "maps/Pós-Apocalíptico/Posto_Fortificado_Floresta_32x18",
+      "type": "map",
+      "category": "Pós-Apocalíptico",
+      "name": "Posto Fortificado Floresta",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Pós-Apocalíptico/Posto_Fortificado_Floresta_32x18.webp",
+      "thumb": "thumbs/maps/Pós-Apocalíptico/Posto_Fortificado_Floresta_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 769090,
+      "sha256": "f4306a1e4dc511c64e5bb145583311d490bb6c1fd02fc9bf0b99c7a644af97f1",
+      "walls": "vtt/Pós-Apocalíptico/Posto_Fortificado_Floresta_32x18.json",
+      "wallsSha256": "d4dac5f1c574c9f84e42ef45171c007851bb2de204fdf07ee3902afa93c0a6b4"
+    },
+    {
       "id": "maps/Pós-Apocalíptico/Rua_Deserta_32x18",
       "type": "map",
       "category": "Pós-Apocalíptico",
@@ -4428,6 +5256,42 @@
       "sha256": "871c018a8bad278ef1e4679da30fc4611f0bf64bfb6250c77a2157a37d011823",
       "walls": "vtt/Pós-Apocalíptico/Rua_Deserta_32x18.json",
       "wallsSha256": "742179493abb54e15280677157c93e4e7eb12f997fd9c401e242e07357d8f378"
+    },
+    {
+      "id": "maps/Pós-Apocalíptico/Supermercado_Desabado_32x18",
+      "type": "map",
+      "category": "Pós-Apocalíptico",
+      "name": "Supermercado Desabado",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Pós-Apocalíptico/Supermercado_Desabado_32x18.webp",
+      "thumb": "thumbs/maps/Pós-Apocalíptico/Supermercado_Desabado_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 747366,
+      "sha256": "6709b476bc6169338271ee652b935c19c52fa89e43adf2751e706eeb3ce893a6",
+      "walls": "vtt/Pós-Apocalíptico/Supermercado_Desabado_32x18.json",
+      "wallsSha256": "501879c7d468842a73c19f762943e1dc0ea5fda7ee4044826888591891d7b2f8"
+    },
+    {
+      "id": "maps/Pós-Apocalíptico/Supermercado_Outono_32x18",
+      "type": "map",
+      "category": "Pós-Apocalíptico",
+      "name": "Supermercado Outono",
+      "cells": {
+        "width": 32,
+        "height": 18
+      },
+      "file": "assets/maps/Pós-Apocalíptico/Supermercado_Outono_32x18.webp",
+      "thumb": "thumbs/maps/Pós-Apocalíptico/Supermercado_Outono_32x18.webp",
+      "width": 2720,
+      "height": 1530,
+      "bytes": 832158,
+      "sha256": "08ee01f2003cc48fb50dbee9171e3d02c9324b36c67f2e107d0c4a125bf03093",
+      "walls": "vtt/Pós-Apocalíptico/Supermercado_Outono_32x18.json",
+      "wallsSha256": "4f9d668031f0ec3eb660a7b4e22a84da1e92a093a48dddc971fef88e3d82f01f"
     },
     {
       "id": "maps/Ruínas/Claustro_32x18",
@@ -5160,8 +6024,8 @@
       "thumb": "thumbs/tokens/cthulhu/Antiquários/Antiquário_M04.webp",
       "width": 2048,
       "height": 2048,
-      "bytes": 270768,
-      "sha256": "8131b99aeba1f5548e34514f46dbb6e117af9fe2f938cd9d74b74c5ffd9119bb"
+      "bytes": 392540,
+      "sha256": "e81e45865445ecadabdc8798e24512a10977c45ce3e371bf3767945becda422c"
     },
     {
       "id": "tokens/cthulhu/Artistas_de_Palco/Artista_de_Palco_F01",
@@ -5184,10 +6048,10 @@
       "name": "Artista de Palco F02",
       "file": "assets/tokens/cthulhu/Artistas_de_Palco/Artista_de_Palco_F02.webp",
       "thumb": "thumbs/tokens/cthulhu/Artistas_de_Palco/Artista_de_Palco_F02.webp",
-      "width": 1024,
-      "height": 1024,
-      "bytes": 49680,
-      "sha256": "5ca8b76db88aea12eb567256a32b74f9cc1bf292972e3478ae7bf47526f3b04c"
+      "width": 2048,
+      "height": 2048,
+      "bytes": 324516,
+      "sha256": "b099d74821a69e25ea9623dca381c0785a3d40730cdde900a118c6368ecbc204"
     },
     {
       "id": "tokens/cthulhu/Artistas_de_Palco/Artista_de_Palco_F03",
@@ -5320,6 +6184,19 @@
       "sha256": "3211f5dc23eca28d827f98fe0f959fe18985e1605baf8f5dec8a53572b317bea"
     },
     {
+      "id": "tokens/cthulhu/Boxeadores/Boxeador_M01",
+      "type": "token",
+      "system": "Cthulhu",
+      "category": "Boxeadores",
+      "name": "Boxeador M01",
+      "file": "assets/tokens/cthulhu/Boxeadores/Boxeador_M01.webp",
+      "thumb": "thumbs/tokens/cthulhu/Boxeadores/Boxeador_M01.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 305418,
+      "sha256": "337c621166a1a8d460e53c7e3c2b3d2c38f1e402c57b9a9101abc03de9658e05"
+    },
+    {
       "id": "tokens/cthulhu/Cientistas/Cientista_F01",
       "type": "token",
       "system": "Cthulhu",
@@ -5372,6 +6249,32 @@
       "sha256": "49beecace43e86a47929ba3c02aa7214a927b4e7f4fa8e0900584ed078779c59"
     },
     {
+      "id": "tokens/cthulhu/Coveiros/Coveiro_M01",
+      "type": "token",
+      "system": "Cthulhu",
+      "category": "Coveiros",
+      "name": "Coveiro M01",
+      "file": "assets/tokens/cthulhu/Coveiros/Coveiro_M01.webp",
+      "thumb": "thumbs/tokens/cthulhu/Coveiros/Coveiro_M01.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 317858,
+      "sha256": "1c9987d7d79b7338a31888d1525b66d622be7bedd02451efcf9fdcdc8da33e40"
+    },
+    {
+      "id": "tokens/cthulhu/Cozinheiras/Cozinheira_F01",
+      "type": "token",
+      "system": "Cthulhu",
+      "category": "Cozinheiras",
+      "name": "Cozinheira F01",
+      "file": "assets/tokens/cthulhu/Cozinheiras/Cozinheira_F01.webp",
+      "thumb": "thumbs/tokens/cthulhu/Cozinheiras/Cozinheira_F01.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 286794,
+      "sha256": "f3046099d29eb5638a722e7659d0ac55b1434cbbe2cb361d4bdc73832c8c96ed"
+    },
+    {
       "id": "tokens/cthulhu/Criminosos/Criminoso_M01",
       "type": "token",
       "system": "Cthulhu",
@@ -5394,8 +6297,21 @@
       "thumb": "thumbs/tokens/cthulhu/Criminosos/Criminoso_M02.webp",
       "width": 2048,
       "height": 2048,
-      "bytes": 206804,
-      "sha256": "e63ec8919cfdc7c5f4a6dba4d7450696fa039c347ad80ae1ce68fbeb246620dd"
+      "bytes": 329374,
+      "sha256": "d4490f1d319f3bbc58efe5e2af43168994769d69d1cda4fd60ea615795733ac4"
+    },
+    {
+      "id": "tokens/cthulhu/Cultistas/Cultista_M01",
+      "type": "token",
+      "system": "Cthulhu",
+      "category": "Cultistas",
+      "name": "Cultista M01",
+      "file": "assets/tokens/cthulhu/Cultistas/Cultista_M01.webp",
+      "thumb": "thumbs/tokens/cthulhu/Cultistas/Cultista_M01.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 313040,
+      "sha256": "2dd1757f7dff5de1ccf77c52a65778bf9400229de98776f7da408264b032876c"
     },
     {
       "id": "tokens/cthulhu/Detetives/Detetive_F01",
@@ -5554,6 +6470,45 @@
       "sha256": "fdfe1628304022d6271fc89242560b101e184fb38543123c3dde643dd0e15b46"
     },
     {
+      "id": "tokens/cthulhu/Faroleiros/Faroleiro_M01",
+      "type": "token",
+      "system": "Cthulhu",
+      "category": "Faroleiros",
+      "name": "Faroleiro M01",
+      "file": "assets/tokens/cthulhu/Faroleiros/Faroleiro_M01.webp",
+      "thumb": "thumbs/tokens/cthulhu/Faroleiros/Faroleiro_M01.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 408084,
+      "sha256": "9460a5cad276a47784ee099f929190fd2537b8a7aab97d832f1150090e04be65"
+    },
+    {
+      "id": "tokens/cthulhu/Fazendeiras/Fazendeira_F01",
+      "type": "token",
+      "system": "Cthulhu",
+      "category": "Fazendeiras",
+      "name": "Fazendeira F01",
+      "file": "assets/tokens/cthulhu/Fazendeiras/Fazendeira_F01.webp",
+      "thumb": "thumbs/tokens/cthulhu/Fazendeiras/Fazendeira_F01.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 407094,
+      "sha256": "d77bcc476f8c999703dc203906ed8af1abfdf022ef5f22a241ed2eaf4e590f3e"
+    },
+    {
+      "id": "tokens/cthulhu/Freiras/Freira_F01",
+      "type": "token",
+      "system": "Cthulhu",
+      "category": "Freiras",
+      "name": "Freira F01",
+      "file": "assets/tokens/cthulhu/Freiras/Freira_F01.webp",
+      "thumb": "thumbs/tokens/cthulhu/Freiras/Freira_F01.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 369168,
+      "sha256": "1ba9ddea13cc6a2f741fc5cfbb9589cdceb7f58da1fe8a9be4c9e45c676ac9dc"
+    },
+    {
       "id": "tokens/cthulhu/Inspetores/Inspetor_M01",
       "type": "token",
       "system": "Cthulhu",
@@ -5706,8 +6661,8 @@
       "thumb": "thumbs/tokens/cthulhu/Jornalistas/Jornalista_M04.webp",
       "width": 2048,
       "height": 2048,
-      "bytes": 232470,
-      "sha256": "7b53888bd3b335619bf226145dc27907ce3dcfafa408798bc5f20e4cf338ec6b"
+      "bytes": 431994,
+      "sha256": "2208bcd30b0d2cde69547db8f19dc504b43819baff27dc307a09ed3ba7aac5eb"
     },
     {
       "id": "tokens/cthulhu/Marinheiros/Marinheiro_M01",
@@ -5736,6 +6691,19 @@
       "sha256": "c08d27a62acf9c3c1995945e7e4565741cb19f4e0d5f322e90efab7e03ce64c9"
     },
     {
+      "id": "tokens/cthulhu/Mordomos/Mordomo_M01",
+      "type": "token",
+      "system": "Cthulhu",
+      "category": "Mordomos",
+      "name": "Mordomo M01",
+      "file": "assets/tokens/cthulhu/Mordomos/Mordomo_M01.webp",
+      "thumb": "thumbs/tokens/cthulhu/Mordomos/Mordomo_M01.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 265380,
+      "sha256": "68a971b39589b2b235bc65ec541a2ae627ae1fd1b14f1f8621b13283320fe45e"
+    },
+    {
       "id": "tokens/cthulhu/Médicos/Médico_M01",
       "type": "token",
       "system": "Cthulhu",
@@ -5758,8 +6726,8 @@
       "thumb": "thumbs/tokens/cthulhu/Médicos/Médico_M02.webp",
       "width": 2048,
       "height": 2048,
-      "bytes": 131000,
-      "sha256": "b2444f3e88df2dd14d9f9660473095a898a67cb8ac3be0527c13cd66ae568d90"
+      "bytes": 416476,
+      "sha256": "3463adea540a53440dee760d630734e90ea95ac54d18d3e0e638f75bf343f234"
     },
     {
       "id": "tokens/cthulhu/Médicos/Médico_M03",
@@ -5888,8 +6856,8 @@
       "thumb": "thumbs/tokens/cthulhu/Ocultistas/Ocultista_M02.webp",
       "width": 2048,
       "height": 2048,
-      "bytes": 199942,
-      "sha256": "78bacefd7ccadb77bce014809df2604c8ff2031edcf178c00d3ae837d24128f6"
+      "bytes": 606974,
+      "sha256": "11a7bf86c76b2e902499325f620f52e24fad27709a61d0fc90a6e111374c64a6"
     },
     {
       "id": "tokens/cthulhu/Ocultistas/Ocultista_M03",
@@ -5916,6 +6884,19 @@
       "height": 2048,
       "bytes": 212622,
       "sha256": "69bf95b27578f177a2fcfed04002f3ade2a46f2bd624826bd569a38fa9509218"
+    },
+    {
+      "id": "tokens/cthulhu/Pacientes_de_Sanatório/Paciente_de_Sanatório_F01",
+      "type": "token",
+      "system": "Cthulhu",
+      "category": "Pacientes de Sanatório",
+      "name": "Paciente de Sanatório F01",
+      "file": "assets/tokens/cthulhu/Pacientes_de_Sanatório/Paciente_de_Sanatório_F01.webp",
+      "thumb": "thumbs/tokens/cthulhu/Pacientes_de_Sanatório/Paciente_de_Sanatório_F01.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 363270,
+      "sha256": "22bf6ed472f5ecf7f5371e2682d09c50afd5615b1639d02add23badf20560c27"
     },
     {
       "id": "tokens/cthulhu/Padres/Padre_M01",
@@ -6044,8 +7025,8 @@
       "thumb": "thumbs/tokens/cthulhu/Professores/Professor_M04.webp",
       "width": 2048,
       "height": 2048,
-      "bytes": 274332,
-      "sha256": "37423f736cbd2cb35621d8b7cac873687c1aa98931df2f74bc07dd8a0d9fc92d"
+      "bytes": 441450,
+      "sha256": "7dbf57362d929398d1d61b90a2c478e0ccef49d9b4989e5d0a371c6d9809af33"
     },
     {
       "id": "tokens/cthulhu/Soldados/Soldado_M01",
@@ -6098,6 +7079,19 @@
       "height": 2048,
       "bytes": 196514,
       "sha256": "543203e95bc8b3cf557ecf6299a4bd47fc9b1bb724a34d551939d0747bdbae92"
+    },
+    {
+      "id": "tokens/cthulhu/Telefonistas/Telefonista_F01",
+      "type": "token",
+      "system": "Cthulhu",
+      "category": "Telefonistas",
+      "name": "Telefonista F01",
+      "file": "assets/tokens/cthulhu/Telefonistas/Telefonista_F01.webp",
+      "thumb": "thumbs/tokens/cthulhu/Telefonistas/Telefonista_F01.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 390274,
+      "sha256": "c27e53e71bb934b3d48bc2e34d401eda4ebbbfdffb25bb84b05d8bbd82d706a1"
     },
     {
       "id": "tokens/cyberpunk/Antagonistas/Antagonista_F01_Magnata_Farmacêutica",
@@ -9038,6 +10032,84 @@
       "sha256": "8a38d649805590aeb08e3b504720ce5677e38a6adbf4cc67fc02441829750c89"
     },
     {
+      "id": "tokens/dnd/Antagonistas/Antagonista_F01_General_Hobgoblin",
+      "type": "token",
+      "system": "D&D",
+      "category": "Antagonistas",
+      "name": "Antagonista F01 General Hobgoblin",
+      "file": "assets/tokens/dnd/Antagonistas/Antagonista_F01_General_Hobgoblin.webp",
+      "thumb": "thumbs/tokens/dnd/Antagonistas/Antagonista_F01_General_Hobgoblin.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 315662,
+      "sha256": "666ac11e900c6d9ce363f3d64a3aa746959b4c1ac49ef0e1db7d32de62bb294c"
+    },
+    {
+      "id": "tokens/dnd/Antagonistas/Antagonista_F02_Necromante_Elfa",
+      "type": "token",
+      "system": "D&D",
+      "category": "Antagonistas",
+      "name": "Antagonista F02 Necromante Elfa",
+      "file": "assets/tokens/dnd/Antagonistas/Antagonista_F02_Necromante_Elfa.webp",
+      "thumb": "thumbs/tokens/dnd/Antagonistas/Antagonista_F02_Necromante_Elfa.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 344616,
+      "sha256": "78a4771f90c30b78645c96c6981c9cf5cb3a1040dabf56d7f001c0d23863491a"
+    },
+    {
+      "id": "tokens/dnd/Antagonistas/Antagonista_M01_Avatar_dos_Pesadelos",
+      "type": "token",
+      "system": "D&D",
+      "category": "Antagonistas",
+      "name": "Antagonista M01 Avatar dos Pesadelos",
+      "file": "assets/tokens/dnd/Antagonistas/Antagonista_M01_Avatar_dos_Pesadelos.webp",
+      "thumb": "thumbs/tokens/dnd/Antagonistas/Antagonista_M01_Avatar_dos_Pesadelos.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 306792,
+      "sha256": "d0f6b54460a05d61111168a41c9f14a5dc95b4d64d1b6f55d31c76552b2711e7"
+    },
+    {
+      "id": "tokens/dnd/Antagonistas/Antagonista_M02_Cultista_da_Loucura",
+      "type": "token",
+      "system": "D&D",
+      "category": "Antagonistas",
+      "name": "Antagonista M02 Cultista da Loucura",
+      "file": "assets/tokens/dnd/Antagonistas/Antagonista_M02_Cultista_da_Loucura.webp",
+      "thumb": "thumbs/tokens/dnd/Antagonistas/Antagonista_M02_Cultista_da_Loucura.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 377272,
+      "sha256": "7ec9613de6d9cae8a4bb9debebca0a873c971554a5ddcbc7f58152fd006cc832"
+    },
+    {
+      "id": "tokens/dnd/Antagonistas/Antagonista_M03_Rakshasa_Aristocrata",
+      "type": "token",
+      "system": "D&D",
+      "category": "Antagonistas",
+      "name": "Antagonista M03 Rakshasa Aristocrata",
+      "file": "assets/tokens/dnd/Antagonistas/Antagonista_M03_Rakshasa_Aristocrata.webp",
+      "thumb": "thumbs/tokens/dnd/Antagonistas/Antagonista_M03_Rakshasa_Aristocrata.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 371046,
+      "sha256": "9a834f79e03d3b55030ef6d5bf61e3ee2dbf7e60f99887ffd0118c5e78c64de4"
+    },
+    {
+      "id": "tokens/dnd/Antagonistas/Antagonista_M04_Senhor_da_Guerra_Warforged",
+      "type": "token",
+      "system": "D&D",
+      "category": "Antagonistas",
+      "name": "Antagonista M04 Senhor da Guerra Warforged",
+      "file": "assets/tokens/dnd/Antagonistas/Antagonista_M04_Senhor_da_Guerra_Warforged.webp",
+      "thumb": "thumbs/tokens/dnd/Antagonistas/Antagonista_M04_Senhor_da_Guerra_Warforged.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 333062,
+      "sha256": "effe18beb88217fbc7fb406f6739d4d6f12af0770df8c933c6a5a877e1e7005d"
+    },
+    {
       "id": "tokens/dnd/Anões/Anão_F01_Guerreira",
       "type": "token",
       "system": "D&D",
@@ -9556,6 +10628,19 @@
       "height": 1024,
       "bytes": 78414,
       "sha256": "bcafa197b995101baf7e6910b37b7eb021244b686e1f875d0fb1755a15ae2015"
+    },
+    {
+      "id": "tokens/dnd/Changelings/Changeling_F12_Espiã",
+      "type": "token",
+      "system": "D&D",
+      "category": "Changelings",
+      "name": "Changeling F12 Espiã",
+      "file": "assets/tokens/dnd/Changelings/Changeling_F12_Espiã.webp",
+      "thumb": "thumbs/tokens/dnd/Changelings/Changeling_F12_Espiã.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 296052,
+      "sha256": "be725865127b010a96e40a9c8d5bfb32e745c28c0c1b4a9fbd161b32f3a89c1b"
     },
     {
       "id": "tokens/dnd/Changelings/Changeling_M02_Guerreiro",
@@ -10598,6 +11683,19 @@
       "sha256": "a86587c60fdc3f55e03e89766f0bdb716c7859930f124a1cb5bffe25b4fd5957"
     },
     {
+      "id": "tokens/dnd/Gnomos/Gnomo_M07_Piloto_de_Dirigível",
+      "type": "token",
+      "system": "D&D",
+      "category": "Gnomos",
+      "name": "Gnomo M07 Piloto de Dirigível",
+      "file": "assets/tokens/dnd/Gnomos/Gnomo_M07_Piloto_de_Dirigível.webp",
+      "thumb": "thumbs/tokens/dnd/Gnomos/Gnomo_M07_Piloto_de_Dirigível.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 433212,
+      "sha256": "f1b5b88e3387ab6bb838ab4641f23e297ee108f086e0b3d6ecff4bbad1248e2f"
+    },
+    {
       "id": "tokens/dnd/Goblins/Goblin_F01_Bruxa_do_Pântano",
       "type": "token",
       "system": "D&D",
@@ -11272,6 +12370,19 @@
       "height": 1024,
       "bytes": 57352,
       "sha256": "d32028d3dea57ec152389dd9a078b631743a46e2e0c5924c838ab6cc06035f39"
+    },
+    {
+      "id": "tokens/dnd/Halflings/Halfling_F07_Caçadora",
+      "type": "token",
+      "system": "D&D",
+      "category": "Halflings",
+      "name": "Halfling F07 Caçadora",
+      "file": "assets/tokens/dnd/Halflings/Halfling_F07_Caçadora.webp",
+      "thumb": "thumbs/tokens/dnd/Halflings/Halfling_F07_Caçadora.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 432280,
+      "sha256": "e29e2887ec1175d9931f53a318b63611974d66173f4605dafc9a8f42e1791e50"
     },
     {
       "id": "tokens/dnd/Halflings/Halfling_M01_Patrulheiro",
@@ -12143,6 +13254,19 @@
       "height": 1024,
       "bytes": 70320,
       "sha256": "0f8a7b26a325cda73c896c0c7a3b9e1c9414f71ffd499419e5742e4fb827688a"
+    },
+    {
+      "id": "tokens/dnd/Kalashtar/Kalashtar_F01_Monja",
+      "type": "token",
+      "system": "D&D",
+      "category": "Kalashtar",
+      "name": "Kalashtar F01 Monja",
+      "file": "assets/tokens/dnd/Kalashtar/Kalashtar_F01_Monja.webp",
+      "thumb": "thumbs/tokens/dnd/Kalashtar/Kalashtar_F01_Monja.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 275212,
+      "sha256": "a25fdefbebffdce02b1af6a581aa5c81715eeac772960ef18ef54cc17ea8e5ed"
     },
     {
       "id": "tokens/dnd/Orcs/Orc_F01_Druida",
@@ -13211,6 +14335,19 @@
       "sha256": "67f9ec3e26002bf2fd869bcc58ee1f3171ee35ef39ad6036bca96ea4b98b8abd"
     },
     {
+      "id": "tokens/dnd/Shifters/Shifter_M14_Batedor",
+      "type": "token",
+      "system": "D&D",
+      "category": "Shifters",
+      "name": "Shifter M14 Batedor",
+      "file": "assets/tokens/dnd/Shifters/Shifter_M14_Batedor.webp",
+      "thumb": "thumbs/tokens/dnd/Shifters/Shifter_M14_Batedor.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 402950,
+      "sha256": "03bbc778a6ca645809adf7036eaebd40529cb2ba4772b4db4db5c527890e8563"
+    },
+    {
       "id": "tokens/dnd/Tieflings/Tiefling_F01_Caçadora",
       "type": "token",
       "system": "D&D",
@@ -13725,10 +14862,10 @@
       "name": "Tiefling M09 Guerreiro",
       "file": "assets/tokens/dnd/Tieflings/Tiefling_M09_Guerreiro.webp",
       "thumb": "thumbs/tokens/dnd/Tieflings/Tiefling_M09_Guerreiro.webp",
-      "width": 1024,
-      "height": 1024,
-      "bytes": 80948,
-      "sha256": "45b33b2cc5b5d1c90005167747538fcac567c1b34ee06b24087754cbbe678694"
+      "width": 2048,
+      "height": 2048,
+      "bytes": 432120,
+      "sha256": "b4e06def6b920c30e5a1c80776ba802a2e48a6f96db713d23839e233df404973"
     },
     {
       "id": "tokens/dnd/Tieflings/Tiefling_M10_Ladino",
@@ -14158,6 +15295,19 @@
       "height": 1024,
       "bytes": 45310,
       "sha256": "7b2d1686aa96fc27e4edb652596a059e4b017734997c0bf0062961c3edebbc12"
+    },
+    {
+      "id": "tokens/dnd/Warforged/Warforged_22_Artífice",
+      "type": "token",
+      "system": "D&D",
+      "category": "Warforged",
+      "name": "Warforged 22 Artífice",
+      "file": "assets/tokens/dnd/Warforged/Warforged_22_Artífice.webp",
+      "thumb": "thumbs/tokens/dnd/Warforged/Warforged_22_Artífice.webp",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 366170,
+      "sha256": "fd79f9d564a047022858e5ed71496193c936a1cb2b755ee20bc9a756a7258cfd"
     }
   ]
 }
