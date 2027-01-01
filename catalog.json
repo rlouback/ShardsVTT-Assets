@@ -6165,10 +6165,10 @@
       "name": "Bibliotecária F03",
       "file": "assets/tokens/cthulhu/Bibliotecárias/Bibliotecária_F03.webp",
       "thumb": "thumbs/tokens/cthulhu/Bibliotecárias/Bibliotecária_F03.webp",
-      "width": 1024,
-      "height": 1024,
-      "bytes": 104466,
-      "sha256": "b64a3e161d71bbed4e3d7953d8f52c3144ef6bdcd535e40f466d46f79dc1a2f9"
+      "width": 2048,
+      "height": 2048,
+      "bytes": 542452,
+      "sha256": "517e4413d89dac0929b29b2e96fef79ed8ce7119e97456e3c1537f17df6334f3"
     },
     {
       "id": "tokens/cthulhu/Bibliotecárias/Bibliotecária_F04",
@@ -6518,8 +6518,8 @@
       "thumb": "thumbs/tokens/cthulhu/Inspetores/Inspetor_M01.webp",
       "width": 2048,
       "height": 2048,
-      "bytes": 157586,
-      "sha256": "466d552d988dfa12899c4edc57aff2ada14c96c694a6f491929674dfb3cb7d2c"
+      "bytes": 320724,
+      "sha256": "6a3801c173b86c042a39d054eb63e0a6aefff3b430c06ef76a1be06eca54dcb2"
     },
     {
       "id": "tokens/cthulhu/Inspetores/Inspetor_M02",
@@ -10507,10 +10507,10 @@
       "name": "Changeling F02 Bruxa",
       "file": "assets/tokens/dnd/Changelings/Changeling_F02_Bruxa.webp",
       "thumb": "thumbs/tokens/dnd/Changelings/Changeling_F02_Bruxa.webp",
-      "width": 1024,
-      "height": 1024,
-      "bytes": 75292,
-      "sha256": "aace4f8ce5a6c111f7d7f5db47aee9b58a42299f9d1f1bee6ec5e303b02d1bfa"
+      "width": 2048,
+      "height": 2048,
+      "bytes": 355840,
+      "sha256": "62eead7191518ea1f08cca7db8919e1ee3817d7da9a8e22205bec4a6b03022a9"
     },
     {
       "id": "tokens/dnd/Changelings/Changeling_F03_Artífice",
@@ -10572,10 +10572,10 @@
       "name": "Changeling F07 Paladina",
       "file": "assets/tokens/dnd/Changelings/Changeling_F07_Paladina.webp",
       "thumb": "thumbs/tokens/dnd/Changelings/Changeling_F07_Paladina.webp",
-      "width": 1024,
-      "height": 1024,
-      "bytes": 85760,
-      "sha256": "507759dcf1ed72cb4addecf7717fd99498ce7c839bc1a56089246689e719966b"
+      "width": 2048,
+      "height": 2048,
+      "bytes": 473280,
+      "sha256": "2b8fe591a9b90a292e9cc826b3139ec9e11af39f24e7060da4ecbdf1eae6fde9"
     },
     {
       "id": "tokens/dnd/Changelings/Changeling_F08_Bruxa",
@@ -10624,10 +10624,10 @@
       "name": "Changeling F11 Barda",
       "file": "assets/tokens/dnd/Changelings/Changeling_F11_Barda.webp",
       "thumb": "thumbs/tokens/dnd/Changelings/Changeling_F11_Barda.webp",
-      "width": 1024,
-      "height": 1024,
-      "bytes": 78414,
-      "sha256": "bcafa197b995101baf7e6910b37b7eb021244b686e1f875d0fb1755a15ae2015"
+      "width": 2048,
+      "height": 2048,
+      "bytes": 421432,
+      "sha256": "f1ebfa5cdd828165c07e9ff569f9eef6a12ade9272940f34a039fef76ffbe18a"
     },
     {
       "id": "tokens/dnd/Changelings/Changeling_F12_Espiã",
@@ -10715,10 +10715,10 @@
       "name": "Changeling M07 Feiticeiro",
       "file": "assets/tokens/dnd/Changelings/Changeling_M07_Feiticeiro.webp",
       "thumb": "thumbs/tokens/dnd/Changelings/Changeling_M07_Feiticeiro.webp",
-      "width": 1024,
-      "height": 1024,
-      "bytes": 51466,
-      "sha256": "f303552aed2968fc806a6de40bece13ded86650143a4b090772279bf53429434"
+      "width": 2048,
+      "height": 2048,
+      "bytes": 267550,
+      "sha256": "f6c14e64c451826c18fefac730a6dda982957ae4eec790cd817ec3fe183e37b6"
     },
     {
       "id": "tokens/dnd/Changelings/Changeling_M08_Monge",
@@ -10754,10 +10754,10 @@
       "name": "Changeling M10 Ladino",
       "file": "assets/tokens/dnd/Changelings/Changeling_M10_Ladino.webp",
       "thumb": "thumbs/tokens/dnd/Changelings/Changeling_M10_Ladino.webp",
-      "width": 1024,
-      "height": 1024,
-      "bytes": 60394,
-      "sha256": "6cad4531b81a471c36a57a86ad4b4d0a8ab8f95b06c6d0c06ed7d898c815a19e"
+      "width": 2048,
+      "height": 2048,
+      "bytes": 307626,
+      "sha256": "bd917c9223cafe8548450e35dee6dc681a12184c6e5cb5f71595ffcd77c447f1"
     },
     {
       "id": "tokens/dnd/Changelings/Changeling_M11_Investigador",
@@ -12093,10 +12093,10 @@
       "name": "Goliath F15 Druida",
       "file": "assets/tokens/dnd/Goliaths/Goliath_F15_Druida.webp",
       "thumb": "thumbs/tokens/dnd/Goliaths/Goliath_F15_Druida.webp",
-      "width": 1024,
-      "height": 1024,
-      "bytes": 90648,
-      "sha256": "eafcb07df4eaa87b283c9d87c820e55781ce7ef5c5e276c095802f6ec7c76897"
+      "width": 2048,
+      "height": 2048,
+      "bytes": 382390,
+      "sha256": "50e4a08541239691a1064d8c2bf19b4544145cc07e52bd1532e3a754014c1fc1"
     },
     {
       "id": "tokens/dnd/Goliaths/Goliath_M01_Guerreiro",
@@ -15200,10 +15200,10 @@
       "name": "Warforged 14 Monge",
       "file": "assets/tokens/dnd/Warforged/Warforged_14_Monge.webp",
       "thumb": "thumbs/tokens/dnd/Warforged/Warforged_14_Monge.webp",
-      "width": 1024,
-      "height": 1024,
-      "bytes": 46486,
-      "sha256": "525bc1905540014bf725a73a442f655518625eec1a476807282ccd7388d9ecd0"
+      "width": 2048,
+      "height": 2048,
+      "bytes": 304370,
+      "sha256": "363bc9e1aa25514bef69a843d5eed4f437d7946e2a371a0688e65014e6448da1"
     },
     {
       "id": "tokens/dnd/Warforged/Warforged_15_Feiticeiro",
